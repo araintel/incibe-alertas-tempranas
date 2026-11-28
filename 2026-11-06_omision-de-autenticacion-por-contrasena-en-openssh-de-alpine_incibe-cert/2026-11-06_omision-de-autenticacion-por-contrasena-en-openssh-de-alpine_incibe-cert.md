@@ -32,7 +32,7 @@ Existe una cuenta cuyo campo de contraseña contiene * y otra cuenta local con u
 
 ## Descripción
 
-Özgün Kültekin, de Wakefield, ha informado sobre una vulnerabilidad de severidad alta. Un atacante podría...
+Özgün Kültekin, de Wakefield, ha informado sobre una vulnerabilidad de severidad alta. Un atacante podría iniciar sesión en cuentas sin contraseña configurada en los sistemas afectados.
 
 ## Solución
 

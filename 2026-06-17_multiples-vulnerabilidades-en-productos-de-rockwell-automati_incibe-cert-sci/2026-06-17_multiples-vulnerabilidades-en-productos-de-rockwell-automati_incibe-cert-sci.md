@@ -36,7 +36,7 @@ Compact GuardLogix 5370, ControlLogix 5570, GuardLogix 5570: versiones anteriore
 
 ## Descripción
 
-Rockwell Automation ha publicado 10 vulnerabilidades: 2 de severidad crítica, 7 altas y 1 media, en caso...
+Rockwell Automation ha publicado 10 vulnerabilidades: 2 de severidad crítica, 7 altas y 1 media, en caso de ser explotadas podrían provocar acceso no autorizado, robo de cuentas, la pérdida de disponibilidad, un fallo grave e irrecuperable (MNRF), ejecutar operaciones privilegiadas, obtener un token de autenticación válido o crear paquetes maliciosos.
 
 ## Solución
 
@@ -62,13 +62,13 @@ GuardLogix 5570: V37.011 o posteriores.
 |---|---|---|---|
 | [CVE-2026-0647](https://www.cve.org/CVERecord?id=CVE-2026-0647) | Crítica | No | Rockwell Automation |
 | [CVE-2025-13036](https://www.cve.org/CVERecord?id=CVE-2025-13036) | Crítica | No | Rockwell Automation |
+| [CVE-2025-44019](https://www.cve.org/CVERecord?id=CVE-2025-44019) | Alta | No | Rockwell Automation |
 | [CVE-2026-0646](https://www.cve.org/CVERecord?id=CVE-2026-0646) | Alta | No | Rockwell Automation |
+| [CVE-2026-11317](https://www.cve.org/CVERecord?id=CVE-2026-11317) | Alta | No | Rockwell Automation |
+| [CVE-2025-11694](https://www.cve.org/CVERecord?id=CVE-2025-11694) | Alta | No | Rockwell Automation |
 | [CVE-2020-13573](https://www.cve.org/CVERecord?id=CVE-2020-13573) | Alta | No | Rockwell Automation |
 | [CVE-2025-14272](https://www.cve.org/CVERecord?id=CVE-2025-14272) | Alta | No | Rockwell Automation |
-| [CVE-2025-44019](https://www.cve.org/CVERecord?id=CVE-2025-44019) | Alta | No | Rockwell Automation |
 | [CVE-2025-36539](https://www.cve.org/CVERecord?id=CVE-2025-36539) | Alta | No | Rockwell Automation |
-| [CVE-2025-11694](https://www.cve.org/CVERecord?id=CVE-2025-11694) | Alta | No | Rockwell Automation |
 | [CVE-2026-9307](https://www.cve.org/CVERecord?id=CVE-2026-9307) | Media | No | Rockwell Automation |
-| [CVE-2026-11317](https://www.cve.org/CVERecord?id=CVE-2026-11317) | Alta | No | Rockwell Automation |
 
 Más información en el [aviso original de INCIBE-CERT](https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-rockwell-11).

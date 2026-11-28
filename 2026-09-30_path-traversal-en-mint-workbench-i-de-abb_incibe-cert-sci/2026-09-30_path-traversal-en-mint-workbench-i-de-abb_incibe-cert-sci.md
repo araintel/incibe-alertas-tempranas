@@ -26,7 +26,7 @@ ABB Mint Workbench I, versión 5876 y anteriores.
 
 ## Descripción
 
-Sandeep Vatada ha informado sobre una vulnerabilidad de severidad alta que, en caso de ser explotada...
+Sandeep Vatada ha informado sobre una vulnerabilidad de severidad alta que, en caso de ser explotada, podría permitir a un atacante local leer de forma arbitraria archivos del sistema y acceder a información confidencial.
 
 ## Solución
 

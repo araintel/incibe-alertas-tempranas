@@ -26,7 +26,11 @@ Biloop, versión 6.1.1.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de una vulnerabilidad de severidad crítica que afecta a Biloop de...
+INCIBE ha coordinado la publicación de una vulnerabilidad de severidad crítica que afecta a Biloop de Adiss, plataforma y portal digital de cliente diseñado para despachos profesionales, asesorías y sus clientes. La vulnerabilidad ha sido descubierta por Jean-Michel Junod.
+
+A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE:
+
+[CVE-2026-12686](https://www.cve.org/CVERecord?id=CVE-2026-12686): CVSS v4.0: 9.3 | CVSS AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:L/SC:H/SI:H/SA:N | CWE-639
 
 ## Solución
 

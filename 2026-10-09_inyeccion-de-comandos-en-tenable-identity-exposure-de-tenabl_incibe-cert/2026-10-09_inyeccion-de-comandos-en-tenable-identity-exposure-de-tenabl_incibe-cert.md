@@ -26,7 +26,7 @@ Tenable Identity Exposure SaaS, versión 3.125.0 y anteriores.
 
 ## Descripción
 
-Takumi Ito ha informado sobre una vulnerabilidad de severidad crítica que, en caso de ser explotada...
+Takumi Ito ha informado sobre una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante autenticado con privilegios reducidos ejecutar comandos arbitrarios con permisos de SYSTEM en el controlador principal de dominio.
 
 ## Solución
 

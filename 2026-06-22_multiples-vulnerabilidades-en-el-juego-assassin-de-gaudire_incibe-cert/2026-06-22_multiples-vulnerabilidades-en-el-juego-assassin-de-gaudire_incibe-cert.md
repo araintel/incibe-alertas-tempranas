@@ -26,7 +26,15 @@ Juego Assassin, última versión.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de 3 vulnerabilidades, 2 de severidad crítica y 1 de severidad media...
+INCIBE ha coordinado la publicación de 3 vulnerabilidades, 2 de severidad crítica y 1 de severidad media, que afectan al juego Assassin de Gaudire, juego participativo con tecnología y contenidos creativos. Las vulnerabilidades han sido descubiertas por Adrià Bonilla Martin k0x.
+
+A estas vulnerabilidades se les han asignado los siguientes códigos, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE de cada vulnerabilidad:
+
+[CVE-2026-7165](https://www.cve.org/CVERecord?id=CVE-2026-7165): CVSS v4.0: 9.4 | CVSS AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H | CWE-20
+
+[CVE-2026-7166](https://www.cve.org/CVERecord?id=CVE-2026-7166): CVSS v4.0: 9.2 | CVSS AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N | CWE-200
+
+[CVE-2026-7167](https://www.cve.org/CVERecord?id=CVE-2026-7167): CVSS v4.0: 6.9 | CVSS AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N | CWE-287
 
 ## Solución
 

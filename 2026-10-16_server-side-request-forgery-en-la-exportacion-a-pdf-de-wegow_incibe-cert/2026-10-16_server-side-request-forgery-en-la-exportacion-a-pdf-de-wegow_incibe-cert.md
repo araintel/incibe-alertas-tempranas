@@ -26,7 +26,11 @@ Funcionalidad de exportación a PDF de gráficos de ventas de entradas del porta
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de una vulnerabilidad de tipo Server-Side Request Forgery (SSRF)...
+INCIBE ha coordinado la publicación de una vulnerabilidad de tipo Server-Side Request Forgery (SSRF) reportada en la funcionalidad de exportación a PDF de Wegow de Wegow Technologies. La vulnerabilidad ha sido descubierta por Cosme Vázquez Tomé.
+
+A esta vulnerabilidad se le ha asignado el siguiente identificador CVE. La puntuación base y el vector CVSS v4.0 están pendientes de validación:
+
+[CVE-2026-101300](https://www.cve.org/CVERecord?id=CVE-2026-101300): CVSS V4: 0 7.1 | CVSS:4.0 AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:L/SI:L/SA:N | CWE-918
 
 ## Solución
 

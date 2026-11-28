@@ -30,7 +30,7 @@ TopHAT, versión 7.6.3.
 
 ## Descripción
 
-Sachin Shetty y Roy Duisters, de Shell CyberDefence, han informado sobre 10 vulnerabilidades: 2 de...
+Sachin Shetty y Roy Duisters, de Shell CyberDefence, han informado sobre 10 vulnerabilidades: 2 de severidad crítica, 6 de severidad alta, 1 de severidad media y 1 de severidad baja que, en caso de ser explotadas, podrían permitir a un atacante acceder a información crítica, ejecutar código arbitrario, manipular bases de datos o secuestrar sesiones de usuarios.
 
 ## Solución
 

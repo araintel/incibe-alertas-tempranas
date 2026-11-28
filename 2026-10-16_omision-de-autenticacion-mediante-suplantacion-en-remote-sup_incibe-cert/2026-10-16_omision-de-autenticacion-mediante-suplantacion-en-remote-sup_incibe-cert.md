@@ -26,7 +26,7 @@ BeyondTrust Remote Support, todas las versiones hasta la 26.2.3, inclusive.
 
 ## Descripción
 
-BeyondTrust ha publicado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría...
+BeyondTrust ha publicado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante remoto realizar operaciones sobre los archivos de un dispositivo afectado.
 
 ## Solución
 

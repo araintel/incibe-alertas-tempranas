@@ -22,31 +22,55 @@ url_original: "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/impacto-
 
 ## Recursos afectados
 
-Fortinet está investigando el impacto de las vulnerabilidades en los siguientes productos:
+[Actualización 06/11/2026]
 
-FortiADC y FortiADC Manager.
+FortiSOAR local y FortiSOAR PaaS
 
-FortiDDoS y FortiDDoS-F.
+8.0.0.
 
-FortiSIEM y FortiMonitor.
+7.6.0 a 7.6.7.
 
-FortiClient Cloud.
+7.5.0 a 7.5.4.
 
-FortiSOAR y FortiSOAR PaaS.
+Todas las versiones de las ramas 7.4 y 7.3.
 
-FortiGuard y FortiEndpoint.
+FortiSOAR local también está afectado en todas las versiones de las ramas 7.2 y 7.0.
 
-Fortinet no ha confirmado todavía qué versiones de estos productos están afectadas.
+FortiDDoS sigue bajo investigación. Entre los productos evaluados, Fortinet ha descartado la afectación de FortiADC, FortiADC Manager, FortiDDoS-F, FortiSIEM, FortiMonitor, FortiEndpoint y FortiGuard.
 
 ## Descripción
 
-[AVISO PRELIMINAR] Fortinet está evaluando el impacto de dos vulnerabilidades críticas en el núcleo de...
+Fortinet está evaluando el impacto de dos vulnerabilidades críticas en el núcleo de PHP. Ambas podrían permitir la ejecución remota de código.
+
+watchTowr informa de intentos de explotación activa de ambas vulnerabilidades en PHP. Este dato no confirma que se estén explotando productos Fortinet; el impacto en dichos productos continúa bajo investigación.
+
+[Actualización 06/11/2026]
+
+Fortinet ha publicado la revisión del 05/11/2026 del boletín FG-IR-26-186, que identifica FortiSOAR y FortiSOAR PaaS como afectados por [CVE-2026-109618](https://www.cve.org/CVERecord?id=CVE-2026-109618) y [CVE-2026-109619](https://www.cve.org/CVERecord?id=CVE-2026-109619). El fabricante valora el impacto en estos productos como de severidad media.
 
 ## Solución
 
 Para productos Fortinet, consultar el aviso FG-IR-26-186 y aplicar las actualizaciones que publique el fabricante para cada producto afectado.
 
 Para instalaciones independientes de PHP, actualizar a las versiones corregidas de la rama correspondiente: 8.2.35, 8.3.36, 8.4.27 o 8.5.12.
+
+[Actualización 06/11/2026]
+
+Rama 8.0. Actualizar a 8.0.1 o posterior.
+
+Ramas 7.6 y 7.5. Fortinet prevé las versiones corregidas 7.6.8 y 7.5.5, respectivamente.
+
+Ramas 7.4 y 7.3, y ramas 7.2 y 7.0 de FortiSOAR local. Migrar a una versión corregida.
+
+Fortinet facilita parches para las siguientes versiones de FortiSOAR y FortiSOAR PaaS:
+
+FortiSOAR 8.0.0, parche de seguridad 2.
+
+FortiSOAR 7.6.7, parche de seguridad 1.
+
+FortiSOAR 7.5.4, parche de seguridad 1.
+
+Fortinet ha aplicado la corrección de forma centralizada en los cuatro servicios de análisis forense de FortiClient Cloud enumerados en el boletín.
 
 ## CVE
 

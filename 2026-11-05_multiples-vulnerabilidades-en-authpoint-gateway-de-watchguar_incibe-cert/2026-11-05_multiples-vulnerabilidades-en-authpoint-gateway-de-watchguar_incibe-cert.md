@@ -30,7 +30,7 @@ AuthPoint Authentication Gateway, versiones desde 1.0 y anteriores a 7.6.0.
 
 ## Descripción
 
-El equipo WatchGuard AI Security Research ha informado sobre 3 vulnerabilidades de severidad crítica en...
+El equipo WatchGuard AI Security Research ha informado sobre 3 vulnerabilidades de severidad crítica en AuthPoint Gateway. Podrían permitir interrumpir la autenticación, interceptar y modificar comunicaciones con proveedores locales de autenticación o realizar acciones administrativas no autorizadas.
 
 ## Solución
 

@@ -26,7 +26,11 @@ Software de gestión de gimnasios IsMyGym, versiones anteriores a la v6.0.85.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de una vulnerabilidad de severidad media que afecta al software de...
+INCIBE ha coordinado la publicación de una vulnerabilidad de severidad media que afecta al software de gestión de gimnasios IsMyGym de Zuinq Studio, un software para la gestión de centros deportivos, gimnasios y entrenadores. La vulnerabilidad ha sido descubierta por Gonzalo Aguilar García (6h4ack).
+
+A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE:
+
+[CVE-2026-4316](https://www.cve.org/CVERecord?id=CVE-2026-4316): CVSS v4.0: 5.1 | CVSS AV:N/AC:L/AT:N/PR:N/UI:A/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N | CWE-79
 
 ## Solución
 

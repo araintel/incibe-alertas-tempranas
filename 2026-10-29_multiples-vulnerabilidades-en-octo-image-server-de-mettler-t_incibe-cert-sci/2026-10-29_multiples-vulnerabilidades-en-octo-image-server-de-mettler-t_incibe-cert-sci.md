@@ -26,7 +26,7 @@ OCTO Image Server, versiones 5.0.10 y anteriores, que utilicen PHP desde la vers
 
 ## Descripción
 
-Ryan A., de Calif, Amy Burnett, de OpenAI Codex Security, y el equipo de Wiz en colaboración con CERT@VDE...
+Ryan A., de Calif, Amy Burnett, de OpenAI Codex Security, y el equipo de Wiz en colaboración con CERT@VDE, han informado sobre vulnerabilidades en PHP. Mettler Toledo ha confirmado que 2 de ellas, de severidad crítica y conocidas como PHP2Shell, afectan a OCTO Image Server y podrían permitir la ejecución remota de código.
 
 ## Solución
 

@@ -36,7 +36,7 @@ EY6AS80F021 (modu680-AS): modulo 6 versión anteriores a 4.0.0.
 
 ## Descripción
 
-CERT@VDE en coordinación con Sauter AG ha publicado 1 vulnerabilidad de severidad crítica que, en caso de...
+CERT@VDE en coordinación con Sauter AG ha publicado 1 vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante remoto no autenticado ejecutar código arbitrario en los dispositivos afectados.
 
 ## Solución
 

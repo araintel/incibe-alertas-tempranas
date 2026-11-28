@@ -32,7 +32,7 @@ Todos los paquetes.
 
 ## Descripción
 
-Yokogawa ha publicado una vulnerabilidad de severidad alta que, en caso de ser explotada, podría provocar...
+Yokogawa ha publicado una vulnerabilidad de severidad alta que, en caso de ser explotada, podría provocar la transmisión de información sensible en texto claro. La explotación de esta vulnerabilidad podría permitir a un atacante remoto obtener información de configuración del sistema, que podría ser utilizada posteriormente para realizar otros ataques contra el entorno afectado.
 
 ## Solución
 

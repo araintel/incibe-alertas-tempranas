@@ -28,7 +28,7 @@ Componentes de terceros: Qualcomm.
 
 ## Descripción
 
-Android ha publicado su boletín mensual de seguridad en el que se incluyen 199 vulnerabilidades: 32 de...
+Android ha publicado su boletín mensual de seguridad en el que se incluyen 199 vulnerabilidades: 32 de severidad crítica y 167 de severidad alta. Estas vulnerabilidades afectan a varios de sus productos y su explotación podría permitir a un atacante una escalada de privilegios, una ejecución remota de código o una denegación de servicio.
 
 ## Solución
 

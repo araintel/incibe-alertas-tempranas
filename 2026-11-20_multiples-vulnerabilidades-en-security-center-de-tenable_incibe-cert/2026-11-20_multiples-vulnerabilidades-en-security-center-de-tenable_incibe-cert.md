@@ -26,7 +26,7 @@ Tenable Security Center 6.9.1 y versiones anteriores.
 
 ## Descripción
 
-Tenable ha publicado correcciones para 21 vulnerabilidades propias de Security Center, 2 de severidad...
+Tenable ha publicado correcciones para 21 vulnerabilidades propias de Security Center, 2 de severidad crítica, 9 altas, 8 medias y 2 bajas. La explotación de los fallos críticos podría permitir a usuarios autenticados manipular la base de datos o ejecutar comandos en el sistema, según sus privilegios.
 
 ## Solución
 

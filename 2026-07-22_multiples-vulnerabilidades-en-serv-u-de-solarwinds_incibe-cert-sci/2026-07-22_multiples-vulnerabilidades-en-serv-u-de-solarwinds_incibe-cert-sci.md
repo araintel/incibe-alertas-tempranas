@@ -26,7 +26,7 @@ SolarWinds Serv-U 15.5.4 HF1 y versiones anteriores.
 
 ## Descripción
 
-SolarWinds ha publicado actualizaciones de seguridad para corregir cinco vulnerabilidades en Serv-U, 4 de...
+SolarWinds ha publicado actualizaciones de seguridad para corregir cinco vulnerabilidades en Serv-U, 4 de ellas de severidad crítica y 1 de severidad media. Su explotación podría permitir la toma de control de cuentas, la elevación de privilegios, la creación de cuentas con privilegios administrativos, el secuestro de sesiones y la divulgación de información.
 
 ## Solución
 

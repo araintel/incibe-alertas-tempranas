@@ -26,7 +26,7 @@ Cliente VPN IXON: versiones anteriores a la 1.4.7.
 
 ## Descripción
 
-Luuk van Rheden y Stan van Duijnhoven, de IXON, han informado sobre una vulnerabilidad de severidad...
+Luuk van Rheden y Stan van Duijnhoven, de IXON, han informado sobre una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante ejecutar código de forma remota en el ordenador que ejecuta el cliente con privilegios elevados.
 
 ## Solución
 

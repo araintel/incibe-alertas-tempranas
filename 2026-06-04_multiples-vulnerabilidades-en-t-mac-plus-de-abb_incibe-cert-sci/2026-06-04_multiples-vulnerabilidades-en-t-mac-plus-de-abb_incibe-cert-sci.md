@@ -26,7 +26,7 @@ T-MAC Plus, versión 4.0-24.
 
 ## Descripción
 
-ABB ha publicado 4 vulnerabilidades: 1 de severidad crítica y 3 altas, que en caso de ser explotadas...
+ABB ha publicado 4 vulnerabilidades: 1 de severidad crítica y 3 altas, que en caso de ser explotadas podrían permitir a un atacante acceder a información confidencial, realizar operaciones administrativas, ejecutar código HTML o JavaScript arbitrario o llevar a cabo un ataque de denegación de servicio (DoS).
 
 ## Solución
 

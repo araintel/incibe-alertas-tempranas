@@ -28,7 +28,7 @@ Cisco Expressway Series y Expressway Select Series.
 
 ## Descripción
 
-Leo Lin y Asahi han informado sobre 1 vulnerabilidad de severidad crítica en la gestión de sesiones de...
+Leo Lin y Asahi han informado sobre 1 vulnerabilidad de severidad crítica en la gestión de sesiones de PHP, conocida como phpAfterShell. Cisco ha confirmado que afecta a varios de sus productos. En determinadas condiciones, un atacante remoto podría corromper datos de sesión o ejecutar código con los permisos de la aplicación.
 
 ## Solución
 

@@ -26,7 +26,7 @@ Orthanc DICOM Server en versiones anteriores a la 1.13.0.
 
 ## Descripción
 
-Andrej Tomci ha reportado 1 vulnerabilidad de severidad alta que, en caso de ser explotada, podría...
+Andrej Tomci ha reportado 1 vulnerabilidad de severidad alta que, en caso de ser explotada, podría permitir a un atacante remoto autenticado escribir más allá del final de una asignación de memoria dinámica cuando Orthanc decodifica una imagen PNG o JPEG proporcionada por el atacante, lo que resultaría en un fallo del proceso Orthanc y una condición de denegación de servicio (DoS).
 
 ## Solución
 

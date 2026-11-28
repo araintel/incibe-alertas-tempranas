@@ -30,7 +30,7 @@ Terminales 9‑Series 4.5.2.1 y anteriores.
 
 ## Descripción
 
-Ahmed Alqahtani, de Aramco, ha informado sobre dos vulnerabilidades de severidad alta que podrían...
+Ahmed Alqahtani, de Aramco, ha informado sobre dos vulnerabilidades de severidad alta que podrían permitir a un atacante obtener acceso no autorizado a la información del dispositivo o provocar una denegación de servicio.
 
 ## Solución
 

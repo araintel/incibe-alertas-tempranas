@@ -28,7 +28,7 @@ Las 6 vulnerabilidades clasificadas como críticas por MediaTek afectan al móde
 
 ## Descripción
 
-MediaTek ha publicado su boletín de noviembre de 2026 con 56 vulnerabilidades: 6 críticas, 16 altas y 34...
+MediaTek ha publicado su boletín de noviembre de 2026 con 56 vulnerabilidades: 6 críticas, 16 altas y 34 medias, según la clasificación del fabricante. Podrían permitir elevar privilegios, divulgar información o interrumpir servicios, según el componente y las condiciones de explotación.
 
 ## Solución
 

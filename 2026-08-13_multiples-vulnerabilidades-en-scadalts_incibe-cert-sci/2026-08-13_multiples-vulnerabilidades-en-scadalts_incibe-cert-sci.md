@@ -26,7 +26,7 @@ ScadaLTS versión 2.7.8.1.
 
 ## Descripción
 
-Tenable ha informado de 2 vulnerabilidades en la aplicación SCADA/HMI de código abierto basada en web...
+Tenable ha informado de 2 vulnerabilidades en la aplicación SCADA/HMI de código abierto basada en web ScadaLTS, siendo una de ellas critica y otra media, que podrían permitir la ejecución de código en el contexto del proceso del servidor ScadaLTS (root), lo que conlleva el compromiso total del host o ejecutar código JavaScript arbitrario en el contexto de la sesión del navegador de la víctima.
 
 ## Solución
 

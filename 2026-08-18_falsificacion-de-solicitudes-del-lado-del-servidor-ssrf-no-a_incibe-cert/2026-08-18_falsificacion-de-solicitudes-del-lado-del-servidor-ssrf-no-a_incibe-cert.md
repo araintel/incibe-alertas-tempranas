@@ -26,7 +26,7 @@ MLflow versiones anteriores a 3.15.0.
 
 ## Descripción
 
-MLflow ha informado de una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría...
+MLflow ha informado de una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante acceder a la API de webhooks del registro de modelos sin autenticación.
 
 ## Solución
 
@@ -36,6 +36,6 @@ Actualizar a MLflow versión 3.15.0.
 
 | CVE | Severidad | Explotación | Fabricante |
 |---|---|---|---|
-| [CVE-2026-64849](https://www.cve.org/CVERecord?id=CVE-2026-64849) | Crítica | No | MLflow |
+| [CVE-2026-64849](https://www.cve.org/CVERecord?id=CVE-2026-64849) | Crítica | Si | MLflow |
 
 Más información en el [aviso original de INCIBE-CERT](https://www.incibe.es/incibe-cert/alerta-temprana/avisos/falsificacion-de-solicitudes-del-lado-del-servidor-ssrf-no-autenticado-en-mlflow).

@@ -28,7 +28,7 @@ Extensión RMM+ de DataComm para ScreenConnect. La ficha CVE incluye todas las v
 
 ## Descripción
 
-ConnectWise ha publicado 2 vulnerabilidades de severidad crítica asociadas a ScreenConnect, una en el...
+ConnectWise ha publicado 2 vulnerabilidades de severidad crítica asociadas a ScreenConnect, una en el cliente y otra en la extensión de terceros RMM+. Estas podrían permitir transferir y ejecutar archivos en determinadas sesiones o enviar comandos a los equipos gestionados.
 
 ## Solución
 

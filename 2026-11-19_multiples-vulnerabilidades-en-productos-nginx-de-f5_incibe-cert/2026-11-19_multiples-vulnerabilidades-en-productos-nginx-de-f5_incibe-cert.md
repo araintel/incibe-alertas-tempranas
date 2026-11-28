@@ -28,7 +28,7 @@ NGINX Plus, incluidas versiones de R33 a R36, según el CVE, y versiones de R37 
 
 ## Descripción
 
-Xint.io, Rapid7, Wiz Research e Ikotas Labs figuran entre los investigadores reconocidos por F5. La...
+Xint.io, Rapid7, Wiz Research e Ikotas Labs figuran entre los investigadores reconocidos por F5. La actualización extraordinaria corrige 10 vulnerabilidades, 5 de severidad crítica, 1 alta y 4 medias, según CVSS 4.0. Los 5 fallos críticos podrían permitir a un atacante sin autenticar interrumpir el servicio y, en determinadas configuraciones, ejecutar código con los permisos del proceso de trabajo de NGINX.
 
 ## Solución
 

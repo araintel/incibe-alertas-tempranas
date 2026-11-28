@@ -28,7 +28,7 @@ flowise-components versiones 3.1.2 y anteriores, según la vulnerabilidad.
 
 ## Descripción
 
-Flowise ha publicado 10 vulnerabilidades de severidad crítica que, en caso de ser explotadas, podrían...
+Flowise ha publicado 10 vulnerabilidades de severidad crítica que, en caso de ser explotadas, podrían permitir a un atacante la ejecución de código arbitrario, la lectura de información sensible, el robo de credenciales, la evasión del aislamiento (sandbox excape), la escalada de privilegios o el compromiso completo del servidor que aloja Flowise.
 
 ## Solución
 

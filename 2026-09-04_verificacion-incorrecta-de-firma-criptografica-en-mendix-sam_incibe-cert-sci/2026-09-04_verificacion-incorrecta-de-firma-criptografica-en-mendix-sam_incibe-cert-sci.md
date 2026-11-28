@@ -30,7 +30,7 @@ Mendix SAML (Mendix 11 compatible): versiones anteriores a la V4.2.3.
 
 ## Descripción
 
-Siemens ha publicado 1 vulnerabilidad de severidad alta que, en caso de ser explotada, podría permitir a...
+Siemens ha publicado 1 vulnerabilidad de severidad alta que, en caso de ser explotada, podría permitir a un atacante realizar un secuestro de cuentas.
 
 ## Solución
 

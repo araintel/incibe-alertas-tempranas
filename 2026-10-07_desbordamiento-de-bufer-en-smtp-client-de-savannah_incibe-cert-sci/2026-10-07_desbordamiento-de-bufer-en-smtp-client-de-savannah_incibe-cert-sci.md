@@ -26,7 +26,7 @@ Savannah lwIP SMTP Client, versión 2.2.1.
 
 ## Descripción
 
-xchglabs ha informado sobre una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría...
+xchglabs ha informado sobre una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante remoto provocar un fallo en el dispositivo o ejecutar código.
 
 ## Solución
 

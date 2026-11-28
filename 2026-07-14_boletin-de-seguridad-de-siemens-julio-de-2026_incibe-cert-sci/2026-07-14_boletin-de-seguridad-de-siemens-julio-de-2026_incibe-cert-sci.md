@@ -9,7 +9,7 @@ fecha_publicacion_iso: "2026-07-14T00:00:00+00:00"
 categoria_especifica: alerta_temprana
 categorias: ["Avisos SCI"]
 etiquetas: ["Acceso no autorizado", "Actualización", "Escalada de privilegios", "Siemens", "Sistemas de control industrial", "Vulnerabilidad"]
-cve: ["CVE-2016-9841", "CVE-2022-23303", "CVE-2022-37434", "CVE-2023-45853", "CVE-2025-15467", "CVE-2026-56451", "CVE-2026-7891"]
+cve: ["CVE-2016-9841", "CVE-2022-23303", "CVE-2022-37434", "CVE-2023-45853", "CVE-2025-15467", "CVE-2026-56451"]
 territorio: "Internacional"
 identificador: "INCIBE-2026-483"
 importancia: "Crítica"
@@ -58,7 +58,7 @@ Para conocer las versiones afectadas, se recomienda consultar los enlaces de la 
 
 ## Descripción
 
-Siemens ha publicado su boletín mensual de seguridad en el que se incluyen 377 vulnerabilidades: 18 de...
+Siemens ha publicado su boletín mensual de seguridad en el que se incluyen 377 vulnerabilidades: 18 de severidad crítica y 122 de severidad alta. Estas vulnerabilidades afectan a varios de sus productos y su explotación podría permitir a un atacante obtener acceso completo a la aplicación, omitir restricciones del sistema, ejecutar comandos de root o escalar privilegios.
 
 ## Solución
 
@@ -73,7 +73,6 @@ Actualizar a la última versión disponible indicada por el fabricante.
 | [CVE-2022-37434](https://www.cve.org/CVERecord?id=CVE-2022-37434) | Crítica | No | Siemens |
 | [CVE-2023-45853](https://www.cve.org/CVERecord?id=CVE-2023-45853) | Crítica | No | Siemens |
 | [CVE-2022-23303](https://www.cve.org/CVERecord?id=CVE-2022-23303) | Crítica | No | Siemens |
-| [CVE-2026-7891](https://www.cve.org/CVERecord?id=CVE-2026-7891) | Crítica | No | Siemens |
 | [CVE-2025-15467](https://www.cve.org/CVERecord?id=CVE-2025-15467) | Crítica | No | Siemens |
 
 Más información en el [aviso original de INCIBE-CERT](https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/boletin-de-seguridad-de-siemens-julio-de-2026).

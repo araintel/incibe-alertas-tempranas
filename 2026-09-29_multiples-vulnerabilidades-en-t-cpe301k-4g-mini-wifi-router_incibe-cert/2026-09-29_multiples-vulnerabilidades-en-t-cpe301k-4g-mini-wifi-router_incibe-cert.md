@@ -26,7 +26,13 @@ T-CPE301K 4G Mini WiFi Router (Dbit).
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de 2 vulnerabilidades, 1 de severidad crítica y 1 de severidad alta...
+INCIBE ha coordinado la publicación de 2 vulnerabilidades, 1 de severidad crítica y 1 de severidad alta, que afectan a T-CPE301K 4G Mini WiFi Router de Shenzhen Dbit Network Equipment, un router portátil que utiliza una tarjeta SIM 4G para crear una red Wi-Fi. Las vulnerabilidades han sido descubiertas por Marcos González Sanz (mrk).
+
+A estas vulnerabilidades se les han asignado los siguientes códigos, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE de cada vulnerabilidad:
+
+[CVE-2026-7192](https://www.cve.org/CVERecord?id=CVE-2026-7192): CVSS v4.0: 9.3 | CVSS AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N | CWE-121
+
+[CVE-2026-7193](https://www.cve.org/CVERecord?id=CVE-2026-7193): CVSS v4.0: 8.6 | CVSS AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N | CWE-798
 
 ## Solución
 

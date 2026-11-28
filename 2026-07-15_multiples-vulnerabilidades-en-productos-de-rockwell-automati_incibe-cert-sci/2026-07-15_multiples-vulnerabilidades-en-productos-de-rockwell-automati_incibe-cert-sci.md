@@ -56,7 +56,7 @@ Flex 5000® Adapter (5094-AENTR y variantes) : v6.011.
 
 ## Descripción
 
-Rockwell Automation ha publicado 19 vulnerabilidades: 1 de severidad crítica, 15 altas y 3 medias. Su...
+Rockwell Automation ha publicado 19 vulnerabilidades: 1 de severidad crítica, 15 altas y 3 medias. Su explotación podría permitir a un atacante ejecutar código arbitrario, provocar condiciones de denegación de servicio, suplantar usuarios autenticados o inyectar código malicioso, entre otros impactos.
 
 ## Solución
 

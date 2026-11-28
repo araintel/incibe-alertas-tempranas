@@ -26,7 +26,9 @@ Advanced Batch Management (ABM), versiones 1.0, 1.1, 1.1b, 1.2 y 1.2.1, cuando i
 
 ## Descripción
 
-ABB ha publicado una vulnerabilidad de severidad crítica en el decodificador Brotli de Node.js utilizado...
+ABB ha publicado una vulnerabilidad de severidad crítica en el decodificador Brotli de Node.js utilizado por Advanced Batch Management. Su explotación podría permitir interrumpir el servicio, divulgar memoria del proceso o ejecutar código arbitrario.
+
+En la configuración estándar revisada, ABB no ha identificado una vía predeterminada para alcanzar el decodificador vulnerable; los nodos y flujos personalizados requieren una revisión específica.
 
 ## Solución
 

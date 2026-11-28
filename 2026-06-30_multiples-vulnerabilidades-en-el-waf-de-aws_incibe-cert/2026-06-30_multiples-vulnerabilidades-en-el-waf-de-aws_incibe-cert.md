@@ -28,7 +28,7 @@ Amazon CloudFront ([CVE-2026-13762](https://www.cve.org/CVERecord?id=CVE-2026-13
 
 ## Descripción
 
-AWS ha publicado 2 vulnerabilidades de severidad alta que, en caso de ser explotadas, podrían permitir a...
+AWS ha publicado 2 vulnerabilidades de severidad alta que, en caso de ser explotadas, podrían permitir a un atacante omitir reglas administradas por AWS WAF.
 
 ## Solución
 

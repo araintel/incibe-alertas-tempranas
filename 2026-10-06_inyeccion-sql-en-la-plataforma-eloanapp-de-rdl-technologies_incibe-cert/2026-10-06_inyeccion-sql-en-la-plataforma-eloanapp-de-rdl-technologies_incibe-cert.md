@@ -26,7 +26,11 @@ Plataforma eLoanApp.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta a la plataforma...
+INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta a la plataforma eLoanApp de RDL Technologies, software para la gestión de préstamos. La vulnerabilidad ha sido descubierta por Gonzalo Aguilar García (6h4ack).
+
+A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE:
+
+[CVE-2026-4889](https://www.cve.org/CVERecord?id=CVE-2026-4889): CVSS v4.0: 7.8 | CVSS AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:H/SI:L/SA:L | CWE-89
 
 ## Solución
 

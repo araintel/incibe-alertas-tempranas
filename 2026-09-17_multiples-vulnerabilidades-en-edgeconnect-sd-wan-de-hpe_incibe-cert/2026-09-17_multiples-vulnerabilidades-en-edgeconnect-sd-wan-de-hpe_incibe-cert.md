@@ -42,7 +42,7 @@ Orchestrator 9.4.x: versiones 9.4.10 y anteriores.
 
 ## Descripción
 
-HPE ha publicado un aviso de seguridad que contiene 39 vulnerabilidades: 6 de severidad crítica, 18 de...
+HPE ha publicado un aviso de seguridad que contiene 39 vulnerabilidades: 6 de severidad crítica, 18 de severidad alta y 15 de severidad media. La explotación de las vulnerabilidades críticas podría permitir a atacantes remotos, dependiendo del caso, ejecutar código arbitrario, obtener privilegios administrativos, acceder a información sensible o comprometer completamente los sistemas afectados.
 
 ## Solución
 

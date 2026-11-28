@@ -28,7 +28,7 @@ FreshWay D: Microsoft Windows 10 LTSC 2019 carece de KB5005112, Microsoft Window
 
 ## Descripción
 
-CERT@VDE, en colaboración con Mettler-Toledo, ha publicado 10 vulnerabilidades: 9 de severidad alta y 1...
+CERT@VDE, en colaboración con Mettler-Toledo, ha publicado 10 vulnerabilidades: 9 de severidad alta y 1 de severidad media que, en caso de ser explotadas, podrían permitir a un atacante realizar una escalada de privilegios, ejecutar código, divulgar información o suplantar una identidad a través de una red.
 
 ## Solución
 

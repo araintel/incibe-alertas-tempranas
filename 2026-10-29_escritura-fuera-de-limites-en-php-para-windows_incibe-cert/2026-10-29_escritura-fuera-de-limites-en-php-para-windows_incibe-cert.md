@@ -28,7 +28,7 @@ La extensión cURL puede alcanzar el decodificador vulnerable si se habilita la 
 
 ## Descripción
 
-Khai Tran y Sylvie Mayer, de OpenAI Codex Security, han informado sobre 1 vulnerabilidad de severidad...
+Khai Tran y Sylvie Mayer, de OpenAI Codex Security, han informado sobre 1 vulnerabilidad de severidad crítica en Brotli, componente incluido en PHP para Windows, que podría permitir divulgar información, provocar una denegación de servicio o ejecutar código.
 
 ## Solución
 

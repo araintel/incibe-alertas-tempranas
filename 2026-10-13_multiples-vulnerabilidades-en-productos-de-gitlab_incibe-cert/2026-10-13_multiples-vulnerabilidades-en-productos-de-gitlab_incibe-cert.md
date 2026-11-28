@@ -32,7 +32,7 @@ GitLab Community Edition y Enterprise Edition 19.4, versiones anteriores a 19.4.
 
 ## Descripción
 
-Distintos investigadores y miembros del equipo interno de GitLab han informado sobre 24 vulnerabilidades...
+Distintos investigadores y miembros del equipo interno de GitLab han informado sobre 24 vulnerabilidades: una de severidad crítica, 5 de severidad alta, 14 de severidad media y 4 de severidad baja que, en caso de ser explotadas, podrían permitir la ejecución remota de código, eludir controles de autorización, acceder a información confidencial, ejecutar código JavaScript en el navegador de otros usuarios o realizar ataques Server-Side Request Forgery (SSRF).
 
 ## Solución
 

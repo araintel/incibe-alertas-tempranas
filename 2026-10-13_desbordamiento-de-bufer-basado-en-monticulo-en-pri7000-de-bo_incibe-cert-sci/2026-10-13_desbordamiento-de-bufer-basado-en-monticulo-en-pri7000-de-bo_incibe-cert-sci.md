@@ -32,7 +32,7 @@ rama 1.11.19, versiones anteriores a 1.11.19.1.
 
 ## Descripción
 
-Landon Peng, de Lunbun LLC, ha informado sobre una vulnerabilidad de severidad alta que, en caso de ser...
+Landon Peng, de Lunbun LLC, ha informado sobre una vulnerabilidad de severidad alta que, en caso de ser explotada, podría permitir la ejecución de código arbitrario con los privilegios del usuario.
 
 ## Solución
 

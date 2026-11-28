@@ -28,7 +28,7 @@ Es posible que haya versiones anteriores afectadas, pero como carecen de manteni
 
 ## Descripción
 
-Bobby Gould, Lucas Miller y Minh Giang de TrendAI Zero Day Initiative y TrendAI Research han descubierto...
+Bobby Gould, Lucas Miller y Minh Giang de TrendAI Zero Day Initiative y TrendAI Research han descubierto una vulnerabilidad de severidad crítica que, en caso de ser explotada, permite la toma de control del producto por parte de un atacante.
 
 ## Solución
 

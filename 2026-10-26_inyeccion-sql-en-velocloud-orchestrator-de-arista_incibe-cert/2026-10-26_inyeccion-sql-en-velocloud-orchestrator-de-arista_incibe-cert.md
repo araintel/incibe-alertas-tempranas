@@ -34,7 +34,7 @@ Las versiones fuera de soporte no han sido evaluadas. Las instancias alojadas, i
 
 ## Descripción
 
-Arista ha publicado una vulnerabilidad de severidad crítica que permite a usuarios autenticados obtener...
+Arista ha publicado una vulnerabilidad de severidad crítica que permite a usuarios autenticados obtener privilegios de operador en VeloCloud Orchestrator. El fabricante ha confirmado su explotación activa.
 
 ## Solución
 

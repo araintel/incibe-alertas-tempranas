@@ -26,7 +26,7 @@ SPRECON-NDM cuando el componente NagVis utiliza paquetes PHP del sistema anfitri
 
 ## Descripción
 
-Los investigadores lcfr-hax, sagitzadik-wiz, tomash-areion y amyb-oai han informado sobre dos...
+Los investigadores lcfr-hax, sagitzadik-wiz, tomash-areion y amyb-oai han informado sobre dos vulnerabilidades críticas en PHP que podrían permitir ejecutar código de forma remota. Sprecher Automation identifica NagVis como componente afectado en SPRECON-NDM.
 
 ## Solución
 

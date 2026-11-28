@@ -38,7 +38,7 @@ Consultar el boletín del fabricante para identificar el estado de cada producto
 
 ## Descripción
 
-Ryan A., de Calif, Amy Burnett, de OpenAI Codex Security, y el equipo de Wiz han informado sobre 2...
+Ryan A., de Calif, Amy Burnett, de OpenAI Codex Security, y el equipo de Wiz han informado sobre 2 vulnerabilidades de severidad crítica de PHP, conocidas como PHP2Shell. Contec ha confirmado su impacto en diversos productos. Su explotación podría permitir ejecutar código de forma remota sin autenticación.
 
 ## Solución
 

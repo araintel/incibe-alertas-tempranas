@@ -26,7 +26,11 @@ OCSreports versión 2.12.4.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de una vulnerabilidad de severidad media que afecta a OCSreports de...
+INCIBE ha coordinado la publicación de una vulnerabilidad de severidad media que afecta a OCSreports de OCS Inventory, un software libre de código abierto diseñado para gestionar el inventario de activos tecnológicos en una red. La vulnerabilidad ha sido descubierta por Adrián Ferrer Tarí.
+
+A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE:
+
+[CVE-2026-16475](https://www.cve.org/CVERecord?id=CVE-2026-16475): CVSS v4.0: 6.9 | CVSS AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N | CWE-98
 
 ## Solución
 

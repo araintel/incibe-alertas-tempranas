@@ -30,7 +30,7 @@ Joomla 6.0 versión 6.1.2 y anteriores.
 
 ## Descripción
 
-Joomla ha publicado 3 vulnerabilidades: 1 de severidad alta y 2 de severidad media que, en caso de ser...
+Joomla ha publicado 3 vulnerabilidades: 1 de severidad alta y 2 de severidad media que, en caso de ser explotadas, podrían permitir a un atacante la ejecución de código, el acceso a información de contacto restringida o copiar elementos sobre los que no tendría que tener permiso.
 
 ## Solución
 

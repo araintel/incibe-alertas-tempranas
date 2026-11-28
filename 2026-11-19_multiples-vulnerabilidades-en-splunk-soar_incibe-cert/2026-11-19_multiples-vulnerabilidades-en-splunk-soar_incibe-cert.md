@@ -26,7 +26,7 @@ Splunk SOAR en versiones anteriores a 8.8.0.
 
 ## Descripción
 
-Splunk ha publicado 59 vulnerabilidades, 2 de severidad crítica, 25 altas, 29 medias y 3 bajas. Su...
+Splunk ha publicado 59 vulnerabilidades, 2 de severidad crítica, 25 altas, 29 medias y 3 bajas. Su explotación podría permitir a usuarios con determinados permisos ejecutar código con la cuenta de servicio de Splunk SOAR, alterar automatizaciones de respuesta a incidentes o acceder a información de otros usuarios o entornos.
 
 ## Solución
 

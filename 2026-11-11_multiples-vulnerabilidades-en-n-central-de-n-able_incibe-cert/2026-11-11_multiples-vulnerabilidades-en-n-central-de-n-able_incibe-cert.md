@@ -26,7 +26,7 @@ Servidores N-central con versiones anteriores a 2026.4 Hotfix 2, compilación 20
 
 ## Descripción
 
-N-able ha publicado una actualización que corrige 7 vulnerabilidades en N-central, 2 de severidad crítica...
+N-able ha publicado una actualización que corrige 7 vulnerabilidades en N-central, 2 de severidad crítica y 5 altas. Los fallos críticos podrían permitir manipular el procesamiento de esquemas XML o hacer que el servidor envíe peticiones a otros sistemas.
 
 ## Solución
 

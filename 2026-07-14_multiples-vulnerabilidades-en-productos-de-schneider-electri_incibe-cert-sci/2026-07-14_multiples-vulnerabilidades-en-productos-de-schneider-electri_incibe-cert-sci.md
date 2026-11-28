@@ -28,7 +28,7 @@ EcoStruxure™ Cybersecurity Admin Expert (CAE) versiones 4.2.0 y anteriores.
 
 ## Descripción
 
-Michael Heinz y Ruben Santamarta han reportado 2 vulnerabilidades de severidad alta en productos de...
+Michael Heinz y Ruben Santamarta han reportado 2 vulnerabilidades de severidad alta en productos de Schneider Electric que, en caso de ser explotadas, podrían permitir a un atacante provocar la ejecución arbitraria de código, eludir mecanismos de autenticación, escalar privilegios y acceder de forma no autorizada a credenciales y dispositivos gestionados.
 
 ## Solución
 

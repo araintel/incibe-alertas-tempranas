@@ -34,7 +34,7 @@ FortiSandbox PaaS 4.4, todas las versiones.
 
 ## Descripción
 
-Gwendal Guégniaud y Adham El Karn, de Fortinet Product Security, junto con Jason McFadyen, de TrendAI...
+Gwendal Guégniaud y Adham El Karn, de Fortinet Product Security, junto con Jason McFadyen, de TrendAI Research, han informado sobre 2 vulnerabilidades de severidad crítica que, en caso de ser explotadas, podrían permitir a un atacante remoto no autenticado ejecutar código o comandos no autorizados y eludir la autenticación.
 
 ## Solución
 

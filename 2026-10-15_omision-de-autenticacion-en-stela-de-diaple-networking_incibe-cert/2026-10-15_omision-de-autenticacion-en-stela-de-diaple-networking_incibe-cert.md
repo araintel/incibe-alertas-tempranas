@@ -26,7 +26,11 @@ Stela, versiones anteriores a 1.60.1.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de una vulnerabilidad de severidad crítica que afecta a Stela de...
+INCIBE ha coordinado la publicación de una vulnerabilidad de severidad crítica que afecta a Stela de Diaple Networking, un software de gestión de eventos e instituciones. La vulnerabilidad ha sido descubierta por Xavi Márquez Gonzalez.
+
+La puntuación base CVSS v4.0, el vector y el tipo de vulnerabilidad CWE son los siguientes:
+
+[CVE-2026-101287](https://www.cve.org/CVERecord?id=CVE-2026-101287): CVSS v4.0: 9.3 | CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N | CWE-565
 
 ## Solución
 

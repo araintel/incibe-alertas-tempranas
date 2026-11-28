@@ -30,7 +30,7 @@ IndustrialPI OS 25.12.2025 instalado en IndustrialPI 4 versión: linux-image-rev
 
 ## Descripción
 
-CERT@VDE, en coordinación con Pilz, ha publicado varias vulnerabilidades en el kernel de Linux utilizado...
+CERT@VDE, en coordinación con Pilz, ha publicado varias vulnerabilidades en el kernel de Linux utilizado en IndustrialPI, cuya explotación podría permitir a un atacante tomar el control del dispositivo.
 
 ## Solución
 

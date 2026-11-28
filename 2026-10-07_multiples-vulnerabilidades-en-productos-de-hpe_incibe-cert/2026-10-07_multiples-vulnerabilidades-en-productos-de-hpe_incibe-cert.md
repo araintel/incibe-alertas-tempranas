@@ -30,7 +30,7 @@ HPE Networking ClearPass Policy Manager (CPPM), versiones 6.11.15 y anteriores.
 
 ## Descripción
 
-HPE ha publicado 37 vulnerabilidades: 16 de severidad crítica, 12 de severidad alta y 9 de severidad...
+HPE ha publicado 37 vulnerabilidades: 16 de severidad crítica, 12 de severidad alta y 9 de severidad media que, en caso de ser explotadas, podrían permitir eludir la autenticación, obtener acceso administrativo, ejecutar código o comandos, elevar privilegios, consultar o modificar archivos, acceder a información confidencial o provocar una denegación de servicio (DoS). Una de las vulnerabilidades fue notificada por Haxship1337.
 
 ## Solución
 

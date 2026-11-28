@@ -26,7 +26,7 @@ Versiones desde SOLIDWORKS Desktop Release 2024 hasta SOLIDWORKS Desktop Release
 
 ## Descripción
 
-SOLIDWORKS ha publicado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría...
+SOLIDWORKS ha publicado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante escribir archivos arbitrarios en el servidor.
 
 ## Solución
 

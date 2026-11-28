@@ -56,7 +56,7 @@ Triple-X PROFINET+DALI.
 
 ## Descripción
 
-CERT@VDE en coordinacion con MBS han publicado 11 vulnerabildades: una de severidad critica y 10 medias...
+CERT@VDE en coordinacion con MBS han publicado 11 vulnerabildades: una de severidad critica y 10 medias, que en caso de ser explotadas, podrian permitir a un atacatante eliminar archivos arbitrariamente, incluir archivos locales o finalizar procesos del sistema.
 
 ## Solución
 

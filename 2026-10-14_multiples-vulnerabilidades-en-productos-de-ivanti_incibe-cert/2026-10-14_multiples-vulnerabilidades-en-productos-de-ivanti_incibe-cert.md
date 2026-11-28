@@ -9,7 +9,7 @@ fecha_publicacion_iso: "2026-10-14T00:00:00+00:00"
 categoria_especifica: alerta_temprana
 categorias: ["Avisos de seguridad"]
 etiquetas: ["0day", "Acceso no autorizado", "Actualización", "Código arbitrario", "Divulgación de información", "Explotación", "Path Traversal", "RCE", "VPN", "Vulnerabilidad"]
-cve: ["CVE-2026-104935", "CVE-2026-106042", "CVE-2026-109412"]
+cve: ["CVE-2026-104935", "CVE-2026-106042", "CVE-2026-109412", "CVE-2026-111357", "CVE-2026-118527"]
 territorio: "Internacional"
 identificador: "INCIBE-2026-737"
 importancia: "Alta"
@@ -22,11 +22,15 @@ url_original: "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiple
 
 ## Recursos afectados
 
-Ivanti Connect Secure:25.1.1.1 y anteriores;
+[Actualización 03/11/2026]
 
-25.1.2.2 y anteriores;
+La ampliación del aviso de Connect Secure afecta a:
 
-22.8R2.4 y anteriores de la rama 22.8.X.
+La rama 25.1.1 anterior a 25.1.1.3.
+
+La rama 22.8 anterior a 22.8R2.6.
+
+Se conserva la afectación ya publicada de la rama 25.1.2 por [CVE-2026-104935](https://www.cve.org/CVERecord?id=CVE-2026-104935) y su migración a una versión corregida de 25.1.3.
 
 Ivanti Xtraction, versiones 2026.2.1 y anteriores.
 
@@ -36,30 +40,44 @@ Las versiones 22.7R2.14 y anteriores de Ivanti Connect Secure no están afectada
 
 ## Descripción
 
-Ivanti ha publicado 7 vulnerabilidades: 2 de severidad crítica, 3 de severidad alta y 2 de severidad...
+Ivanti ha publicado 7 vulnerabilidades: 2 de severidad crítica, 3 de severidad alta y 2 de severidad media que, en caso de ser explotadas, podrían permitir la ejecución de comandos arbitrarios, la obtención de credenciales, el acceso a archivos, la modificación de directorios o sitios de confianza y la divulgación de información sensible.
+
+Ivanti ha confirmado la explotación activa y limitada de [CVE-2026-104935](https://www.cve.org/CVERecord?id=CVE-2026-104935), que afecta a Ivanti Connect Secure. El fabricante no tiene constancia de que las vulnerabilidades de Xtraction o Neurons Patch para Intune estén siendo explotadas.
+
+[Actualización 03/11/2026]
+
+Volexity ha identificado una cadena de explotación en Ivanti Connect Secure que permite obtener ejecución de código con privilegios de root sin autenticación. A [CVE-2026-104935](https://www.cve.org/CVERecord?id=CVE-2026-104935) se añaden [CVE-2026-111357](https://www.cve.org/CVERecord?id=CVE-2026-111357) y [CVE-2026-118527](https://www.cve.org/CVERecord?id=CVE-2026-118527); las 3 presentan explotación conocida.
+
+El aviso agrupa ahora 9 vulnerabilidades: 2 críticas, 4 altas y 3 medias. No se ha confirmado explotación de las vulnerabilidades de Xtraction o Neurons Patch for Intune.
 
 ## Solución
 
 Aplicar las siguientes actualizaciones:
 
-Ivanti Connect Secure 25.1.1.1 y anteriores: actualizar a la versión 25.1.1.2;
+[Actualización 03/11/2026]
 
-Ivanti Connect Secure 25.1.2.2 y anteriores: actualizar a la versión 25.1.3.0, 25.1.3.1 o posterior;
+Connect Secure:
 
-Ivanti Connect Secure 22.8R2.4 y anteriores: actualizar a la versión 22.8R2.5. Ivanti recomienda migrar posteriormente a la rama 25.1;
+Rama 25.1.1: 25.1.1.3.
+
+Rama 22.8: 22.8R2.6; se recomienda migrar a la rama 25.1 compatible.
+
+Instalaciones de 25.1.2 afectadas por [CVE-2026-104935](https://www.cve.org/CVERecord?id=CVE-2026-104935): migrar a 25.1.3.1 o una versión posterior corregida y compatible.
+
+Las versiones 25.1.1.2 y 22.8R2.5 no corrigen las 2 vulnerabilidades añadidas. Un resultado limpio de Integrity Checker Tool no descarta esta cadena: la actividad observada modifica memoria y restaura después la configuración. Ante sospechas, preservar las evidencias e investigar el dispositivo.
 
 Ivanti Xtraction 2026.2.1 y anteriores: actualizar a la versión 2026.4.
 
 La corrección para Ivanti Neurons Patch for Intune fue aplicada automáticamente en todos los entornos en la nube el 16 de septiembre de 2026. Como medida preventiva, Ivanti recomienda rotar el secreto de cliente asociado al registro de la aplicación de Microsoft Entra ID utilizado por Patch for Intune Application Publisher.
 
-Para Ivanti Connect Secure, se recomienda ejecutar regularmente la herramienta Integrity Checker Tool y revisar los indicadores de compromiso publicados por Volexity. Antes de actualizar un dispositivo sospechoso, deben preservarse los registros, las copias de configuración y las imágenes del sistema necesarias para una posible investigación.
-
 ## CVE
 
 | CVE | Severidad | Explotación | Fabricante |
 |---|---|---|---|
-| [CVE-2026-104935](https://www.cve.org/CVERecord?id=CVE-2026-104935) | Alta | Si | IVANTI |
 | [CVE-2026-106042](https://www.cve.org/CVERecord?id=CVE-2026-106042) | Crítica | No | IVANTI |
 | [CVE-2026-109412](https://www.cve.org/CVERecord?id=CVE-2026-109412) | Crítica | No | IVANTI |
+| [CVE-2026-104935](https://www.cve.org/CVERecord?id=CVE-2026-104935) | Alta | Si | IVANTI |
+| [CVE-2026-111357](https://www.cve.org/CVERecord?id=CVE-2026-111357) | Alta | Si | IVANTI |
+| [CVE-2026-118527](https://www.cve.org/CVERecord?id=CVE-2026-118527) | Media | Si | IVANTI |
 
 Más información en el [aviso original de INCIBE-CERT](https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-ivanti-4).

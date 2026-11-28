@@ -28,7 +28,7 @@ Los dispositivos y el software médicos, así como los productos Dräger Service
 
 ## Descripción
 
-Dräger ha publicado una evaluación sobre 2 vulnerabilidades de severidad crítica de PHP. REGARD 7000 OPC...
+Dräger ha publicado una evaluación sobre 2 vulnerabilidades de severidad crítica de PHP. REGARD 7000 OPC UA Server es el único producto de seguridad industrial identificado como afectado en dicha evaluación. La explotación de los fallos de PHP podría permitir ejecutar código remoto.
 
 ## Solución
 

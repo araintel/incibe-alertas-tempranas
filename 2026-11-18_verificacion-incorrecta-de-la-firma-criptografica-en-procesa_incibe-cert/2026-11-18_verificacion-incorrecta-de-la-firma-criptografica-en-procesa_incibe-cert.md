@@ -26,7 +26,7 @@ Procesadores AMD Zeppelin de las arquitecturas Zen de primera generación (Zen 1
 
 ## Descripción
 
-Matteo Rizzo, de Google, ha informado sobre 1 vulnerabilidad de severidad crítica en la ROM de arranque...
+Matteo Rizzo, de Google, ha informado sobre 1 vulnerabilidad de severidad crítica en la ROM de arranque del PSP de AMD. Un atacante con acceso local a la memoria flash SPI podría ejecutar firmware sin firmar con los máximos privilegios del procesador de seguridad. Esto podría exponer información, comprometer la integridad de la cadena de arranque o dejar el sistema inoperativo de forma persistente.
 
 ## Solución
 

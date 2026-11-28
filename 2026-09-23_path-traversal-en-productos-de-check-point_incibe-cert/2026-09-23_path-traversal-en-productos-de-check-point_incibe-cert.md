@@ -38,7 +38,9 @@ R80, R80.10, R80.20, R80.30, R80.40 y R81 (todas EoS).
 
 ## Descripción
 
-Check Point ha publicado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría...
+Check Point ha publicado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante remoto no autenticado cargar y ejecutar scripts arbitrarios en el servidor de administración afectado.
+
+Check Point ha confirmado la explotación activa de esta vulnerabilidad contra un número reducido de clientes.
 
 ## Solución
 

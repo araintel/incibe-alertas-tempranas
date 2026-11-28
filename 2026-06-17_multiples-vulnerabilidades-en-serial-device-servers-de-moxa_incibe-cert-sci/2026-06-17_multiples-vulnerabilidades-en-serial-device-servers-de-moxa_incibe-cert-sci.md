@@ -56,7 +56,7 @@ Firmware v1.5 y anteriores;
 
 ## Descripción
 
-Artur Witek y Remi ONNO junto a Moxa han publicado 4 vulnerabilidades: 2 de severidad alta y 2 medias que...
+Artur Witek y Remi ONNO junto a Moxa han publicado 4 vulnerabilidades: 2 de severidad alta y 2 medias que, en caso de ser explotadas, podrían permitir a un atacante provocar una denegación de servicio (DoS), acceder a información sensible, ejecutar código arbitrario con privilegios elevados o alterar el funcionamiento de los dispositivos afectados.
 
 ## Solución
 

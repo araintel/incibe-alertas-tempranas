@@ -44,7 +44,7 @@ La correspondencia exacta entre referencia y versión figura en los cuadros de p
 
 ## Descripción
 
-ABB ha publicado 2 boletines sobre 2 vulnerabilidades de severidad crítica de PHP que podrían permitir...
+ABB ha publicado 2 boletines sobre 2 vulnerabilidades de severidad crítica de PHP que podrían permitir ejecutar código remoto en Netcon, NAM y productos Arctic afectados.
 
 ## Solución
 

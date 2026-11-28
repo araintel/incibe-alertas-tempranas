@@ -26,7 +26,11 @@ SenNet Datalogger serie 200 V7.0m-1.53h.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta a SenNet...
+INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta a SenNet Datalogger Serie 200 de Satel Iberia, hardware para la monitorización y control de edificios comerciales e industriales. La vulnerabilidad ha sido descubierta por rijndael86.
+
+A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE:
+
+[CVE-2026-5703](https://www.cve.org/CVERecord?id=CVE-2026-5703): CVSS v4.0: 7.1 | CVSS AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N | CWE-35
 
 ## Solución
 

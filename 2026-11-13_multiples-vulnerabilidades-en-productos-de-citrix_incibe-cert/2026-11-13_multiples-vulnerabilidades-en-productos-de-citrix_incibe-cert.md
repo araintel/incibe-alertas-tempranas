@@ -38,7 +38,7 @@ También están afectadas las instancias vulnerables de NetScaler utilizadas en 
 
 ## Descripción
 
-Citrix ha publicado 29 vulnerabilidades, de las cuales 10 son críticas. En caso de ser explotadas podrían...
+Citrix ha publicado 29 vulnerabilidades, de las cuales 10 son críticas. En caso de ser explotadas podrían permitir a un atacante omitir los controles de autenticación o provocar una denegación de servicio
 
 ## Solución
 

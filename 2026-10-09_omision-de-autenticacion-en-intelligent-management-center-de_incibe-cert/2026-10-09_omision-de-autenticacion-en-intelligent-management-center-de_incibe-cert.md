@@ -26,7 +26,7 @@ HPE Intelligent Management Center (iMC), versiones anteriores a 7.3 E0713.
 
 ## Descripción
 
-HPE ha publicado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a...
+HPE ha publicado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante remoto no autenticado eludir los controles de autenticación y acceder o modificar información sensible.
 
 ## Solución
 

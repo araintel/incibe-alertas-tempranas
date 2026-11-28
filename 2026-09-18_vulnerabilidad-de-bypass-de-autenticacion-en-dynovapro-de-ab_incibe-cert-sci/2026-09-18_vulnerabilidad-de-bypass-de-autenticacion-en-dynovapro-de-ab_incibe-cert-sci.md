@@ -26,7 +26,7 @@ ABB dynovaPRO™ cloud system anterior al 27/09/2026 a las 12:00 CEST.
 
 ## Descripción
 
-ABB ha publicado 1 vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a...
+ABB ha publicado 1 vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante remoto no autenticado eludir los mecanismos de autenticación y verificación por correo electrónico para tomar el control de cuentas de usuario.
 
 ## Solución
 

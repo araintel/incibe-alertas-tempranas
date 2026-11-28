@@ -26,7 +26,7 @@ Versiones de Cscape anteriores a 10.2_SP3.
 
 ## Descripción
 
-Michael Heinzl ha informado sobre una vulnerabilidad de severidad alta que, en caso de ser explotada...
+Michael Heinzl ha informado sobre una vulnerabilidad de severidad alta que, en caso de ser explotada, podría permitir a un atacante local divulgar información y ejecutar código arbitrario.
 
 ## Solución
 

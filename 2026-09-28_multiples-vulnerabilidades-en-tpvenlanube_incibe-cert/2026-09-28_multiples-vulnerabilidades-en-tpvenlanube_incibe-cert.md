@@ -26,7 +26,11 @@ TPVEnlanube.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de 3 vulnerabilidades de severidad media que afectan a TPVEnlanube...
+INCIBE ha coordinado la publicación de 3 vulnerabilidades de severidad media que afectan a TPVEnlanube, un software para la gestión de inventarios, almacenes, pedidos y proveedores. Las vulnerabilidades han sido descubiertas por David Padilla Alvarado.
+
+A estas vulnerabilidades se les han asignado los siguientes códigos, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE de cada vulnerabilidad:
+
+Desde [CVE-2026-7170](https://www.cve.org/CVERecord?id=CVE-2026-7170) hasta [CVE-2026-7172](https://www.cve.org/CVERecord?id=CVE-2026-7172): 4.8 | CVSS:4.0/AV:X/AC:X/PR:X/UI:X/S:X/C:X/I:X/A:X | CWE-79
 
 ## Solución
 

@@ -26,7 +26,7 @@ ABB Ability OPTIMAX, ramas 6.4.x y 6.5.x, sin el parche del sistema operativo co
 
 ## Descripción
 
-ABB ha publicado 1 vulnerabilidad de severidad crítica en el subsistema IPv4 del núcleo Linux de ABB...
+ABB ha publicado 1 vulnerabilidad de severidad crítica en el subsistema IPv4 del núcleo Linux de ABB Ability OPTIMAX. Un atacante con acceso de red al producto podría ejecutar código arbitrario o interrumpir el servicio sin autenticación.
 
 ## Solución
 

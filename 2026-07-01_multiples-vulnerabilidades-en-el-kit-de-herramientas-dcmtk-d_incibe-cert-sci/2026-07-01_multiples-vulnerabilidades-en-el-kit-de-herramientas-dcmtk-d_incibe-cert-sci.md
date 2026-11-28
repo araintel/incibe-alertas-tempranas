@@ -26,7 +26,7 @@ DCMTK versión 3.7.0 y anteriores.
 
 ## Descripción
 
-Abhinav Agarwal ha informado sobre 5 vulnerabilidades: 1 de severidad crítica y 4 de severidad alta que...
+Abhinav Agarwal ha informado sobre 5 vulnerabilidades: 1 de severidad crítica y 4 de severidad alta que, en caso de ser explotadas, podrían permitir a un atacante escribir archivos, acceder a información no autorizada, agotar la memoria o provocar el bloqueo de los procesos de cliente o servidor DCMTK afectados.
 
 ## Solución
 

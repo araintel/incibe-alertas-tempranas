@@ -30,7 +30,7 @@ FX5-ENET/IP Ethernet Module FX5-ENET/IP, todas las versiones.
 
 ## Descripción
 
-Mitsubishi ha publicado 2 avisos de seguridad donde informan, en cada uno de ellos, de 1 vulnerabilidad...
+Mitsubishi ha publicado 2 avisos de seguridad donde informan, en cada uno de ellos, de 1 vulnerabilidad de severidad alta que, en caso de ser explotada, podría provocar una denegación de servicio en el dispositivo.
 
 ## Solución
 

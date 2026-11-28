@@ -32,7 +32,7 @@ Rama 19.6, versión 19.6.0.
 
 ## Descripción
 
-Stephan Lipp, de Ada Logics, y Anthropic han informado sobre 1 vulnerabilidad en Ruby que GitLab...
+Stephan Lipp, de Ada Logics, y Anthropic han informado sobre 1 vulnerabilidad en Ruby que GitLab clasifica de severidad crítica. Al procesar determinadas cadenas de texto, una instancia vulnerable podría sufrir la caída del proceso de la aplicación o, en determinadas condiciones, permitir la ejecución remota de código con sus permisos.
 
 ## Solución
 

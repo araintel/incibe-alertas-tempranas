@@ -36,7 +36,7 @@ IBM WebSphere Application Server versiones 9.0.0.0 hasta la 9.0.5.28 incluida.
 
 ## Descripción
 
-IBM ha publicado 4 vulnerabilidades: 1 de severidad crítica y 3 de severidad alta que, en caso de ser...
+IBM ha publicado 4 vulnerabilidades: 1 de severidad crítica y 3 de severidad alta que, en caso de ser explotadas, podrían permitir a un atacante omitir la autenticación o provocar una denegación de servicio.
 
 ## Solución
 

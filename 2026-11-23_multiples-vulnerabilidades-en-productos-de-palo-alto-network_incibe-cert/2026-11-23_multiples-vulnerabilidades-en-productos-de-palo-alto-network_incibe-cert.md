@@ -32,7 +32,7 @@ PAN-OS 11.2, desde 11.2.8 hasta la corrección correspondiente a su línea de ma
 
 ## Descripción
 
-Xint.io, junto con otros investigadores, ha informado sobre 2 vulnerabilidades de severidad crítica en el...
+Xint.io, junto con otros investigadores, ha informado sobre 2 vulnerabilidades de severidad crítica en el componente NGINX que utilizan PAN-OS y Panorama. Si HTTP/2 está habilitado, un atacante remoto sin autenticar podría interrumpir el servicio y, en determinadas condiciones, ejecutar código con los permisos del proceso afectado. Palo Alto Networks indica que no tiene constancia de explotación maliciosa.
 
 ## Solución
 

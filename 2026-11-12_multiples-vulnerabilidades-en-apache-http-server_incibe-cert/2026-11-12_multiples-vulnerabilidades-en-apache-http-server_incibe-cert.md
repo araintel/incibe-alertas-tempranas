@@ -30,7 +30,7 @@ Apache HTTP Server 2.4.69 y 2.4.70 con mod_vhost_alias.
 
 ## Descripción
 
-Anthropic y los investigadores Anthony Weems y Simon Scannell, de Google Cloud Vulnerability Research...
+Anthropic y los investigadores Anthony Weems y Simon Scannell, de Google Cloud Vulnerability Research, han informado sobre una vulnerabilidad que podría permitir la ejecución remota de código en Apache HTTP Server. La versión 2.4.71 corrige 3 vulnerabilidades, 1 de severidad crítica, 1 alta y 1 baja.
 
 ## Solución
 

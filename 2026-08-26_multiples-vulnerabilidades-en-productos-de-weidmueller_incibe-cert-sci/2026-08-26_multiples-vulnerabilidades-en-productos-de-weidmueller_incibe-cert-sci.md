@@ -30,7 +30,7 @@ IE-SR-2TX-WL-4G-US-V: versiones del firmware IE-SR-2TX-WL-4G posteriores a la 1.
 
 ## Descripción
 
-Weidmueller ha publicado 2 vulnerabilidades: 1 de severidad crítica y 1 de severidad alta que, en caso de...
+Weidmueller ha publicado 2 vulnerabilidades: 1 de severidad crítica y 1 de severidad alta que, en caso de ser explotadas, podrían permitir a un atacante realizar una inyección de comandos del sistema operativo, una manipulación limitada de la configuración, provocar una fuga de información limitada o, potencialmente, la pérdida total de disponibilidad.
 
 ## Solución
 

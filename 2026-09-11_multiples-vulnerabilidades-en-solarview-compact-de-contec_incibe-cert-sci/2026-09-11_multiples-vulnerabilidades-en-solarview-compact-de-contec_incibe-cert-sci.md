@@ -28,7 +28,7 @@ SolarView Compact SV-CPT-MC310F versiones anteriores a 9.00.
 
 ## Descripción
 
-Se han publicado 3 vulnerabilidades: 1 de severidad alta y 2 de severidad media que, en caso de ser...
+Se han publicado 3 vulnerabilidades: 1 de severidad alta y 2 de severidad media que, en caso de ser explotadas, podrían permitir a un atacante autenticado ejecutar comandos arbitrarios en el sistema operativo o ejecutar scripts arbitrarios en el navegador web de un usuario autenticado.
 
 ## Solución
 

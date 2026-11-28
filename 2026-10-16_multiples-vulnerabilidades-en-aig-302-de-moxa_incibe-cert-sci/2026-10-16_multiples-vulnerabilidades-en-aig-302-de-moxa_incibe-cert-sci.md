@@ -26,7 +26,7 @@ Moxa AIG-302 Series, versiones de firmware 1.4.0 y anteriores.
 
 ## Descripción
 
-Ievgen Bondarenko ha informado sobre 2 vulnerabilidades: una de severidad alta y una de severidad media...
+Ievgen Bondarenko ha informado sobre 2 vulnerabilidades: una de severidad alta y una de severidad media que, en caso de ser explotadas, podrían permitir el acceso a información confidencial, incluido material criptográfico, o comprometer la confidencialidad e integridad de las comunicaciones.
 
 ## Solución
 

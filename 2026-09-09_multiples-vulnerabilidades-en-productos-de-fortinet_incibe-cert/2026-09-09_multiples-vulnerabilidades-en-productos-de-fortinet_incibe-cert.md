@@ -28,7 +28,7 @@ FortiPAM Chrome Extension: todas las versiones anteriores a 8.0 y 7.4.
 
 ## Descripción
 
-Cameron Milstead de Fortinet TAC, Kevin Joensen de Baldur Security, Eric Brandel de Target, Dan...
+Cameron Milstead de Fortinet TAC, Kevin Joensen de Baldur Security, Eric Brandel de Target, Dan Rosenqvist de Shelltrail y James Arnott de Bay Area Labs han reportado 2 vulnerabilidades de severidad crítica que, en caso de ser explotadas, podrían permitir redirigir el trafico del navegador o eludir la autenticación.
 
 ## Solución
 

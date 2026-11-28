@@ -34,9 +34,13 @@ Cisco SD-WAN for Government (FedRAMP)
 
 Para un detalle más exhaustivo de las versiones afectadas, se recomienda consultar la tabla del enlace de CISCO de las referencias.
 
+[Actualización 19/06/2026]
+
+Cisco Catalyst SD-WAN: versiones anteriores a 20.9 (incluida), 20.9, 20.10, 20.11, 20.12, 20.13, 20.14, 20.15, 20.16, 20.18 y 26.1.
+
 ## Descripción
 
-CISCO ha publicado un aviso donde informan de una vulnerabilidad de severidad crítica que, en caso de ser...
+CISCO ha publicado un aviso donde informan de una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante no autenticado y en remoto omitir la autenticación y obtener privilegios de administrador en el sistema afectado.
 
 ## Solución
 
@@ -75,6 +79,10 @@ Para conocer la versión del producto se puede ver en la función "Ayuda" (Help)
 Debido a la severidad de esta vulnerabilidad y a que está siendo explotada, se recomienda actualizar lo antes posible.
 
 Importante: Si se sospecha de que el sistema ha podido ser atacado, se recomienda lanzar el comando "request admin-tech" en cada uno de los componentes de control, en la implementación de SD-WAN antes de actualizar. De esta forma quedarán preservados los indicadores de compromiso (IoC). Después de que se haya recopilado el archivo admin-tech, actualizar el software cuanto antes.
+
+[Actualización 19/06/2026]
+
+Actualizar Cisco Catalyst SD-WAN a las siguientes versiones: 20.9: 20.9.9.1, 20.10: 20.12.7.1, 20.11: 20.12.7.1, 20.12: 20.12.5.4, 20.12.6.2 o 20.12.7.1, 20.13: 20.15.5.2, 20.14: 20.15.5.2, 20.15: 20.15.4.4 o 20.15.5.2, 20.16: 20.18.2.2, 20.18: 20.18.2.2, 26.1: 26.1.1.1
 
 ## CVE
 

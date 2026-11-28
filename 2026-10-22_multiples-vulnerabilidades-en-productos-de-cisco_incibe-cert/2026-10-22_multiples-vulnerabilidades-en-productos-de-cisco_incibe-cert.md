@@ -9,7 +9,7 @@ fecha_publicacion_iso: "2026-10-22T00:00:00+00:00"
 categoria_especifica: alerta_temprana
 categorias: ["Avisos de seguridad"]
 etiquetas: ["Actualización", "Cisco", "Comunicaciones y redes", "Vulnerabilidad"]
-cve: ["CVE-2026-76473", "CVE-2026-76474", "CVE-2026-76475", "CVE-2026-76476", "CVE-2026-76477", "CVE-2026-76478", "CVE-2026-76479", "CVE-2026-76481"]
+cve: ["CVE-2026-76466", "CVE-2026-76473", "CVE-2026-76474", "CVE-2026-76475", "CVE-2026-76476", "CVE-2026-76477", "CVE-2026-76478", "CVE-2026-76479", "CVE-2026-76481"]
 territorio: "Internacional"
 identificador: "INCIBE-2026-767"
 importancia: "Crítica"
@@ -36,9 +36,11 @@ Cisco Unified Communications Manager Session Management Edition (Unified CM SME)
 
 Cisco Unity Connection.
 
+Cisco Expressway-C y Cisco Expressway-E.
+
 ## Descripción
 
-Cisco ha publicado 8 vulnerabilidades: 3 de severidad crítica y 5 de severidad alta, que en caso de ser...
+Cisco ha publicado 9 vulnerabilidades: 4 de severidad crítica y 5 de severidad alta, que en caso de ser explotadas podrían poner en riesgo la confidencialidad, integridad y disponibilidad o provocar una ejecución remota de código.
 
 ## Solución
 
@@ -48,6 +50,8 @@ Versión 15: actualizar a 15SU5.
 
 Versión 14: migrar a una versión corregida.
 
+Para Cisco Expressway-C y Cisco Expressway-E actualizar a X15.5.20.
+
 No hay soluciones alternativas para estas vulnerabilidades. Para comprobar las versiones afectadas y las instrucciones de actualización, consultar la información de versiones corregidas del boletín de Cisco.
 
 ## CVE
@@ -56,6 +60,7 @@ No hay soluciones alternativas para estas vulnerabilidades. Para comprobar las v
 |---|---|---|---|
 | [CVE-2026-76473](https://www.cve.org/CVERecord?id=CVE-2026-76473) | Crítica | No | CISCO |
 | [CVE-2026-76474](https://www.cve.org/CVERecord?id=CVE-2026-76474) | Crítica | No | CISCO |
+| [CVE-2026-76466](https://www.cve.org/CVERecord?id=CVE-2026-76466) | Crítica | Sí | CISCO |
 | [CVE-2026-76475](https://www.cve.org/CVERecord?id=CVE-2026-76475) | Crítica | No | CISCO |
 | [CVE-2026-76476](https://www.cve.org/CVERecord?id=CVE-2026-76476) | Alta | No | CISCO |
 | [CVE-2026-76477](https://www.cve.org/CVERecord?id=CVE-2026-76477) | Alta | No | CISCO |

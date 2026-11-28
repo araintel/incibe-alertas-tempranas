@@ -26,7 +26,7 @@ Zoneminder versiones posteriores a la 1.37.48 y anteriores a la 1.38.3.
 
 ## Descripción
 
-Zoneminder ha publicado 1 vulnerabilidad de severidad alta que, en caso de ser explotada, podría permitir...
+Zoneminder ha publicado 1 vulnerabilidad de severidad alta que, en caso de ser explotada, podría permitir a un atacante la realizar una inyección de comandos en el sistema operativo.
 
 ## Solución
 

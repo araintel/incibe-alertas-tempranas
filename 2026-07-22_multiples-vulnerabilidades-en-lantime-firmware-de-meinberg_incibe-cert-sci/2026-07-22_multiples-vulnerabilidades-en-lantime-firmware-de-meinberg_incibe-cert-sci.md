@@ -32,7 +32,7 @@ LANTIME CPU Expansions (LCES).
 
 ## Descripción
 
-Meinberg ha publicado actualizaciones de seguridad para LANTIME Firmware que corrigen 61 vulnerabilidades...
+Meinberg ha publicado actualizaciones de seguridad para LANTIME Firmware que corrigen 61 vulnerabilidades, de las cuales 4 son de severidad alta, 31 de severidad media y 26 de severidad baja. La explotación de estas vulnerabilidades podría permitir desde desbordamientos de memoria y uso de memoria tras su liberación (use-after-free) hasta fugas de información, denegaciones de servicio y otros problemas de seguridad dependiendo del componente afectado y de la configuración del sistema.
 
 ## Solución
 

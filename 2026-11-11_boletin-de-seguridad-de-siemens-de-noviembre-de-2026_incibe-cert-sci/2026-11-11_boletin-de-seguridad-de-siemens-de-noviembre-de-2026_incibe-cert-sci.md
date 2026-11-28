@@ -52,7 +52,7 @@ RUGGEDCOM APE1808 con FortiGate NGFW anterior a V7.6.9.
 
 ## Descripción
 
-Siemens ha publicado 9 boletines de seguridad el 10 de noviembre. En conjunto, describen 9...
+Siemens ha publicado 9 boletines de seguridad el 10 de noviembre. En conjunto, describen 9 vulnerabilidades distintas, 2 de severidad crítica, 5 altas, 1 media y 1 baja. Los fallos podrían permitir ejecutar código, suplantar usuarios o interrumpir servicios.
 
 ## Solución
 

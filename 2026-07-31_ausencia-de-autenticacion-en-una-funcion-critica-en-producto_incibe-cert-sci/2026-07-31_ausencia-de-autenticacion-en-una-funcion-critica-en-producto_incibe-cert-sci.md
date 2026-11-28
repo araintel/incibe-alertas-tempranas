@@ -26,7 +26,7 @@ RCU II+ y Multicarga II anteriores a la versión publicada el 2025-11-24.
 
 ## Descripción
 
-Donald Green, del Southwest Research Institute, ha informado sobre una vulnerabilidad de severidad alta...
+Donald Green, del Southwest Research Institute, ha informado sobre una vulnerabilidad de severidad alta que podría permitir a un atacante obtener el control total del sistema y usarlo indebidamente para acceder o manipular redes y recursos conectados.
 
 ## Solución
 

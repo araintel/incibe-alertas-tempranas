@@ -40,7 +40,7 @@ V32.00–V32.04.
 
 ## Descripción
 
-Rockwell Automation en coordinación con CISA ha reportado 6 vulnerabilidades: 5 de severidad alta y 1 de...
+Rockwell Automation en coordinación con CISA ha reportado 6 vulnerabilidades: 5 de severidad alta y 1 de severidad media que afectan a distintos productos de automatización industrial. Su explotación podría permitir la suplantación de usuarios autorizados, la ejecución arbitraria de código, la modificación no autorizada de configuraciones o provocar condiciones de denegación de servicio (DoS), comprometiendo la disponibilidad e integridad de los sistemas afectados.
 
 ## Solución
 

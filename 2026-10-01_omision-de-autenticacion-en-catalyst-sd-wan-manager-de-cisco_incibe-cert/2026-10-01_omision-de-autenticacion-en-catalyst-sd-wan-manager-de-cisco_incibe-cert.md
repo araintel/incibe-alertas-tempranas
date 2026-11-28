@@ -40,7 +40,9 @@ anteriores a la 20.9;
 
 ## Descripción
 
-Cisco ha publicado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir...
+Cisco ha publicado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante remoto no autenticado eludir la autenticación y acceder a la API de Cisco Catalyst SD-WAN Manager con privilegios de administrador.
+
+Cisco ha confirmado la explotación activa de [CVE-2026-76504](https://www.cve.org/CVERecord?id=CVE-2026-76504).
 
 ## Solución
 

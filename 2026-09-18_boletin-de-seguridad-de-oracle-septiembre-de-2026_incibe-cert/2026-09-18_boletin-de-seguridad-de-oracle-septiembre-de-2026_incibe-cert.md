@@ -82,11 +82,63 @@ Oracle Fusion Middleware Control, versiones 12.2.1.4.0 y 14.1.2.0.0.
 
 Oracle GraalVM Enterprise Edition, versión 21.3.19.1.
 
-Oracle Gra…
+Oracle GraalVM for JDK 17, versión 23.0.13.1.
+
+Oracle GraalVM for JDK 21, versión 23.1.12.1.
+
+Oracle Hyperion Data Relationship Management, versión 11.2.26.0.0.
+
+Oracle Hyperion Financial Management, versión 11.2.26.0.0.
+
+Oracle Identity Manager, versiones 12.2.1.4.0 y 14.1.2.1.0.
+
+Oracle Identity Manager Connector, versiones 12.2.1.4.0 y 14.1.2.1.0.
+
+Oracle Internet Directory, versiones 12.2.1.4.0 y 14.1.2.1.0.
+
+Oracle JDeveloper, versiones 12.2.1.4.0 y 14.1.2.0.0.
+
+Oracle Managed File Transfer, versiones 12.2.1.4.0 y 14.1.2.0.0.
+
+Oracle Middleware Common Libraries and Tools, versiones 12.2.1.4.0, 14.1.1.0.0, 14.1.2.0.0 y 15.1.1.0.0.
+
+Oracle Platform Security for Java, versiones 12.2.1.4.0 y 14.1.2.0.0.
+
+Oracle Product Lifecycle Analytics, versión 3.6.1.
+
+Oracle Utilities Network Management System, versiones 2.4.0.1.0 a 2.4.0.1.33, 2.5.0.1.0 a 2.5.0.1.19, 2.5.0.2.0 a 2.5.0.2.13, 2.6.0.1.0 a 2.6.0.12B y 25.12.0.0.0 a 25.12.0.0.3.
+
+Oracle VM VirtualBox, versión 7.2.16.
+
+Oracle Web Services Manager, versiones 12.2.1.4.0 y 14.1.2.0.0.
+
+Oracle WebCenter Content, versiones 12.2.1.4.0 y 14.1.2.0.0.
+
+Oracle WebCenter Enterprise Capture, versiones 12.2.1.4.0 y 14.1.2.0.0.
+
+Oracle WebCenter Portal, versiones 12.2.1.4.0 y 14.1.2.0.0.
+
+Oracle WebCenter Sites, versiones 12.2.1.4.0 y 14.1.2.0.0.
+
+Oracle WebLogic Server, versiones 12.2.1.4.0, 14.1.1.0.0, 14.1.2.0.0 y 15.1.1.0.0.
+
+PeopleSoft Enterprise CC Common Application Objects, versión 9.2.
+
+PeopleSoft Enterprise FIN Engineering Brazil, versión 9.1.
+
+PeopleSoft Enterprise FIN Inventory Brazil, versión 9.1.
+
+PeopleSoft Enterprise PeopleTools, versiones 8.61 a 8.63.
+
+PeopleSoft Enterprise PRTL Interaction Hub, versión 9.1.
+
+Service Delivery Platform, versiones 12.2.1.4.0 y 14.1.2.0.0.
+
+Siebel Applications, versiones 17.0 a 26.7.
 
 ## Descripción
 
-Oracle ha publicado 672 vulnerabilidades: 104 de severidad crítica, 503 de severidad alta, 58 de...
+Oracle ha publicado 672 vulnerabilidades: 104 de severidad crítica, 503 de severidad alta, 58 de severidad media y 7 de severidad baja que, en caso de ser explotadas, podrían permitir la toma de control de los productos afectados, la ejecución remota de código, el acceso, modificación o divulgación no autorizados de información y provocar una denegación de servicio (DoS).
 
 ## Solución
 

@@ -42,7 +42,7 @@ V2406C (modelos V2406C WL): versión 1.2 y anteriores.
 
 ## Descripción
 
-Moxa ha publicado una vulnerabilidad de severidad alta que, en caso de ser explotada, podría comprometer...
+Moxa ha publicado una vulnerabilidad de severidad alta que, en caso de ser explotada, podría comprometer la información del disco cifrado.
 
 ## Solución
 

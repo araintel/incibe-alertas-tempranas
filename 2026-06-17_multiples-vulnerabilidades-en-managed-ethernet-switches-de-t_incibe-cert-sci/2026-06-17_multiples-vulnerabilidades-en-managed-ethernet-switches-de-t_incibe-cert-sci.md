@@ -32,7 +32,7 @@ TBEN-LL-SE-M2.
 
 ## Descripción
 
-CERT@VDE en coordinación con TURCK han publicado 2 vulnerabilidades: una de severidad crítica y otra alta...
+CERT@VDE en coordinación con TURCK han publicado 2 vulnerabilidades: una de severidad crítica y otra alta que, en caso de ser explotadas, podía provocar un desbordamiento de búfer y el bloqueo del demonio o comprometer el sistema.
 
 ## Solución
 

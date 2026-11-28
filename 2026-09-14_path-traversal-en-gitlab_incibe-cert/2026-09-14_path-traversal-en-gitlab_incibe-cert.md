@@ -32,7 +32,7 @@ Todas las versiones de GitLab desde:
 
 ## Descripción
 
-GitLab ha publicado 1 vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir...
+GitLab ha publicado 1 vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante leer archivos arbitrarios del servidor.
 
 ## Solución
 

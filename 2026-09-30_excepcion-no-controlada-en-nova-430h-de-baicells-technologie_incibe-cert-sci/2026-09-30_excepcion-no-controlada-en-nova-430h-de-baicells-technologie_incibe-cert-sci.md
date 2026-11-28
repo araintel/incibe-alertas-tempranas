@@ -26,7 +26,7 @@ Baicells Nova 430H eNodeB, modelo pBS3101SH, con versiones de firmware BaiBLQ_3.
 
 ## Descripción
 
-Qiqing Huang ha informado sobre una vulnerabilidad de severidad alta que, en caso de ser explotada...
+Qiqing Huang ha informado sobre una vulnerabilidad de severidad alta que, en caso de ser explotada, podría permitir a un atacante provocar una denegación de servicio (DoS) y causar una interrupción temporal de las comunicaciones.
 
 ## Solución
 

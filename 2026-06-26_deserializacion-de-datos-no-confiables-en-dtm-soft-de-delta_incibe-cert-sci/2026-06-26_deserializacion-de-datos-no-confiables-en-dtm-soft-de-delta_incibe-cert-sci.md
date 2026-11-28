@@ -26,7 +26,7 @@ Todas las versiones de DTMSoft.
 
 ## Descripción
 
-Kimiya, de TrendAI Zero Day, ha reportado a una vulnerabilidad de severidad alta que, en caso de ser...
+Kimiya, de TrendAI Zero Day, ha reportado a una vulnerabilidad de severidad alta que, en caso de ser explotada, podría permitir a un atacante ejecutar código arbitrario.
 
 ## Solución
 

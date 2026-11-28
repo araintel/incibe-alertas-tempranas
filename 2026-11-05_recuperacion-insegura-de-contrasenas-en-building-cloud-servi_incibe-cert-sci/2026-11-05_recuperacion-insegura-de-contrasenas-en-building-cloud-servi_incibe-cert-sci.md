@@ -26,7 +26,7 @@ Building Cloud Services, versiones desde 7.19 y anteriores a 7.36.156.
 
 ## Descripción
 
-James Paremain ha informado sobre una vulnerabilidad de severidad crítica en Keycloak que afecta a...
+James Paremain ha informado sobre una vulnerabilidad de severidad crítica en Keycloak que afecta a Building Cloud Services de WAGO. WAGO, en coordinación con CERT@VDE, ha publicado su afectación. Un atacante sin autenticar podría restablecer contraseñas sin completar la verificación del correo electrónico y tomar el control de cuentas de usuario.
 
 ## Solución
 

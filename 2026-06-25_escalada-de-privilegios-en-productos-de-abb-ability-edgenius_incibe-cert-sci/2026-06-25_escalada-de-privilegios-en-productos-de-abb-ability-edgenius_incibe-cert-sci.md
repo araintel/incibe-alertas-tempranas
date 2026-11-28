@@ -30,7 +30,7 @@ Edgenius Server vE1000.
 
 ## Descripción
 
-ABB Ability Edgenius ha publicado una vulnerabilidad de severidad crítica que, en caso de ser explotada...
+ABB Ability Edgenius ha publicado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante local con credenciales válidas o con acceso previo al sistema escalar privilegios hasta obtener permisos de administrador (root). Esto podría permitir al atacante obtener control total del sistema afectado, comprometiendo la confidencialidad, integridad y disponibilidad del entorno.
 
 ## Solución
 

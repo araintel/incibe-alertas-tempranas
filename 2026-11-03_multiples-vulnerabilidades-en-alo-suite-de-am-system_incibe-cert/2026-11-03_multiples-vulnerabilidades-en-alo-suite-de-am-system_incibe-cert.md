@@ -8,7 +8,7 @@ fecha_publicacion: "2026-11-03 00:00:00"
 fecha_publicacion_iso: "2026-11-03T00:00:00+00:00"
 categoria_especifica: alerta_temprana
 categorias: ["Avisos de seguridad"]
-etiquetas: ["Actualización", "CNA", "Escalada de privilegios", "Software", "XSS"]
+etiquetas: ["0day", "Actualización", "CNA", "Escalada de privilegios", "Software", "XSS"]
 cve: ["CVE-2026-108046", "CVE-2026-108047", "CVE-2026-108048", "CVE-2026-108049", "CVE-2026-108050", "CVE-2026-108051", "CVE-2026-108052", "CVE-2026-108053", "CVE-2026-108054", "CVE-2026-108055", "CVE-2026-108056", "CVE-2026-108057", "CVE-2026-108058", "CVE-2026-108059", "CVE-2026-108060"]
 territorio: "Internacional"
 identificador: "INCIBE-2026-827"
@@ -26,7 +26,19 @@ ALO Suite, versión 25_09_15.03_35.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de 15 vulnerabilidades, una de severidad alta y 14 de severidad media...
+INCIBE ha coordinado la publicación de 15 vulnerabilidades, una de severidad alta y 14 de severidad media, que afectan a ALO Suite de AM System, un software de gestión empresarial en la nube. Las vulnerabilidades han sido descubiertas por David Padilla Alvarado.
+
+A estas vulnerabilidades se les han asignado los siguientes códigos, puntuación base CVSS v4.0, vector del CVSS y tipo de vulnerabilidad CWE:
+
+[CVE-2026-108046](https://www.cve.org/CVERecord?id=CVE-2026-108046): CVSS v4.0: 6.9 | CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N | CWE-639
+
+[CVE-2026-108047](https://www.cve.org/CVERecord?id=CVE-2026-108047): CVSS v4.0: 8.6 | CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N | CWE-269
+
+[CVE-2026-108048](https://www.cve.org/CVERecord?id=CVE-2026-108048): CVSS v4.0: 6.9 | CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N | CWE-770
+
+[CVE-2026-108049](https://www.cve.org/CVERecord?id=CVE-2026-108049): CVSS v4.0: 5.1 | CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N | CWE-1021
+
+Desde [CVE-2026-108050](https://www.cve.org/CVERecord?id=CVE-2026-108050) hasta [CVE-2026-108060](https://www.cve.org/CVERecord?id=CVE-2026-108060): CVSS v4.0: 5.1 | CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N | CWE-79
 
 ## Solución
 

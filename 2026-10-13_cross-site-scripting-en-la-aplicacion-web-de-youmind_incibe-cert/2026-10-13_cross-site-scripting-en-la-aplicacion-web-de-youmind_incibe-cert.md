@@ -26,7 +26,11 @@ Aplicación web de YouMind.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de una vulnerabilidad de severidad media que afecta a la aplicación...
+INCIBE ha coordinado la publicación de una vulnerabilidad de severidad media que afecta a la aplicación web de YouMind, un espacio de trabajo y estudio de creación impulsado por inteligencia artificial. La vulnerabilidad ha sido descubierta por Miguel Jiménez Cámara.
+
+A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE:
+
+[CVE-2026-96535](https://www.cve.org/CVERecord?id=CVE-2026-96535): CVSS v4.0: 5.1 | CVSS AV:N/AC:L/AT:N/PR:L/UI:P/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N | CWE-79
 
 ## Solución
 

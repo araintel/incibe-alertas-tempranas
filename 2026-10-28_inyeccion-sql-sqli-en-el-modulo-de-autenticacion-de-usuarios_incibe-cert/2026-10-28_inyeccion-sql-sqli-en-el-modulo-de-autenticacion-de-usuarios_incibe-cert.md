@@ -26,7 +26,11 @@ Módulo de autenticación de usuarios de la plataforma de gestión comercial.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de una vulnerabilidad de severidad crítica, que afecta a módulo de...
+INCIBE ha coordinado la publicación de una vulnerabilidad de severidad crítica, que afecta a módulo de autenticación de usuarios de Futurum Software, plataforma de gestión empresarial en la nube diseñada para crear y administrar negocios de marketing multinivel. La vulnerabilidad ha sido descubierta por Diego González Aguín (Celerx).
+
+A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE:
+
+[CVE-2026-14571](https://www.cve.org/CVERecord?id=CVE-2026-14571): CVSS v4.0: 9.1 | CVSS AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:L/VA:L/SC:H/SI:L/SA:L | CWE-89
 
 ## Solución
 

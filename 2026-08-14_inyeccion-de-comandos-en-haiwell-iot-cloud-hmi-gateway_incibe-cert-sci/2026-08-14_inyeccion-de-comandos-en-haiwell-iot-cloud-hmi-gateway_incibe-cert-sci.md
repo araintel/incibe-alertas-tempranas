@@ -26,7 +26,7 @@ Haiwell IoT Cloud HMI Gateway versión 3.40.1.12
 
 ## Descripción
 
-Fiqram Akmal informó a CISA de una vulnerabilidad crítica que podría permitir a un atacante inyectar y...
+Fiqram Akmal informó a CISA de una vulnerabilidad crítica que podría permitir a un atacante inyectar y ejecutar comandos arbitrarios del sistema operativo con privilegios de administrador.
 
 ## Solución
 

@@ -26,7 +26,11 @@ url_original: "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/cross-si
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de una vulnerabilidad de severidad media que afecta a eCommerce...
+INCIBE ha coordinado la publicación de una vulnerabilidad de severidad media que afecta a eCommerce Platform de BeeTienda, una plataforma diseñada para crear tiendas online de forma rápida, sencilla y profesional. La vulnerabilidad ha sido descubierta por Gonzalo Aguilar García (6h4ack).
+
+A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE:
+
+[CVE-2026-4264](https://www.cve.org/CVERecord?id=CVE-2026-4264): CVSS v4.0: 5.1 | CVSS AV:N/AC:L/AT:N/PR:N/UI:A/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N | CWE-79
 
 ## Solución
 

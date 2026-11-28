@@ -38,7 +38,9 @@ Cloud NGFW y Prisma Access no están afectados.
 
 ## Descripción
 
-Suraj Siddharudh, de Palo Alto Networks, ha informado sobre una vulnerabilidad de severidad alta que, en...
+Suraj Siddharudh, de Palo Alto Networks, ha informado sobre una vulnerabilidad de severidad alta que, en caso de ser explotada, podría permitir a un atacante autenticado ejecutar código arbitrario con privilegios de root en el cortafuegos.
+
+Palo Alto Networks ha observado una explotación muy limitada de esta vulnerabilidad.
 
 ## Solución
 

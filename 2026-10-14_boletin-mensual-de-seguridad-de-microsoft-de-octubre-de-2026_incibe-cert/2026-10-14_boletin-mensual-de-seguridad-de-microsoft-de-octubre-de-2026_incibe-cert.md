@@ -46,7 +46,9 @@ otros productos y componentes de Microsoft.
 
 ## Descripción
 
-Microsoft ha publicado actualizaciones para 1.408 vulnerabilidades: 78 de severidad crítica, 1.329 de...
+Microsoft ha publicado actualizaciones para 1.408 vulnerabilidades: 78 de severidad crítica, 1.329 de severidad alta y una de severidad media que, en caso de ser explotadas, podrían permitir la ejecución remota de código, la elevación de privilegios, la suplantación de identidad, la divulgación de información, la elusión de funciones de seguridad o provocar una denegación de servicio (DoS).
+
+Microsoft ha confirmado la explotación activa de [CVE-2026-96951](https://www.cve.org/CVERecord?id=CVE-2026-96951), una vulnerabilidad de severidad alta que permite eludir una función de seguridad de Windows Shell.
 
 ## Solución
 

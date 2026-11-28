@@ -54,7 +54,7 @@ MGate W5108/W5208, productos fuera de producción.
 
 ## Descripción
 
-Moxa ha publicado 2 vulnerabilidades: una de severidad crítica y otra de severidad alta que, en caso de...
+Moxa ha publicado 2 vulnerabilidades: una de severidad crítica y otra de severidad alta que, en caso de ser explotadas, podrían permitir acceder a credenciales almacenadas en la memoria, modificar el contenido de la memoria, provocar una denegación de servicio (DoS), ejecutar código no autorizado o instalar firmware manipulado de forma persistente.
 
 ## Solución
 

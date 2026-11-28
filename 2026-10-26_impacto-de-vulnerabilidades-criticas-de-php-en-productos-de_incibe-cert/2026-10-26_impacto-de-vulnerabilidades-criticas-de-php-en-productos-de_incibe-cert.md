@@ -8,7 +8,7 @@ fecha_publicacion: "2026-10-26 00:00:00"
 fecha_publicacion_iso: "2026-10-26T00:00:00+00:00"
 categoria_especifica: alerta_temprana
 categorias: ["Avisos de seguridad"]
-etiquetas: ["Actualización", "Cisco", "PHP", "Vulnerabilidad"]
+etiquetas: ["Actualización", "Cisco", "PHP", "RCE", "Vulnerabilidad"]
 cve: ["CVE-2026-109618", "CVE-2026-109619"]
 territorio: "Internacional"
 identificador: "INCIBE-2026-773"
@@ -22,7 +22,9 @@ url_original: "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/impacto-
 
 ## Recursos afectados
 
-Cisco ha confirmado la afectación de los siguientes productos, sin especificar los intervalos de versiones afectadas:
+[Actualización 09/11/2026]
+
+Cisco identifica los siguientes productos afectados en su boletín definitivo:
 
 Expressway Series.
 
@@ -30,23 +32,33 @@ Expressway Select Series.
 
 Ultra-Reliable Wireless Backhaul (URWB).
 
-En URWB, la explotación requiere autenticación como administrador. Otros productos y servicios continúan bajo investigación; consultar su estado en el boletín de Cisco.
+Unified Industrial Wireless Software.
+
+Duo Access Gateway.
+
+Identity Services Engine (ISE) Portal Builder.
+
+En URWB, la explotación requiere autenticación como administrador.
 
 ## Descripción
 
-[AVISO PRELIMINAR] Cisco ha publicado un aviso sobre el impacto de dos vulnerabilidades críticas del...
+Cisco ha publicado un aviso sobre el impacto de dos vulnerabilidades críticas del núcleo de PHP en sus productos. Los fallos podrían permitir la ejecución remota de código en entornos PHP vulnerables. El fabricante ha confirmado productos afectados y continúa evaluando otros.
 
 ## Solución
 
-Cisco ha anunciado las siguientes versiones corregidas, cuya disponibilidad está pendiente:
+[Actualización 09/11/2026]
 
-Expressway Series y Expressway Select Series: 15.5.21, con fecha por determinar.
+Expressway Series y Expressway Select Series: instalar la versión 15.5.21.
 
-URWB: 27.1.1, prevista para febrero de 2027.
+URWB y Unified Industrial Wireless Software: instalar la versión 26.2.1.9.
 
-Las fechas son estimadas y pueden cambiar. Cisco indica que no existen soluciones alternativas que corrijan estas vulnerabilidades.
+ISE Portal Builder: Cisco ya ha desplegado la corrección. Los clientes no tienen que intervenir.
 
-Consultar el boletín del fabricante y aplicar las actualizaciones correspondientes cuando estén disponibles.
+Para Duo Access Gateway, instalar la versión 3.2.0. En Windows requiere PHP 8.3.36 o posterior. La versión para Linux incorpora PHP 8.3.36.
+
+En instalaciones de Duo Access Gateway 3.0.0 o 3.1.0 en Windows, puede actualizarse PHP a 8.3.36 mediante el instalador independiente indicado en las notas de versión de Duo.
+
+Si se aplaza la actualización de Expressway o URWB, consultar las medidas alternativas de los registros CSCwx37062 y CSCwx37073.
 
 ## CVE
 

@@ -68,7 +68,7 @@ Industrial Edge App Publisher, versiones anteriores a V1.27.9.
 
 ## Descripción
 
-Siemens ha publicado 746 vulnerabilidades: 40 de severidad crítica, 330 de severidad alta, 254 de...
+Siemens ha publicado 746 vulnerabilidades: 40 de severidad crítica, 330 de severidad alta, 254 de severidad media y 122 de severidad baja que, en caso de ser explotadas, podrían permitir la ejecución de código, la escalada de privilegios, el acceso o modificación de información, la evasión de controles de seguridad, ataques de path traversal, Cross-Site Scripting (XSS) o provocar una denegación de servicio (DoS).
 
 ## Solución
 

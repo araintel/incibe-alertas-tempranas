@@ -26,7 +26,7 @@ HPE Integrated Lights-Out —iLO— 7, versiones de firmware anteriores a la 1.2
 
 ## Descripción
 
-HPE ha publicado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a...
+HPE ha publicado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante remoto eludir la validación de usuarios en HPE Integrated Lights-Out 7 mediante COM.
 
 ## Solución
 

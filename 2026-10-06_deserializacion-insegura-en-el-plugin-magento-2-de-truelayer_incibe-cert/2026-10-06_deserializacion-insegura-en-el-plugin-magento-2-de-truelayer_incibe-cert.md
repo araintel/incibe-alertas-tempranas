@@ -26,7 +26,11 @@ TrueLayer Magento 2 Plugin, versiones 2.4.0 a 2.4.2.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta a Magento 2 Plugin...
+INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta a Magento 2 Plugin de TrueLayer, un plugin de integración de pagos para Magento 2. La vulnerabilidad, de tipo deserialización insegura, podría permitir la ejecución remota de código mediante la inyección de objetos PHP especialmente manipulados en el backend de caché utilizado por la aplicación, siempre que el atacante disponga previamente de capacidad para escribir en dicha infraestructura. La vulnerabilidad ha sido descubierta por Gemma López Jiménez y Víctor Flores Sánchez
+
+A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE:
+
+[CVE-2026-103831](https://www.cve.org/CVERecord?id=CVE-2026-103831): CVSS v4.0: 7.5 | CVSS AV:N/AC:L/AT:N/PR:L/UI:A/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N | CWE-79
 
 ## Solución
 

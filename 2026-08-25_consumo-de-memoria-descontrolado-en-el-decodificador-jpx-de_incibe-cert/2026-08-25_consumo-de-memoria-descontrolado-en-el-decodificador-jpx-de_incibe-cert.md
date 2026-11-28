@@ -26,7 +26,11 @@ Decodificador interno JPX de Poppler, versiones afectadas del fork desarrollado 
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta al decodificador...
+INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta al decodificador interno JPX del fork de Poppler de Innodata Labs, que consiste en un conjunto de herramientas para el renderizado y procesamiento de documentos. La vulnerabilidad ha sido descubierta por Marc Rivero lopez.
+
+A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE:
+
+[CVE-2026-12600](https://www.cve.org/CVERecord?id=CVE-2026-12600): CVSS v4.0: 8.7 | CVSS AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N | CWE-400
 
 ## Solución
 

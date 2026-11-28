@@ -26,7 +26,9 @@ com_baforms versión 2.4.0 y anteriores.
 
 ## Descripción
 
-mySites.guru ha publicado una vulnerabilidad de severidad crítica en Balbooa Forms que, en caso de ser...
+mySites.guru ha publicado una vulnerabilidad de severidad crítica en Balbooa Forms que, en caso de ser explotada, podría permitir ejecución remota de código.
+
+CISA ha indicado que esta vulnerabilidad podría estar siendo explotada de forma activa.
 
 ## Solución
 

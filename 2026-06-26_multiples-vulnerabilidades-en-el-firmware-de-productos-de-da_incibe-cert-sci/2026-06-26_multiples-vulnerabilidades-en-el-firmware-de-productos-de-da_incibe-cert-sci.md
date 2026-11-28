@@ -44,7 +44,7 @@ DMP-8000, versiones anteriores a v9.43.xx.
 
 ## Descripción
 
-Thomas Jou, de la Universidad de Princeton, ha informado sobre 3 vulnerabilidades: 2 de severidad crítica...
+Thomas Jou, de la Universidad de Princeton, ha informado sobre 3 vulnerabilidades: 2 de severidad crítica y 1 de severidad alta, que en caso de ser explotadas, podrían proporcionar a un usuario, no autenticado, acceso y control total del sistema a nivel de administrador.
 
 ## Solución
 

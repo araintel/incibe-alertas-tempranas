@@ -26,7 +26,7 @@ CPDLC sobre ATN-B1 (90-117 Data Link Communications)
 
 ## Descripción
 
-El protocolo CPDLC se basa en enlaces de radiofrecuencia heredados que transmiten mensajes en texto plano...
+El protocolo CPDLC se basa en enlaces de radiofrecuencia heredados que transmiten mensajes en texto plano sin autenticación. Las investigaciones demuestran que estas características permiten la inyección no autorizada de mensajes, condiciones de denegación de servicio y reinicios forzados de sesión. Estas vulnerabilidades no suponen una condición insegura para la aeronave, pero pueden degradar los márgenes de seguridad operacional al aumentar la carga de trabajo o retrasar las instrucciones críticas para la seguridad.
 
 ## Solución
 
@@ -37,9 +37,9 @@ Actualmente, no hay ninguna solución disponible. Estas vulnerabilidades en la p
 | CVE | Severidad | Explotación | Fabricante |
 |---|---|---|---|
 | [CVE-2025-71409](https://www.cve.org/CVERecord?id=CVE-2025-71409) | Alta | No | CPDLC |
+| [CVE-2025-71412](https://www.cve.org/CVERecord?id=CVE-2025-71412) | Alta | No | CPDLC |
 | [CVE-2025-71410](https://www.cve.org/CVERecord?id=CVE-2025-71410) | Media | No | CPDLC |
 | [CVE-2025-71411](https://www.cve.org/CVERecord?id=CVE-2025-71411) | Media | No | CPDLC |
-| [CVE-2025-71412](https://www.cve.org/CVERecord?id=CVE-2025-71412) | Alta | No | CPDLC |
 | [CVE-2025-71413](https://www.cve.org/CVERecord?id=CVE-2025-71413) | Media | No | CPDLC |
 
 Más información en el [aviso original de INCIBE-CERT](https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-cpdlc-sobre-atn-b1).

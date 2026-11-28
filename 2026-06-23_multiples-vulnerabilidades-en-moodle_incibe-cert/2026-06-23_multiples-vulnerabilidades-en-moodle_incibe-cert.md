@@ -26,7 +26,7 @@ url_original: "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiple
 
 ## Descripción
 
-Moodle ha publicado 18 vulnerabilidades: 9 de severidad alta, que de ser explotadas, podrían permitir a...
+Moodle ha publicado 18 vulnerabilidades: 9 de severidad alta, que de ser explotadas, podrían permitir a un atacante poner en riesgo la información.
 
 ## Solución
 

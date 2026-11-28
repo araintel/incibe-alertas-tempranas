@@ -26,7 +26,7 @@ OHIF DICOM Web Viewer Framework version v3.12.0 y anteriores.
 
 ## Descripción
 
-Simon Weber y Volker Schönefeld, de Machine Spirits UG, han reportado una vulnerabilidad de severidad...
+Simon Weber y Volker Schönefeld, de Machine Spirits UG, han reportado una vulnerabilidad de severidad alta que, en caso de ser explotada, podría permitir a un atacante robar el token de un médico autenticado a través de un enlace manipulado.
 
 ## Solución
 

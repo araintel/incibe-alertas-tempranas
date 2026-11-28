@@ -40,7 +40,7 @@ NSv XS, NSv S, NSv M y NSv L.
 
 ## Descripción
 
-Ryan Harris, de The Electronic Office, ha informado sobre una vulnerabilidad de severidad alta que...
+Ryan Harris, de The Electronic Office, ha informado sobre una vulnerabilidad de severidad alta que permite omitir controles de autenticación en la SSL VPN de SonicOS. La vulnerabilidad, identificada como [CVE-2026-19868](https://www.cve.org/CVERecord?id=CVE-2026-19868), se está explotando activamente. El boletín de SonicWall recoge siete vulnerabilidades, cuatro altas y tres medias.
 
 ## Solución
 

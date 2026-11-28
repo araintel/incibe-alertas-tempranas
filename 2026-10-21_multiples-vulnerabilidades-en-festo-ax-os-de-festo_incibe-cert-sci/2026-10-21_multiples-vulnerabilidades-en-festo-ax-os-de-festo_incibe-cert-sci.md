@@ -26,7 +26,7 @@ CEPE con Festo AX OS 25.0.1.46 y Festo AX OS 25.9.2.4.
 
 ## Descripción
 
-Festo en colaboración con CERT@VDE, han publicado dos vulnerabilidades en componentes OpenSSL utilizados...
+Festo en colaboración con CERT@VDE, han publicado dos vulnerabilidades en componentes OpenSSL utilizados por AX OS. La explotación podría provocar una denegación de servicio o, en determinadas condiciones, permitir la ejecución remota de código.
 
 ## Solución
 

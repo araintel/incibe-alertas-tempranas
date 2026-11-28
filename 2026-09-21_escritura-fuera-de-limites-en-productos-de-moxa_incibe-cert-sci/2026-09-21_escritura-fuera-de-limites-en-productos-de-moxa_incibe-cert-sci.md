@@ -26,7 +26,7 @@ Switches pertenecientes a la serie TN-4500B: versión de firmware v2.0 y anterio
 
 ## Descripción
 
-Mask Lu ha informado sobre una vulnerabilidad de severidad alta que, en caso de ser explotada, podría...
+Mask Lu ha informado sobre una vulnerabilidad de severidad alta que, en caso de ser explotada, podría permitir a un atacante remoto no autenticado provocar un desbordamiento de búfer y una denegación de servicio (DoS).
 
 ## Solución
 

@@ -28,7 +28,7 @@ versión preliminar de la 6.0.
 
 ## Descripción
 
-Zach Hanley de Horizon3.ai ha publicado información sobre una vulnerabilidad de severidad crítica que...
+Zach Hanley de Horizon3.ai ha publicado información sobre una vulnerabilidad de severidad crítica que podría permitir a un atacante la omisión de la autenticación multifactor.
 
 ## Solución
 

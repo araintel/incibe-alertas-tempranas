@@ -26,7 +26,7 @@ Advanced Responsive Video Embedder, versión 10.8.7.
 
 ## Descripción
 
-Wordfence PRISM ha informado sobre una vulnerabilidad de severidad crítica que, en caso de ser explotada...
+Wordfence PRISM ha informado sobre una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante acceder al sistema.
 
 ## Solución
 

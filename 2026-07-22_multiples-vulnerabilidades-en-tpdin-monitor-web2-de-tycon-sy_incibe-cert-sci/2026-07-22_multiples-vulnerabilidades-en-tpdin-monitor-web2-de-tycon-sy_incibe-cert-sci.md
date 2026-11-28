@@ -26,7 +26,7 @@ Tycon Systems TPDIN-Monitor-WEB2, versión 2.3.9.
 
 ## Descripción
 
-Abdiwelli Guled ha reportado a CISA dos vulnerabilidades, una severidad crítica y otra de severidad media...
+Abdiwelli Guled ha reportado a CISA dos vulnerabilidades, una severidad crítica y otra de severidad media, que podrían permitir a un atacante acceder a credenciales sensibles, alterar la configuración del dispositivo, interrumpir la infraestructura conectada o manipular equipos físicos, llegando a provocar riesgos para la seguridad física.
 
 ## Solución
 

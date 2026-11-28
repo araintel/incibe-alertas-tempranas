@@ -28,7 +28,7 @@ ibaPDA: ersiones anteriores a 1.0.0 (incluida) y versiones anteriores a 8.14.0.
 
 ## Descripción
 
-CERT@VDE en coordinación con iba ha publicado una vulnerabilidad de severidad critica que, en caso de ser...
+CERT@VDE en coordinación con iba ha publicado una vulnerabilidad de severidad critica que, en caso de ser explotada, podría permitir a un atacante provocar una confusión de tipos y ejecutar código arbitrario dentro de las aplicaciones afectadas.
 
 ## Solución
 

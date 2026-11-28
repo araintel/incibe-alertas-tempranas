@@ -28,7 +28,7 @@ mymbCONNECT24: versiones de firmware anteriores a 2.20.2 y 2.20.1.
 
 ## Descripción
 
-CERT@VDE en coordinación con MB connect line, ha publicado una vulnerabilidad de severidad alta que, en...
+CERT@VDE en coordinación con MB connect line, ha publicado una vulnerabilidad de severidad alta que, en caso de ser explotada, podría provocar una pérdida total de confidencialidad, integridad y disponibilidad.
 
 ## Solución
 

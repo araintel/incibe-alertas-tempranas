@@ -26,7 +26,11 @@ Synchronet BBS, versiones 3.20b a 3.21e, con el servicio SSH habilitado.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta a Synchronet BBS...
+INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta a Synchronet BBS de synchro.net, software para gestionar sistemas de tablones de anuncios electrónicos (BBS). La vulnerabilidad ha sido descubierta por Antonio Rodríguez.
+
+A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y tipo de vulnerabilidad CWE:
+
+[CVE-2026-133646](https://www.cve.org/CVERecord?id=CVE-2026-133646): CVSS v4.0: 8.7 | CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N | CWE-787
 
 ## Solución
 

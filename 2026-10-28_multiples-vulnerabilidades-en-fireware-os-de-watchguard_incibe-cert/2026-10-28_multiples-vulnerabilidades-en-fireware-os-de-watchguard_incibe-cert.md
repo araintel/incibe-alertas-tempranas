@@ -34,7 +34,7 @@ Para los modelos T15 y T35: versiones desde 12.0 y anteriores a 12.5.22.
 
 ## Descripción
 
-El equipo WatchGuard AI Security Research y Laurent Gaffie, de secorizon.com, han informado sobre 7...
+El equipo WatchGuard AI Security Research y Laurent Gaffie, de secorizon.com, han informado sobre 7 vulnerabilidades en Fireware OS, 6 de severidad crítica y 1 alta. Su explotación podría permitir ejecutar código arbitrario, realizar acciones administrativas sin autenticación, corromper memoria o provocar una denegación de servicio, según la configuración del equipo.
 
 ## Solución
 

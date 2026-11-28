@@ -26,7 +26,7 @@ SPRECON-V460 que ejecutan CodeMeter Runtime en las versiones 6.x, 7.x u 8.x y an
 
 ## Descripción
 
-Sprecher Automation ha sido notificada por WIBU-Systems sobre 5 vulnerabilidades de severidad alta que...
+Sprecher Automation ha sido notificada por WIBU-Systems sobre 5 vulnerabilidades de severidad alta que, podrían permitir a un atacante, escalar privilegios de forma local.
 
 ## Solución
 

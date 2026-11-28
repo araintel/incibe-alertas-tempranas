@@ -84,11 +84,23 @@ Oracle WebCenter Enterprise Capture, versiones 12.2.1.4.0, 14.1.2.0.0;
 
 Oracle WebCenter Portal, versiones 12.2.1.4.0, 14.1.2.0.0;
 
-Oracle WebCenter Sites, v…
+Oracle WebCenter Sites, versiones 12.2.1.4.0, 14.1.2.0.0;
+
+PeopleSoft Enterprise CS Campus Community, versión 9.2.38;
+
+PeopleSoft Enterprise CS Student Financials, versión 9.2.38;
+
+PeopleSoft Enterprise PT PeopleTools, versiones 8.61, 8.62;
+
+Aplicaciones Siebel, versiones 17.0-26.5;
+
+Contenido de WebCenter: Imágenes, versiones 12.2.1.4.0, 14.1.2.0.0;
+
+Servidor WebLogic, versiones 12.2.1.4.0, 14.1.1.0.0, 14.1.2.0.0, 15.1.1.0.0.
 
 ## Descripción
 
-Oracle ha publicado su boletín mensual de seguridad en el que se incluyen 245 vulnerabilidades: 122 de...
+Oracle ha publicado su boletín mensual de seguridad en el que se incluyen 245 vulnerabilidades: 122 de severidad crítica, 104 de severidad alta y 19 de severidad media. Estas vulnerabilidades podrían permitir ejecución remota de código, inyección SQL, deserialización insegura, omisión de autenticación o Cross-Site Scripting.
 
 ## Solución
 

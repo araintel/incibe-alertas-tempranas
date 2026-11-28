@@ -26,7 +26,7 @@ RUGGEDCOM RST2428P (6GK6242-6PA00), todas las versiones anteriores a la V4.0.
 
 ## Descripción
 
-Siemens ha publicado 77 vulnerabilidades: 2 de severidad crítica, 56 altas, 18 medias y 1 baja que de ser...
+Siemens ha publicado 77 vulnerabilidades: 2 de severidad crítica, 56 altas, 18 medias y 1 baja que de ser explotadas podrían permitir a un atacante bloquear el programa y provocar comportamientos indefinidos o una denegación de servicio.
 
 ## Solución
 

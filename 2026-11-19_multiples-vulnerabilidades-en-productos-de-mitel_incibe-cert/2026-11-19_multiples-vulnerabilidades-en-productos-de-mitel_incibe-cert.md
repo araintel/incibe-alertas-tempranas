@@ -30,7 +30,7 @@ Otros productos afectados por Brotli: MiCollab Advanced Messaging hasta 23.4, Mi
 
 ## Descripción
 
-Mitel ha publicado información sobre 4 vulnerabilidades, 3 de severidad crítica en OpenScape y 1 alta en...
+Mitel ha publicado información sobre 4 vulnerabilidades, 3 de severidad crítica en OpenScape y 1 alta en la biblioteca Brotli. Los fallos de OpenScape podrían permitir a un atacante sin autenticar acceder a información sensible o ejecutar comandos. En los productos que procesen datos con la biblioteca Brotli vulnerable, su explotación podría interrumpir el servicio, divulgar información o permitir ejecutar código. No se ha confirmado explotación activa de Brotli en productos de Mitel.
 
 ## Solución
 

@@ -32,7 +32,7 @@ mbNET.mini:Firmware 3.0.2 y versiones anteriores.
 
 ## Descripción
 
-Moritz Abrell y Christian Zäske de SySS GmbH, en coordinación con el CERT@VDE, han reportado 41...
+Moritz Abrell y Christian Zäske de SySS GmbH, en coordinación con el CERT@VDE, han reportado 41 vulnerabilidades: 16 de ellas de severidad crítica y el resto medias, en productos de MB connect line. Las vulnerabilidades más críticas permiten la explotación de inyecciones SQL y ejecución de comandos del sistema operativo. Un atacante remoto no autenticado podría comprometer la confidencialidad de la información almacenada en la base de datos, así como ejecutar código arbitrario y comprometer completamente el sistema afectado.
 
 ## Solución
 

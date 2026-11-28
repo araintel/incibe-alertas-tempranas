@@ -26,7 +26,15 @@ BugTracker.NET 3.6.8
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de 3 vulnerabilidades de severidad alta que afectan a BugTracker.NET...
+INCIBE ha coordinado la publicación de 3 vulnerabilidades de severidad alta que afectan a BugTracker.NET, una aplicación web libre y de código abierto destinada al seguimiento de errores e incidencias. Las vulnerabilidades han sido descubiertas por Álvaro Monforte de la Huerga y Juan Gabriel Ruiz Fernández, del Ministerio de Defensa.
+
+A estas vulnerabilidades se les han asignado los siguientes códigos, puntuación base CVSS v4.0, vector del CVSS y tipo de vulnerabilidad CWE:
+
+[CVE-2026-92531](https://www.cve.org/CVERecord?id=CVE-2026-92531): CVSS v4.0: 7.5 | CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N | CWE-78
+
+[CVE-2026-92532](https://www.cve.org/CVERecord?id=CVE-2026-92532): CVSS v4.0: 7.5 | CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N | CWE-434
+
+[CVE-2026-92533](https://www.cve.org/CVERecord?id=CVE-2026-92533): CVSS v4.0: 7.1 | CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N | CWE-22
 
 ## Solución
 

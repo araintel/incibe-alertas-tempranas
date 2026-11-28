@@ -28,7 +28,7 @@ myREX24V2.virtual, con firmware anterior a 2.21.6.
 
 ## Descripción
 
-Helmholz, en coordinación con CERT@VDE, ha publicado 2 vulnerabilidades, 1 de severidad crítica y 1 alta...
+Helmholz, en coordinación con CERT@VDE, ha publicado 2 vulnerabilidades, 1 de severidad crítica y 1 alta, en la versión de PHP integrada en myREX24V2 y myREX24V2.virtual. Ambas forman parte de PHP2Shell y podrían permitir a un atacante remoto ejecutar código sin autenticación.
 
 ## Solución
 

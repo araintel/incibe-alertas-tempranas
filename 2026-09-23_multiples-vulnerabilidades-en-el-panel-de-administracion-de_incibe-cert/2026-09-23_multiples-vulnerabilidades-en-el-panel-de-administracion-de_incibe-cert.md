@@ -26,7 +26,13 @@ Panel de administración de Microweber en la versión v2.0.19.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de 2 vulnerabilidades, una de severidad alta y otra de severidad...
+INCIBE ha coordinado la publicación de 2 vulnerabilidades, una de severidad alta y otra de severidad media, que afectan a Microweber, creador de sitios web con tienda online. Las vulnerabilidades han sido descubiertas por David Aparicio Salcedo.
+
+A estas vulnerabilidades se les han asignado los siguientes códigos, puntuación base CVSS v4.0, vector del CVSS y tipo de vulnerabilidad CWE de cada vulnerabilidad:
+
+[CVE-2026-5695](https://www.cve.org/CVERecord?id=CVE-2026-5695): CVSS v4.0: 8.4 | CVSS AV:N/AC:L/AT:N/PR:H/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N | CWE-434
+
+[CVE-2026-5696](https://www.cve.org/CVERecord?id=CVE-2026-5696): CVSS v4.0: 5.9 | CVSS AV:N/AC:L/AT:N/PR:H/UI:A/VC:N/VI:N/VA:N/SC:H/SI:N/SA:N | CWE-79
 
 ## Solución
 

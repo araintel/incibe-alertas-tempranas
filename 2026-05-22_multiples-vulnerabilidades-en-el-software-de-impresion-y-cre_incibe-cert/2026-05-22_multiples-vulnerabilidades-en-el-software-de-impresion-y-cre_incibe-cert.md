@@ -26,7 +26,7 @@ HP Linux Imaging y Printing: versiones anteriores a 3.26.4
 
 ## Descripción
 
-Mohamed Lemine Ahmed Jidou (AegisSec) y Aisle Research han informado sobre 2 vulnerabilidades: 1 de...
+Mohamed Lemine Ahmed Jidou (AegisSec) y Aisle Research han informado sobre 2 vulnerabilidades: 1 de severidad crítica y otra de severidad alta que, en caso de ser explotadas, podrían permitir a un atacante escalar privilegios o ejecutar código remoto.
 
 ## Solución
 

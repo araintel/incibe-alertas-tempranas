@@ -32,7 +32,9 @@ Aruba AirWave Software. HPE prevé publicar el detalle de las versiones afectada
 
 ## Descripción
 
-HPE Networking ha revisado su boletín de AOS-8 y AOS-10, que comprende 76 vulnerabilidades, 33 de...
+HPE Networking ha revisado su boletín de AOS-8 y AOS-10, que comprende 76 vulnerabilidades, 33 de severidad crítica, 33 altas, 9 medias y 1 baja. Su explotación podría permitir ejecutar código sin autenticación, obtener acceso administrativo, leer o modificar datos o interrumpir el servicio.
+
+HPE también ha anticipado un fallo independiente en Aruba AirWave que podría permitir eludir la autenticación de forma remota. La severidad, las versiones afectadas y las versiones corregidas de AirWave están pendientes de publicación.
 
 ## Solución
 

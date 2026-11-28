@@ -26,7 +26,7 @@ Lantronix G520 Series Cellular Gateway, versión de firmware 2.6.0.4R6_stable.
 
 ## Descripción
 
-Ievgen Bondarenko ha informado sobre 2 vulnerabilidades de severidad alta que, en caso de ser explotadas...
+Ievgen Bondarenko ha informado sobre 2 vulnerabilidades de severidad alta que, en caso de ser explotadas, podrían permitir a un atacante sustituir el software del dispositivo y ejecutar código arbitrario con privilegios de root.
 
 ## Solución
 

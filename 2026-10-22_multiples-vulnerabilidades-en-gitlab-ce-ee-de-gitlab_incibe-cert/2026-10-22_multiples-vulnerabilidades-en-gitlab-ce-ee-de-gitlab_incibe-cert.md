@@ -42,7 +42,9 @@ La versión mínima afectada difiere para algunas de las vulnerabilidades inclui
 
 ## Descripción
 
-GitLab ha publicado una actualización crítica que corrige vulnerabilidades en CE y EE. La de mayor...
+GitLab ha publicado una actualización crítica que corrige vulnerabilidades en CE y EE. La de mayor gravedad, [CVE-2026-110264](https://www.cve.org/CVERecord?id=CVE-2026-110264), consiste en un desbordamiento de entero durante la compilación de expresiones regulares y, en determinadas condiciones, podría permitir a un atacante no autenticado ejecutar código arbitrario en el servidor.
+
+El lanzamiento también corrige vulnerabilidades altas de autenticación y de envenenamiento de caché en los puntos de descubrimiento OAuth/OIDC.
 
 ## Solución
 

@@ -26,7 +26,7 @@ Proteus 9.1_SP4_Build_42914.
 
 ## Descripción
 
-Michael Heinzl ha informado sobre 3 vulnerabilidades de severidad alta que, en caso de ser explotadas...
+Michael Heinzl ha informado sobre 3 vulnerabilidades de severidad alta que, en caso de ser explotadas, podrían revelar información y permitir que un usuario malintencionado ejecute código arbitrario en las instalaciones afectadas.
 
 ## Solución
 

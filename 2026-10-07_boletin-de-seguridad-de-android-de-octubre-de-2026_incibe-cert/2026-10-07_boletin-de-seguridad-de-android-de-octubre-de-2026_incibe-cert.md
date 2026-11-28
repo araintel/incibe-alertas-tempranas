@@ -36,7 +36,7 @@ Android 17.
 
 ## Descripción
 
-Google ha publicado 25 vulnerabilidades: 7 de severidad crítica y 18 de severidad alta que, en caso de...
+Google ha publicado 25 vulnerabilidades: 7 de severidad crítica y 18 de severidad alta que, en caso de ser explotadas, podrían permitir la elevación de privilegios, la ejecución remota de código, la divulgación de información o provocar una denegación de servicio (DoS).
 
 ## Solución
 

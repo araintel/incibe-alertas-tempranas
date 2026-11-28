@@ -34,7 +34,7 @@ Johnson Controls Metasys 15, versión anterior a 15.0.1.
 
 ## Descripción
 
-Johnson Controls ha publicado 3 vulnerabilidades, 2 de severidad alta y 1 de severidad media que, en caso...
+Johnson Controls ha publicado 3 vulnerabilidades, 2 de severidad alta y 1 de severidad media que, en caso de ser explotadas, podrían permitir a un atacante el secuestro de sesión, acceso no autorizado, leer archivos arbitrarios en el sistema o acceder sin autorización a recursos protegidos del sistema.
 
 ## Solución
 

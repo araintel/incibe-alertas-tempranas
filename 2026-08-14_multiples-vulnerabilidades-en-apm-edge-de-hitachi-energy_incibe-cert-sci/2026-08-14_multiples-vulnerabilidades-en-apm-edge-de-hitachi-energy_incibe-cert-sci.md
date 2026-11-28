@@ -26,7 +26,7 @@ APM Edge versión 6.10 y anteriores.
 
 ## Descripción
 
-Hitachi Energy ha publicado 2 vulnerabilidades de severidad alta que, en caso de ser explotadas, podrían...
+Hitachi Energy ha publicado 2 vulnerabilidades de severidad alta que, en caso de ser explotadas, podrían permitir a un atacante escalar privilegios para ejecutar comandos como root.
 
 ## Solución
 

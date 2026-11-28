@@ -26,7 +26,11 @@ Mercusys MB115-4G, desde versión 1.7.0 hasta MB115-4G(EU)_V1_1.9.0.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de una vulnerabilidad de severidad media que afecta a Mercusys MB115...
+INCIBE ha coordinado la publicación de una vulnerabilidad de severidad media que afecta a Mercusys MB115-4G de Mercusys, un router inalámbrico de sobremesa. La vulnerabilidad ha sido descubierta por Héctor Villar Palacios.
+
+A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE:
+
+[CVE-2026-12495](https://www.cve.org/CVERecord?id=CVE-2026-12495): CVSS v4.0: 5.3 | CVSS AV:A/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N | CWE-121
 
 ## Solución
 

@@ -30,7 +30,7 @@ Las versiones fuera de mantenimiento o soporte también deben considerarse poten
 
 ## Descripción
 
-HPE ha publicado 46 vulnerabilidades en HPE Networking Fabric Composer: 3 de severidad crítica, 20 altas...
+HPE ha publicado 46 vulnerabilidades en HPE Networking Fabric Composer: 3 de severidad crítica, 20 altas, 18 medias y 5 bajas. Los fallos críticos podrían permitir acceder al sistema con privilegios administrativos o ejecutar código arbitrario sin autenticación.
 
 ## Solución
 

@@ -48,7 +48,7 @@ DS-3WG507G-SI.
 
 ## Descripción
 
-exzettabyte ha informado sobre una vulnerabilidad de severidad alta que podría permitir a un atacante...
+exzettabyte ha informado sobre una vulnerabilidad de severidad alta que podría permitir a un atacante ejecutar comandos de forma remota.
 
 ## Solución
 

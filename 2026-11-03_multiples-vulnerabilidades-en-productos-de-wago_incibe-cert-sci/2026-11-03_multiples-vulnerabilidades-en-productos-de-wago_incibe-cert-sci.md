@@ -40,7 +40,7 @@ WP400: 0762-340?.
 
 ## Descripción
 
-WAGO ha publicado un aviso sobre 2 vulnerabilidades de severidad crítica de PHP que podrían permitir...
+WAGO ha publicado un aviso sobre 2 vulnerabilidades de severidad crítica de PHP que podrían permitir ejecutar código remoto en el proceso del servidor web de los dispositivos afectados.
 
 ## Solución
 

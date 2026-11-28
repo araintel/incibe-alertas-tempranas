@@ -26,7 +26,7 @@ Todas las versiones de las cámaras AVer PTC500S, PTC115, PTC500+ y PTC115+.
 
 ## Descripción
 
-fj016 informó de sobre una vulnerabilidad de severidad crítica que podría permitir a un atacante la...
+fj016 informó de sobre una vulnerabilidad de severidad crítica que podría permitir a un atacante la ejecución de código arbitrario.
 
 ## Solución
 

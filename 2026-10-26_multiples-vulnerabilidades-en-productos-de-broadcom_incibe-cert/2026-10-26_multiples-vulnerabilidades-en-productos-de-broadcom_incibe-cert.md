@@ -30,7 +30,9 @@ Los clientes y agentes de PAM, PAM Server Control, A2A, Socket Filter Agents, Wi
 
 ## Descripción
 
-Broadcom ha publicado un aviso sobre dos vulnerabilidades críticas de PHP que afectan a Security...
+Broadcom ha publicado un aviso sobre dos vulnerabilidades críticas de PHP que afectan a Security Analytics y Symantec PAM y podrían permitir ejecutar código de forma remota. Las condiciones de exposición dependen de su integración en cada producto.
+
+La investigación de la división IMS está finalizada. PAM utiliza PHP internamente, pero no expone un servicio web PHP al exterior.
 
 ## Solución
 

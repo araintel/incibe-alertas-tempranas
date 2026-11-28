@@ -26,7 +26,7 @@ Dispositivos Netbiter con firmware 3.00.10 y anteriores.
 
 ## Descripción
 
-HMS Networks ha publicado un aviso sobre 2 vulnerabilidades críticas de PHP que afectan a Netbiter. Un...
+HMS Networks ha publicado un aviso sobre 2 vulnerabilidades críticas de PHP que afectan a Netbiter. Un atacante sin autenticación, con acceso al servidor web del dispositivo mediante la red local o el puerto USB, podría ejecutar código de forma remota.
 
 ## Solución
 

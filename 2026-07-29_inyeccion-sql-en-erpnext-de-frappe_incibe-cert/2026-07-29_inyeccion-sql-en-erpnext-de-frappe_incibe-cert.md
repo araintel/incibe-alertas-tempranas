@@ -26,7 +26,11 @@ ERPNext: versiones anteriores a 15.111.0 y 16.22.0.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta a ERPNext de...
+INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta a ERPNext de Frappe, un sistema de planificación de recursos empresariales. La vulnerabilidad ha sido descubierta por Alejandro Ramos.
+
+A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE:
+
+[CVE-2026-12895](https://www.cve.org/CVERecord?id=CVE-2026-12895): CVSS v4.0: 7.1| CVSS AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:L/SC:N/SI:N/SA:N | CWE- 89
 
 ## Solución
 

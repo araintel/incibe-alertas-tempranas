@@ -38,7 +38,7 @@ EG800: EG802W, EG804W, EG802W_i7_512GB_DinRail, EG802W_i7_512GB_w/o DinRail, EG8
 
 ## Descripción
 
-Xinyang Ge, de Anthropic, en coordinación con CERT@VDE ha informado sobre 1 vulnerabilidad de severidad...
+Xinyang Ge, de Anthropic, en coordinación con CERT@VDE ha informado sobre 1 vulnerabilidad de severidad crítica en el núcleo Linux que incorpora egOS de Welotec. En caso de ser explotada podría provocar la caída del equipo, leer o corromper memoria o, en determinadas condiciones, ejecutar código con privilegios del núcleo.
 
 ## Solución
 

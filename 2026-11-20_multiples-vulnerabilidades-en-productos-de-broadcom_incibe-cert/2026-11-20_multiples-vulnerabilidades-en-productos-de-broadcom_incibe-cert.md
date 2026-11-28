@@ -32,7 +32,9 @@ VMware Tools para Windows, ramas 12.3.x, 12.4.x, 12.5.x y 13.x anteriores a las 
 
 ## Descripción
 
-Mandiant, Arnoldas Radisauskas y Noam Pomerantz han comunicado fallos recogidos por Broadcom en un...
+Mandiant, Arnoldas Radisauskas y Noam Pomerantz han comunicado fallos recogidos por Broadcom en un boletín con 5 vulnerabilidades, 1 de severidad crítica, 2 altas y 2 medias. La crítica permitiría acceder a vCenter como administrador sin credenciales. Los demás fallos podrían permitir, según el componente y los privilegios previos, leer o modificar la base de datos, ejecutar comandos o elevar privilegios.
+
+Mandiant ha confirmado que el grupo ARMORY CASTLE explotó la vulnerabilidad crítica de vCenter a principios de septiembre de 2026, antes de que se publicara la corrección.
 
 ## Solución
 

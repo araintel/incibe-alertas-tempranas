@@ -26,7 +26,11 @@ Tankuam Places, versiones publicadas anteriores al 25/11/2025.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de una vulnerabilidad de severidad crítica que afecta a Tankuam...
+INCIBE ha coordinado la publicación de una vulnerabilidad de severidad crítica que afecta a Tankuam Places de Kompini, software para la gestión de los equipamientos municipales. La vulnerabilidad ha sido descubierta por Xavi Márquez González.
+
+A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE:
+
+[CVE-2026-93556](https://www.cve.org/CVERecord?id=CVE-2026-93556): CVSS v4.0: 9.3| CVSS /AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N | CWE-639
 
 ## Solución
 

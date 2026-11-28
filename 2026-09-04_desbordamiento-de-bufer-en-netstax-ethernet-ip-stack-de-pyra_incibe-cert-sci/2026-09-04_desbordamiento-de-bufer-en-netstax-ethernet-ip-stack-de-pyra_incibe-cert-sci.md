@@ -42,7 +42,7 @@ EtherNet/IP Scanner Development Kit with CIP Security (ESDK-SECURE).
 
 ## Descripción
 
-Pyramid Solutions ha publicado 1 vulnerabilidad de severidad crítica que, en caso de ser explotada...
+Pyramid Solutions ha publicado 1 vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante remoto no autenticado causar corrupción de memoria, provocar el bloqueo del dispositivo, o potencialmente crear un vector de ataque remoto sin que el dispositivo de origen reciba una indicación de error CIP mostrando que la solicitud no se pudo procesar.
 
 ## Solución
 

@@ -38,7 +38,7 @@ GENESIS32 y BizViz, todas las versiones.
 
 ## Descripción
 
-Mitsubishi Electric ha publicado 4 vulnerabilidades: 3 de severidad crítica y una de severidad alta que...
+Mitsubishi Electric ha publicado 4 vulnerabilidades: 3 de severidad crítica y una de severidad alta que, en caso de ser explotadas, podrían permitir la ejecución de código arbitrario, eludir la autenticación o realizar operaciones no autorizadas. Su explotación podría provocar la divulgación, modificación, destrucción o eliminación de información y una denegación de servicio (DoS).
 
 ## Solución
 

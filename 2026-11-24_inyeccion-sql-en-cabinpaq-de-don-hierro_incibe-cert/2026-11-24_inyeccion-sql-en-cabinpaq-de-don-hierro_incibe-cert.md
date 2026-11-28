@@ -26,7 +26,11 @@ CabinPaq de Don Hierro, versiones v.1.2.94 y v.1.2.136. El fallo afecta al módu
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta a CabinPaq de Don...
+INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta a CabinPaq de Don Hierro, una cabina multifunción con taquillas para la gestión de paquetes. La vulnerabilidad ha sido descubierta por Marco Cerdá Cisma (cM4rko).
+
+A esta vulnerabilidad se le ha asignado el identificador que se indica junto con la puntuación base CVSS v4.0, el vector y la clasificación CWE:
+
+[CVE-2026-125735](https://www.cve.org/CVERecord?id=CVE-2026-125735): CVSS v4.0: 8.6 | CVSS:4.0/AV:P/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H | CWE-89
 
 ## Solución
 

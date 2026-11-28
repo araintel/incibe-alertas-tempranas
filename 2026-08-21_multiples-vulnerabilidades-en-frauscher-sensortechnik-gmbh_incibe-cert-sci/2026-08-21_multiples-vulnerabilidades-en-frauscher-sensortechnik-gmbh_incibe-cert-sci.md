@@ -26,7 +26,7 @@ Frauscher Sensortechnik FDS102 para FAdC/FAdCi R2, versiones anteriores a la 2.1
 
 ## Descripción
 
-Frauscher Sensortechnik en coordinación con CERT@VDE ha publicado 8 vulnerabilidades: 1 de severidad...
+Frauscher Sensortechnik en coordinación con CERT@VDE ha publicado 8 vulnerabilidades: 1 de severidad crítica, 5 de severidad alta y 2 de severidad media que, en caso de ser explotadas, podrían permitir a un atacante ejecutar código arbitrario en el servidor web, escribir archivos en ubicaciones arbitrarias, secuestrar sesiones administrativas, crear cuentas con privilegios elevados y acceder a información sensible, entre otras acciones.
 
 ## Solución
 

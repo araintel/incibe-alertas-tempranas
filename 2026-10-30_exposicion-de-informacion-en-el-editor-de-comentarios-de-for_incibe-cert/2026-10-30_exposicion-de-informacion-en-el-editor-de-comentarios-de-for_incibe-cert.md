@@ -26,7 +26,11 @@ Editor de comentarios.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta al editor de...
+INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta al editor de comentarios de Forocoches, un componente utilizado para la creación y edición de comentarios en hilos de conversación. La vulnerabilidad ha sido descubierta por Miguel Jiménez Cámara.
+
+A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE:
+
+[CVE-2026-14467](https://www.cve.org/CVERecord?id=CVE-2026-14467): CVSS v4.0: 8.2 | CVSS AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N | CWE-200
 
 ## Solución
 

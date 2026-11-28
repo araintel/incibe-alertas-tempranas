@@ -38,7 +38,7 @@ Desde 11.3.0 hasta 11.3.11 (incluidas).
 
 ## Descripción
 
-Drupal ha publicado 5 vulnerabilidades: 1 de severidad crítica, 3 de severidad alta y 1 de severidad...
+Drupal ha publicado 5 vulnerabilidades: 1 de severidad crítica, 3 de severidad alta y 1 de severidad media que, en caso de ser explotadas, podría permitir a un atacante inyectar objetos PHP, subir cualquier tipo de archivo o realizar solicitudes del lado del servidor.
 
 ## Solución
 

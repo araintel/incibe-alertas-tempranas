@@ -36,7 +36,7 @@ PowerLogic™ P7Versiones V02.003.001.000 y anteriores.
 
 ## Descripción
 
-Schneider Electric ha publicado 6 vulnerabilidades: 4 de severidad alta y 2 medias que, en caso de ser...
+Schneider Electric ha publicado 6 vulnerabilidades: 4 de severidad alta y 2 medias que, en caso de ser explotadas, podrían permitir a un atacante acceder a información sensible, ejecutar comandos con privilegios elevados o provocar una denegación de servicio (DoS) comprometiendo la confidencialidad, integridad y disponibilidad de los sistemas afectados.
 
 ## Solución
 

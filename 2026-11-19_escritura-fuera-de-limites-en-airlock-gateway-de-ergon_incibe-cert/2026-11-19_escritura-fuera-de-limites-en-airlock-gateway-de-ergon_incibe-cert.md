@@ -26,7 +26,7 @@ Airlock Gateway 8.5.0 a 8.5.2 y 8.6.0. La exposición requiere que una aplicaci�
 
 ## Descripción
 
-Manuel Feifel y Marc Bollhalder, de InfoGuard Labs, han informado sobre 1 vulnerabilidad de severidad...
+Manuel Feifel y Marc Bollhalder, de InfoGuard Labs, han informado sobre 1 vulnerabilidad de severidad crítica. Si una aplicación protegida devuelve contenido HTML controlado por un atacante, la pasarela podría interrumpirse o ejecutar código de forma remota. Esto también podría afectar a la disponibilidad y protección de otras aplicaciones situadas detrás de la misma pasarela.
 
 ## Solución
 

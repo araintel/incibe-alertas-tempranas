@@ -26,7 +26,7 @@ STARe Software v20.00 con el componente IBM Db2 12.1.2.
 
 ## Descripción
 
-Mettler-Toledo en colaboración con VDE-CERT ha publicado una vulnerabilidad en el intercambio DRDA previo...
+Mettler-Toledo en colaboración con VDE-CERT ha publicado una vulnerabilidad en el intercambio DRDA previo a la autenticación de IBM Db2 que podría permitir a un atacante remoto ejecutar código en sistemas que utilicen el componente afectado.
 
 ## Solución
 

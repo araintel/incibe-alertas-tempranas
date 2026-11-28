@@ -34,7 +34,7 @@ La afectación varía según la vulnerabilidad, las extensiones habilitadas y la
 
 ## Descripción
 
-PHP ha publicado correcciones para 18 vulnerabilidades. De las 17 propias de PHP, 7 son de severidad...
+PHP ha publicado correcciones para 18 vulnerabilidades. De las 17 propias de PHP, 7 son de severidad crítica, 4 altas y 6 medias. La restante afecta a la biblioteca incluida uriparser. Según la configuración, un atacante remoto podría ejecutar código con los permisos del proceso PHP, alterar sesiones o interrumpir las aplicaciones web alojadas en el servidor.
 
 ## Solución
 

@@ -38,7 +38,7 @@ Arista incluye las series 710, 720D, 720XP/722XPM, 750X, 7010TX, 7020R/R4, 7130 
 
 ## Descripción
 
-Joshua Foote, de JP Morgan Chase, ha informado sobre 1 vulnerabilidad de severidad crítica en Arista EOS...
+Joshua Foote, de JP Morgan Chase, ha informado sobre 1 vulnerabilidad de severidad crítica en Arista EOS. Un paquete BGP manipulado podría interrumpir las sesiones de enrutamiento del equipo afectado y, en determinadas circunstancias, permitir la ejecución de código arbitrario.
 
 ## Solución
 

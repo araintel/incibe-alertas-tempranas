@@ -28,7 +28,7 @@ Splunk Enterprise 10.0.0 a 10.0.6.
 
 ## Descripción
 
-Alex Hordijk ha reportado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría...
+Alex Hordijk ha reportado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante remoto no autenticado crear o truncar archivos arbitrarios en el sistema afectado.
 
 ## Solución
 
@@ -44,6 +44,6 @@ Splunk Enterprise 10.4.0 o superior.
 
 | CVE | Severidad | Explotación | Fabricante |
 |---|---|---|---|
-| [CVE-2026-20253](https://www.cve.org/CVERecord?id=CVE-2026-20253) | Crítica | No | Splunk |
+| [CVE-2026-20253](https://www.cve.org/CVERecord?id=CVE-2026-20253) | Crítica | Si | Splunk |
 
 Más información en el [aviso original de INCIBE-CERT](https://www.incibe.es/incibe-cert/alerta-temprana/avisos/creacion-y-truncado-arbitrario-de-archivos-sin-autenticacion-en-enterprise-de).

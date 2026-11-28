@@ -26,7 +26,7 @@ MikroTik RouterOS, versiones anteriores a la 7.24.
 
 ## Descripción
 
-MikroTik ha publicado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría...
+MikroTik ha publicado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante remoto no autenticado ejecutar código con privilegios de root o provocar una denegación de servicio.
 
 ## Solución
 

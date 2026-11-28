@@ -30,7 +30,7 @@ HPE Integrated Lights-Out 7 (iLO 7), versiones anteriores a la 1.25.01.
 
 ## Descripción
 
-HD Moore, de runZero, ha informado sobre 6 vulnerabilidades: una de severidad crítica, 4 de severidad...
+HD Moore, de runZero, ha informado sobre 6 vulnerabilidades: una de severidad crítica, 4 de severidad alta y una de severidad baja que, en caso de ser explotadas, podrían permitir a un atacante remoto eludir la autenticación, obtener una sesión con privilegios de administrador o provocar una denegación de servicio (DoS).
 
 ## Solución
 

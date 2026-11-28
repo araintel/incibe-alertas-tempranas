@@ -26,7 +26,7 @@ Entregas de ABB Manufacturing Execution System (MES) que incluyan DokuWiki y uti
 
 ## Descripción
 
-ABB ha publicado un aviso sobre dos vulnerabilidades de severidad crítica de PHP que afectan a las...
+ABB ha publicado un aviso sobre dos vulnerabilidades de severidad crítica de PHP que afectan a las instalaciones MES con DokuWiki y podrían permitir a un atacante remoto no autenticado ejecutar código arbitrario en el servidor.
 
 ## Solución
 

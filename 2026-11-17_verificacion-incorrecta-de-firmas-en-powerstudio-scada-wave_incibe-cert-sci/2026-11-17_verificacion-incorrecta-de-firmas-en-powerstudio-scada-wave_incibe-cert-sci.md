@@ -26,7 +26,7 @@ CIRCUTOR PowerStudio SCADA WAVE para Windows de 64 bits, en su versión de escri
 
 ## Descripción
 
-CIRCUTOR ha publicado 1 vulnerabilidad de severidad crítica en PowerStudio SCADA WAVE, software de...
+CIRCUTOR ha publicado 1 vulnerabilidad de severidad crítica en PowerStudio SCADA WAVE, software de supervisión y control energético. El fallo podría permitir el acceso remoto a funciones restringidas con los permisos de otro usuario.
 
 ## Solución
 

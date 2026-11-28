@@ -32,7 +32,7 @@ EasyIO NEO Series CW Controllers, versiones V3.3b24 y V3.3b25.
 
 ## Descripción
 
-Gabriele Gardois y el equipo interno de pruebas de penetración de Johnson Controls han informado sobre 7...
+Gabriele Gardois y el equipo interno de pruebas de penetración de Johnson Controls han informado sobre 7 vulnerabilidades: 2 de severidad alta y 5 de severidad media que, en caso de ser explotadas, podrían permitir obtener acceso administrativo no autorizado, ejecutar comandos, eliminar archivos, acceder a información confidencial, interceptar credenciales o alterar el funcionamiento de los dispositivos.
 
 ## Solución
 

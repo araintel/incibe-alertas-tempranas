@@ -36,7 +36,7 @@ Desde 10.0.0 hasta 10.1.4.
 
 ## Descripción
 
-George Chen y otros investigadores, junto con la comunidad de Apache, han informado sobre 16...
+George Chen y otros investigadores, junto con la comunidad de Apache, han informado sobre 16 vulnerabilidades en Apache Pulsar y Apache Traffic Server: 5 de severidad crítica, 9 alta y 2 media. Su explotación podría permitir obtener privilegios de superusuario, eludir controles de acceso, manipular peticiones o respuestas HTTP, acceder, modificar o eliminar información de la caché y provocar una denegación de servicio.
 
 ## Solución
 

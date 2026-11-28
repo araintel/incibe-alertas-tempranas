@@ -32,7 +32,7 @@ La vulnerabilidad [CVE-2026-79901](https://www.cve.org/CVERecord?id=CVE-2026-799
 
 ## Descripción
 
-Fortra ha publicado 6 vulnerabilidades: 3 de severidad crítica, 2 de severidad alta y una de severidad...
+Fortra ha publicado 6 vulnerabilidades: 3 de severidad crítica, 2 de severidad alta y una de severidad media que, en caso de ser explotadas, podrían permitir provocar daños en la memoria, ejecutar comandos con privilegios de root, obtener credenciales de cuentas de servicio de Active Directory, acceder a información confidencial o provocar una denegación de servicio (DoS).
 
 ## Solución
 

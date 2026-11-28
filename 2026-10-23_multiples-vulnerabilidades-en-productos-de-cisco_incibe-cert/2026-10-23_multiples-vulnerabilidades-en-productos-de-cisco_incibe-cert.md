@@ -40,7 +40,7 @@ Unified Threat Defense (UTD) on Cisco IOS XE Software.
 
 ## Descripción
 
-Cisco ha publicado 4 vulnerabilidades: 2 de severidad crítica y 2 de severidad alta. En caso de ser...
+Cisco ha publicado 4 vulnerabilidades: 2 de severidad crítica y 2 de severidad alta. En caso de ser explotadas podrían poner en riesgo los sistemas.
 
 ## Solución
 

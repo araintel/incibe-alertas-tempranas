@@ -42,7 +42,7 @@ Se ve afectado el firmware en las versiones anteriores de los siguientes modelos
 
 ## Descripción
 
-CERTVDE en coordinación con WAGO ha publicado una vulnerabilidad de severidad crítica que, en caso de ser...
+CERTVDE en coordinación con WAGO ha publicado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir la interacción con componentes del sistema que normalmente están protegidos durante el funcionamiento habitual.
 
 ## Solución
 

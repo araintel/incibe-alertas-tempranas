@@ -26,7 +26,7 @@ AVEVA Pipeline Integrity Monitor 2025 SP1 P1 (build 7.1.9580.8513) y todas sus v
 
 ## Descripción
 
-AVEVA ha publicado 4 vulnerabilidades: 2 de severidad alta y 2 de severidad media que, en caso de ser...
+AVEVA ha publicado 4 vulnerabilidades: 2 de severidad alta y 2 de severidad media que, en caso de ser explotadas, podrían permitir a un atacante acceder a información sensible, escalar privilegios o ejecutar comandos de JavaScript en el contexto del navegador de la víctima.
 
 ## Solución
 

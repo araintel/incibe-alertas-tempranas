@@ -26,7 +26,11 @@ TastyIgniter v4.3.0.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de una vulnerabilidad de severidad media que afecta a Media Manager...
+INCIBE ha coordinado la publicación de una vulnerabilidad de severidad media que afecta a Media Manager de TastyIgniter, sistema de gestión de restaurantes en línea. La vulnerabilidad ha sido descubierta por Jonas Fernández.
+
+A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE:
+
+[CVE-2026-14856](https://www.cve.org/CVERecord?id=CVE-2026-14856): CVSS v4.0: 6.3 | CVSS AV:N/AC:L/AT:N/PR:L/UI:A/VC:N/VI:N/VA:N/SC:H/SI:H/SA:H | CWE-79
 
 ## Solución
 

@@ -26,7 +26,11 @@ WebControl CMS.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de 2 vulnerabilidades de severidad media, que afectan a WebControl...
+INCIBE ha coordinado la publicación de 2 vulnerabilidades de severidad media, que afectan a WebControl CMS de Intermark IT, solución de gestión de contenido web versátil y segura. Las vulnerabilidades han sido descubiertas por Erik Villegas.
+
+A estas vulnerabilidades se les han asignado los siguientes códigos, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE de cada vulnerabilidad:
+
+[CVE-2026-6953](https://www.cve.org/CVERecord?id=CVE-2026-6953) y [CVE-2026-6954](https://www.cve.org/CVERecord?id=CVE-2026-6954): CVSS v4.0: 5.1 | CVSS AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:N/SI:L/SA:N | CWE-79
 
 ## Solución
 

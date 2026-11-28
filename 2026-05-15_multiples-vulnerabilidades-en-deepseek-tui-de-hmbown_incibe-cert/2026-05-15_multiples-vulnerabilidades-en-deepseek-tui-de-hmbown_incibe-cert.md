@@ -32,7 +32,7 @@ DeepSeek-TUI-CLI (Rust): desde la versión 0.3.0 hasta la 0.8.22. ([CVE-2026-453
 
 ## Descripción
 
-47Cid ha reportado múltiples vulnerabilidades de severidad crítica que, en caso de ser explotadas...
+47Cid ha reportado múltiples vulnerabilidades de severidad crítica que, en caso de ser explotadas, podrían permitir a un atacante la ejecución remota de código.
 
 ## Solución
 

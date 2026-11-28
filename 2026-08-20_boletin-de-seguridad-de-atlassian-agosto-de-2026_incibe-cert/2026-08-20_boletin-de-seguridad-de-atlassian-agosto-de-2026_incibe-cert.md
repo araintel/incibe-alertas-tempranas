@@ -166,7 +166,7 @@ Jira Service Management Data Center y Server:
 
 ## Descripción
 
-Atlassian ha publicado su boletín mensual de seguridad en el que se incluyen 172 vulnerabilidades: 10 de...
+Atlassian ha publicado su boletín mensual de seguridad en el que se incluyen 172 vulnerabilidades: 10 de severidad crítica y 162 de severidad alta. Estas vulnerabilidades afectan a varios de sus productos y su explotación podría permitir a un atacante realizar una ejecución remota de código, una denegación de servicio o un man-in-the-middle.
 
 ## Solución
 
@@ -217,12 +217,12 @@ Jira Service Management Data Center y Server:
 | [CVE-2021-44906](https://www.cve.org/CVERecord?id=CVE-2021-44906) | Crítica | No | ATLASSIAN |
 | [CVE-2025-14813](https://www.cve.org/CVERecord?id=CVE-2025-14813) | Crítica | No | ATLASSIAN |
 | [CVE-2026-59873](https://www.cve.org/CVERecord?id=CVE-2026-59873) | Crítica | No | ATLASSIAN |
+| [CVE-2026-59873](https://www.cve.org/CVERecord?id=CVE-2026-59873) | Crítica | No | ATLASSIAN |
+| [CVE-2026-59873](https://www.cve.org/CVERecord?id=CVE-2026-59873) | Crítica | No | ATLASSIAN |
 | [CVE-2026-53434](https://www.cve.org/CVERecord?id=CVE-2026-53434) | Crítica | No | ATLASSIAN |
 | [CVE-2026-2332](https://www.cve.org/CVERecord?id=CVE-2026-2332) | Crítica | No | ATLASSIAN |
 | [CVE-2026-4800](https://www.cve.org/CVERecord?id=CVE-2026-4800) | Crítica | No | ATLASSIAN |
-| [CVE-2023-45133](https://www.cve.org/CVERecord?id=CVE-2023-45133) | Crítica | No | ATLASSIAN |
-| [CVE-2026-59873](https://www.cve.org/CVERecord?id=CVE-2026-59873) | Crítica | No | ATLASSIAN |
 | [CVE-2026-4800](https://www.cve.org/CVERecord?id=CVE-2026-4800) | Crítica | No | ATLASSIAN |
-| [CVE-2026-59873](https://www.cve.org/CVERecord?id=CVE-2026-59873) | Crítica | No | ATLASSIAN |
+| [CVE-2023-45133](https://www.cve.org/CVERecord?id=CVE-2023-45133) | Crítica | No | ATLASSIAN |
 
 Más información en el [aviso original de INCIBE-CERT](https://www.incibe.es/incibe-cert/alerta-temprana/avisos/boletin-de-seguridad-de-atlassian-agosto-de-2026).

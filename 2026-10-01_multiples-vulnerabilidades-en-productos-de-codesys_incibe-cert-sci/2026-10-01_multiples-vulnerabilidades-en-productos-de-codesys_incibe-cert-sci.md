@@ -74,7 +74,7 @@ CODESYS Virtual Control SL.
 
 ## Descripción
 
-Delta Electronics Inc. en coordinación con CERT@VDE ha informado sobre una de las 2 vulnerabilidades de...
+Delta Electronics Inc. en coordinación con CERT@VDE ha informado sobre una de las 2 vulnerabilidades de severidad alta publicadas por CODESYS que, en caso de ser explotadas, podrían permitir a un atacante provocar un consumo excesivo de memoria, procesar datos de manera incorrecta, causar fallos de funcionamiento o provocar una denegación de servicio (DoS).
 
 ## Solución
 

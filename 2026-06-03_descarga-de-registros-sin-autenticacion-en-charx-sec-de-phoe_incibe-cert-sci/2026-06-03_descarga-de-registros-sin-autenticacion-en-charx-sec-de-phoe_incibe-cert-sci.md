@@ -26,7 +26,7 @@ El firmware de CHARX SEC-3150, SEC-3050 y SEC-3000, se ve afectado en las versio
 
 ## Descripción
 
-Piotr Ptaszek y Mateusz Wójcik, de ZDI, han informado sobre una vulnerabilidad de severidad alta que...
+Piotr Ptaszek y Mateusz Wójcik, de ZDI, han informado sobre una vulnerabilidad de severidad alta que podría permitir a un atacante descargar registros sin autenticación en el firmware de los controladores de carga.
 
 ## Solución
 

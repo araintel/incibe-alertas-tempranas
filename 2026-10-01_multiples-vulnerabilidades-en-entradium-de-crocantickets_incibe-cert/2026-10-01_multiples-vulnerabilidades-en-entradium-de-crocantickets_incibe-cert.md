@@ -26,7 +26,15 @@ Entradium.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de 4 vulnerabilidades de severidad media que afectan a Entradium de...
+INCIBE ha coordinado la publicación de 4 vulnerabilidades de severidad media que afectan a Entradium de Crocantickets, software para la creación de eventos. Las vulnerabilidades han sido descubiertas por Cosme Vázquez Tomé.
+
+A estas vulnerabilidades se les han asignado los siguientes códigos, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE de cada vulnerabilidad:
+
+[CVE-2026-7173](https://www.cve.org/CVERecord?id=CVE-2026-7173): CVSS v4.0: 4.8 | CVSS AV:N/AC:L/AT:N/PR:L/UI:A/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N | CWE-79
+
+[CVE-2026-7174](https://www.cve.org/CVERecord?id=CVE-2026-7174): CVSS v4.0: 4.8 | CVSS AV:N/AC:L/AT:N/PR:L/UI:A/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N | CWE-79
+
+[CVE-2026-7175](https://www.cve.org/CVERecord?id=CVE-2026-7175) y [CVE-2026-7176](https://www.cve.org/CVERecord?id=CVE-2026-7176): 4.8 | CVSS:4.0 AV:N/AC:L/AT:N/PR:L/UI:A/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N | CWE-79
 
 ## Solución
 

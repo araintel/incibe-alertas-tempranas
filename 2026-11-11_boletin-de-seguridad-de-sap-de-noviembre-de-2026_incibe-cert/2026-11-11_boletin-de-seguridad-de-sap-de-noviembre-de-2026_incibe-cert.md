@@ -46,7 +46,9 @@ Para ICM2SHELL, comprobar también los núcleos afectados desde la versión 7.40
 
 ## Descripción
 
-SAP ha publicado 35 nuevas notas de seguridad, 4 avisos en GitHub y 3 revisiones de notas anteriores. El...
+SAP ha publicado 35 nuevas notas de seguridad, 4 avisos en GitHub y 3 revisiones de notas anteriores. El boletín incluye 9 vulnerabilidades de severidad crítica, 4 de ellas con una puntuación CVSS de 10,0.
+
+Onapsis Research Labs ha identificado ICM2SHELL, dos vulnerabilidades en ICM y SAP Web Dispatcher que permiten ejecutar código arbitrario sin autenticación o provocar una denegación de servicio.
 
 ## Solución
 

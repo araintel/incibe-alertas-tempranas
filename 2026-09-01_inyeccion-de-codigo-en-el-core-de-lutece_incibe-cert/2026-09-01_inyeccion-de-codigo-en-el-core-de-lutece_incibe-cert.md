@@ -26,7 +26,11 @@ Lutece Core: versión 7.1.7 y anteriores.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de una vulnerabilidad de severidad crítica en Lutece Core, una...
+INCIBE ha coordinado la publicación de una vulnerabilidad de severidad crítica en Lutece Core, una plataforma abierta que permite a los gobiernos municipales compartir, reutilizar y adaptar servicios digitales. La vulnerabilidad ha sido descubierta por Dorian Piette (Trachinus).
+
+A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE:
+
+[CVE-2026-4813](https://www.cve.org/CVERecord?id=CVE-2026-4813): CVSS v4.0: 9.4 | CVSS AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H | CWE-94
 
 ## Solución
 

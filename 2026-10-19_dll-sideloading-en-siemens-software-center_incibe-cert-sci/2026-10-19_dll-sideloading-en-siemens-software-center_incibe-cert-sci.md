@@ -26,7 +26,7 @@ Siemens Software Center, versiones anteriores a la 4.0.9.8.
 
 ## Descripción
 
-Siemens ha publicado una vulnerabilidad de severidad alta que, si se explota, podría permitir a un...
+Siemens ha publicado una vulnerabilidad de severidad alta que, si se explota, podría permitir a un atacante local autenticado ejecutar código arbitrario con los privilegios de la aplicación afectada.
 
 ## Solución
 

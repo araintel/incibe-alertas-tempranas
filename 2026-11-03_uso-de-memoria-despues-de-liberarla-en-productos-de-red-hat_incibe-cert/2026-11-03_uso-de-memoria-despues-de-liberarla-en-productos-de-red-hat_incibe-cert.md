@@ -30,7 +30,7 @@ Productos que dependan de ese núcleo de RHEL, como Red Hat OpenStack Platform y
 
 ## Descripción
 
-Red Hat ha publicado un aviso sobre una vulnerabilidad de severidad crítica en el subsistema IPv4 del...
+Red Hat ha publicado un aviso sobre una vulnerabilidad de severidad crítica en el subsistema IPv4 del núcleo Linux. Un atacante remoto sin autenticación podría aprovecharla para ejecutar código, sin interacción del usuario.
 
 ## Solución
 

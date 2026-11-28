@@ -26,7 +26,7 @@ D-ESI 100 de DURAG, desde la versión 1.0.0 hasta la 01.11R0025, incluidas.
 
 ## Descripción
 
-lcfr-hax, sagitzadik-wiz, tomash-areion y amyb-oai, en coordinación con CERT@VDE, han publicado 3...
+lcfr-hax, sagitzadik-wiz, tomash-areion y amyb-oai, en coordinación con CERT@VDE, han publicado 3 vulnerabilidades de severidad crítica en el entorno PHP integrado en D-ESI 100 de DURAG. En caso de ser explotadas podrían permitir ejecución de código remoto.
 
 ## Solución
 

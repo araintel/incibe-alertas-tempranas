@@ -26,7 +26,7 @@ EPICS Base, versiones 7.0.10 y anteriores.
 
 ## Descripción
 
-Shubham Raj, de Cipher / Causal Security, ha informado a CISA sobre 4 vulnerabilidades en EPICS Base, una...
+Shubham Raj, de Cipher / Causal Security, ha informado a CISA sobre 4 vulnerabilidades en EPICS Base, una crítica y tres altas. Su explotación podría permitir a un atacante remoto sin autenticación corromper memoria, acceder a información sensible, provocar una denegación de servicio o, potencialmente, ejecutar código arbitrario.
 
 ## Solución
 

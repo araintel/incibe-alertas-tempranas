@@ -28,7 +28,7 @@ ColdFusion 2023: actualización 20 y versiones anteriores.
 
 ## Descripción
 
-Adobe ha publicado una vulnerabilidad de severidad crítica que encaso de ser explotada podría provocar la...
+Adobe ha publicado una vulnerabilidad de severidad crítica que encaso de ser explotada podría provocar la ejecución de código arbitrario, la escalada de privilegios, la lectura arbitraria del sistema de archivos y la omisión de las funciones de seguridad.
 
 ## Solución
 

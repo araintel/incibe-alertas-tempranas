@@ -26,7 +26,7 @@ Synology MailPlus Server, DSM 7.3, 7.2.2 y 7.2.1.
 
 ## Descripción
 
-Synology ha publicado ha publicado 3 vulnerabilidades: 2 de severidad crítica y 1 media que en caso de...
+Synology ha publicado ha publicado 3 vulnerabilidades: 2 de severidad crítica y 1 media que en caso de ser explotadas, podrían provocar una denegación de servicio o acceso a servicios internos.
 
 ## Solución
 

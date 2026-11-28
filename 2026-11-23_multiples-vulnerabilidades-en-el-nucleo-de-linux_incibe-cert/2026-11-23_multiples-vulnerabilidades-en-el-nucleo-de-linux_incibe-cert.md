@@ -32,7 +32,7 @@ La afectación termina en una versión que incorpore la corrección del componen
 
 ## Descripción
 
-Xin Liu ha informado sobre un desbordamiento en el cliente SMB. El proyecto Linux ha corregido este fallo...
+Xin Liu ha informado sobre un desbordamiento en el cliente SMB. El proyecto Linux ha corregido este fallo y otros 2 en el servidor NFS y el cliente Ceph, con un total de 3 vulnerabilidades de severidad crítica. Su explotación podría corromper la memoria del núcleo e interrumpir el funcionamiento del sistema. En el caso del servidor NFS, también podría permitir la ejecución de código.
 
 ## Solución
 

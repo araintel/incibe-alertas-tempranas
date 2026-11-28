@@ -26,7 +26,7 @@ Lenze VPN Client, versiones 1.0.0 y posteriores, pero anteriores a la 1.4.7, uti
 
 ## Descripción
 
-CERT@VDE en coordinación con Lenze ha publicado una vulnerabilidad de severidad crítica que, en caso de...
+CERT@VDE en coordinación con Lenze ha publicado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante ejecutar comandos con privilegios de root o SYSTEM y comprometer por completo el equipo en el que se encuentra instalado el cliente VPN.
 
 ## Solución
 

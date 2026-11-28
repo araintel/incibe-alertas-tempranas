@@ -28,7 +28,7 @@ Instancia virtual de la solución empresarial MiVoice (MiVB SVI): 2.1.0.9-2 y ve
 
 ## Descripción
 
-Mitel ha publicado 12 vulnerabilidades: 11 de severidad crítica y una alta que, en caso de ser explotadas...
+Mitel ha publicado 12 vulnerabilidades: 11 de severidad crítica y una alta que, en caso de ser explotadas, podrían permitir a un atacante, ejecutar comandos arbitrarios dentro del sistema, ver, corromper o eliminar configuraciones, aprovechar las conexiones y los permisos disponibles, ejecutar comandos SQL arbitrarios en la base de datos y obtener acceso no autorizado a archivos arbitrarios.
 
 ## Solución
 

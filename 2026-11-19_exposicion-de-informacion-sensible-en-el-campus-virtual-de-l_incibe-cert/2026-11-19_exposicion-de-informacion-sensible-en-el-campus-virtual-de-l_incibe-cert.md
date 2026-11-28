@@ -8,7 +8,7 @@ fecha_publicacion: "2026-11-19 00:00:00"
 fecha_publicacion_iso: "2026-11-19T00:00:00+00:00"
 categoria_especifica: alerta_temprana
 categorias: ["Avisos de seguridad"]
-etiquetas: ["CNA", "Confidencialidad", "Vulnerabilidad"]
+etiquetas: ["0day", "CNA", "Confidencialidad", "Vulnerabilidad"]
 cve: ["CVE-2026-112216"]
 territorio: "Internacional"
 identificador: "INCIBE-2026-923"
@@ -26,7 +26,11 @@ Campus Virtual de la Universitat Oberta de Catalunya (UOC), en la funcionalidad 
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de una vulnerabilidad de severidad media que afecta al Campus Virtual...
+INCIBE ha coordinado la publicación de una vulnerabilidad de severidad media que afecta al Campus Virtual de la Universitat Oberta de Catalunya (UOC), su plataforma web de enseñanza y gestión académica.
+
+A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y tipo de vulnerabilidad CWE:
+
+[CVE-2026-112216](https://www.cve.org/CVERecord?id=CVE-2026-112216): CVSS v4.0: 5.3 | CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N | CWE-598
 
 ## Solución
 

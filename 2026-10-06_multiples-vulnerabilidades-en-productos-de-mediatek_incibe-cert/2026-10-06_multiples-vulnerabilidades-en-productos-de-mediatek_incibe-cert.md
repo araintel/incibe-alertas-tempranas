@@ -32,7 +32,7 @@ El fabricante advierte de que la relación completa de conjuntos de chips afecta
 
 ## Descripción
 
-MediaTek ha publicado 31 vulnerabilidades: 2 de severidad crítica, 9 de severidad alta y 20 de severidad...
+MediaTek ha publicado 31 vulnerabilidades: 2 de severidad crítica, 9 de severidad alta y 20 de severidad media que, en caso de ser explotadas, podrían permitir la corrupción de memoria, la escalada de privilegios, la divulgación de información o provocar el fallo de aplicaciones y del sistema.
 
 ## Solución
 

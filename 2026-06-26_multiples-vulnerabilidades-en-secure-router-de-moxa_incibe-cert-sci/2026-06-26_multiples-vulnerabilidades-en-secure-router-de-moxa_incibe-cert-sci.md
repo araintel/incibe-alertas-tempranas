@@ -44,7 +44,7 @@ EDF-G1002-BP SeriesFirmware v3.23 y anteriores.
 
 ## Descripción
 
-Moxa ha reportado dos vulnerabilidades: 1 de severidad alta y otra media que, en caso de ser explotadas...
+Moxa ha reportado dos vulnerabilidades: 1 de severidad alta y otra media que, en caso de ser explotadas, podrían permitir a un atacante provocar una condición de denegación de servicio o acceder a información sensible almacenada en archivos de configuración.
 
 ## Solución
 

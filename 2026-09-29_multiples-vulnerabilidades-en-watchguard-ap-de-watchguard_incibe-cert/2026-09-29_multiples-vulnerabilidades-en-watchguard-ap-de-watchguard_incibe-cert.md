@@ -26,7 +26,7 @@ WatchGuard AP, versiones 1.0 y posteriores, pero anteriores a la 3.4.8.
 
 ## Descripción
 
-Yukusawa18 ha informado sobre una de las 2 vulnerabilidades de severidad crítica publicadas por...
+Yukusawa18 ha informado sobre una de las 2 vulnerabilidades de severidad crítica publicadas por WatchGuard que, en caso de ser explotadas, podrían permitir a un atacante remoto no autenticado obtener una sesión válida de la API y ejecutar comandos arbitrarios en el sistema operativo del dispositivo.
 
 ## Solución
 

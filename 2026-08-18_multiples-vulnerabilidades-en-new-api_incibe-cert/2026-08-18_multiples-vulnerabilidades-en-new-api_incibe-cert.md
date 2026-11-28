@@ -30,7 +30,7 @@ Versiones anteriores a la 1.0.0-rc.7.
 
 ## Descripción
 
-lihui12388 y August829 han reportado 2 vulnerabilidades de severidad crítica que, en caso de ser...
+lihui12388 y August829 han reportado 2 vulnerabilidades de severidad crítica que, en caso de ser explotadas, podrían permitir a un atacante inflar fraudulentamente su saldo o escalar privilegios a root.
 
 ## Solución
 

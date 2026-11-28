@@ -28,7 +28,7 @@ Motion Control Setting (Software incluido con GX Works3) en todas sus versiones.
 
 ## Descripción
 
-Mitsubishi Electric ha publicado 1 vulnerabilidad de severidad crítica que, en caso de ser explotada...
+Mitsubishi Electric ha publicado 1 vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante ver, manipular, destruir o eliminar programas de control.
 
 ## Solución
 

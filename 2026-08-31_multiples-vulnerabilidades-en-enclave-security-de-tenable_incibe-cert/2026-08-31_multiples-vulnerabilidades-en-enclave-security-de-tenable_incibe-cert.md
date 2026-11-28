@@ -26,7 +26,7 @@ Tenable Enclave Security 1.8.0 y versiones anteriores.
 
 ## Descripción
 
-Tenable ha publicado 4 vulnerabilidades: 1 de severidad crítica y 3 de severidad alta que, en caso de ser...
+Tenable ha publicado 4 vulnerabilidades: 1 de severidad crítica y 3 de severidad alta que, en caso de ser explotadas, podrían permitir a un atacante ejecución de código remoto, inyección de comandos y escalada de privilegios.
 
 ## Solución
 

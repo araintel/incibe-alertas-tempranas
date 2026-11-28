@@ -62,7 +62,7 @@ anteriores a 23.2R2-S7.7-EVO;
 
 ## Descripción
 
-Juniper Networks ha publicado 106 vulnerabilidades: 9 de severidad crítica, 88 de severidad alta y 9 de...
+Juniper Networks ha publicado 106 vulnerabilidades: 9 de severidad crítica, 88 de severidad alta y 9 de severidad media que, en caso de ser explotadas, podrían permitir ejecutar código o comandos con privilegios de root, tomar el control de los dispositivos, eludir la autenticación, divulgar información o provocar una denegación de servicio (DoS).
 
 ## Solución
 

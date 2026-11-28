@@ -26,7 +26,11 @@ App Integratec.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de una vulnerabilidad de severidad crítica que afecta a la aplicación...
+INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta a la aplicación de Integratec, plataforma de gestión del talento y recursos humanos. La vulnerabilidad ha sido descubierta por Christopher Alejandro (Moroco).
+
+A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE:
+
+[CVE-2026-13695](https://www.cve.org/CVERecord?id=CVE-2026-13695): CVSS v4.0: 8.8 | CVSS AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:L/SC:N/SI:N/SA:N | CWE-89
 
 ## Solución
 
@@ -36,6 +40,6 @@ No hay solución reportada por el momento.
 
 | CVE | Severidad | Explotación | Fabricante |
 |---|---|---|---|
-| [CVE-2026-13695](https://www.cve.org/CVERecord?id=CVE-2026-13695) | Crítica | No | Integratec |
+| [CVE-2026-13695](https://www.cve.org/CVERecord?id=CVE-2026-13695) | Alta | No | Integratec |
 
 Más información en el [aviso original de INCIBE-CERT](https://www.incibe.es/incibe-cert/alerta-temprana/avisos/inyeccion-sql-en-la-aplicacion-de-integratec).

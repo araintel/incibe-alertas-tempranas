@@ -28,7 +28,7 @@ CodeMeter Runtime y WibuKey no están afectados.
 
 ## Descripción
 
-Wibu-Systems ha publicado un aviso sobre 2 vulnerabilidades críticas de PHP que afectan a CodeMeter...
+Wibu-Systems ha publicado un aviso sobre 2 vulnerabilidades críticas de PHP que afectan a CodeMeter License Central y sus extensiones y podrían permitir ejecutar código de forma remota.
 
 ## Solución
 

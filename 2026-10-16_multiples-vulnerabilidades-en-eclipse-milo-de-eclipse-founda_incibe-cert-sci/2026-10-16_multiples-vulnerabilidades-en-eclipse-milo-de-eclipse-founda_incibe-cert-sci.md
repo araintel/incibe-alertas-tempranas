@@ -30,7 +30,7 @@ algunas vulnerabilidades afectan únicamente a las versiones desde la 1.0.0 hast
 
 ## Descripción
 
-Abhinav Agarwal ha informado sobre 6 vulnerabilidades: una de severidad crítica, 3 de severidad alta y 2...
+Abhinav Agarwal ha informado sobre 6 vulnerabilidades: una de severidad crítica, 3 de severidad alta y 2 de severidad media que, en caso de ser explotadas, podrían permitir recuperar credenciales de usuarios, suplantar identidades, ejecutar operaciones no autorizadas, eliminar elementos protegidos, acceder a información de otras sesiones o provocar una denegación de servicio (DoS).
 
 ## Solución
 

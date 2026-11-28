@@ -26,7 +26,15 @@ TSplus Remote Access, versión 19.20.3.10. Se ha confirmado que esta versión es
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de 3 vulnerabilidades, 2 de severidad alta y 1 de severidad media...
+INCIBE ha coordinado la publicación de 3 vulnerabilidades, 2 de severidad alta y 1 de severidad media, que afectan a TSplus Remote Access de TSplus, software de acceso remoto y publicación de aplicaciones de Windows que permite a los usuarios conectarse a escritorios y programas desde cualquier lugar y dispositivo. Las vulnerabilidades han sido descubiertas por Javier Medina Munuera.
+
+A estas vulnerabilidades se les han asignado los siguientes códigos, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE de cada vulnerabilidad:
+
+[CVE-2026-108070](https://www.cve.org/CVERecord?id=CVE-2026-108070): CVSS v4.0: 8.7 | CVSS AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N | CWE-552
+
+[CVE-2026-108071](https://www.cve.org/CVERecord?id=CVE-2026-108071): CVSS v4.0: 8.7 | CVSS AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N | CWE-287
+
+[CVE-2026-108072](https://www.cve.org/CVERecord?id=CVE-2026-108072): CVSS v4.0: 5.4 | CVSS AV:L/AC:L/AT:P/PR:L/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N | CWE-276
 
 ## Solución
 

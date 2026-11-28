@@ -30,7 +30,7 @@ Element maps-ng V49: versiones anteriores a la V49.16.1.
 
 ## Descripción
 
-Siemens ha publicado 1 vulnerabilidad de severidad alta que, en caso de ser explotada, podría permitir a...
+Siemens ha publicado 1 vulnerabilidad de severidad alta que, en caso de ser explotada, podría permitir a un atacante ejecutar código arbitrario dentro de la sesión del navegador de la víctima.
 
 ## Solución
 

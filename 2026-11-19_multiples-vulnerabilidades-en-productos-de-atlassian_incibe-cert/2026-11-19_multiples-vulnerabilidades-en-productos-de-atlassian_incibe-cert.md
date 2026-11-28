@@ -38,7 +38,7 @@ Jira Service Management Data Center y Server: 11.3.0–11.3.12, 11.2.0–11.2.1,
 
 ## Descripción
 
-Atlassian ha publicado 318 combinaciones de producto y vulnerabilidad, correspondientes a 143 CVE...
+Atlassian ha publicado 318 combinaciones de producto y vulnerabilidad, correspondientes a 143 CVE distintos. De las 318 entradas, 266 son de severidad alta y 52 corresponden a dependencias críticas cuyo riesgo es inferior en la integración de Atlassian. Según el producto y el componente, su explotación podría permitir ejecutar código, leer o modificar archivos sin autorización, elevar privilegios o interrumpir el servicio.
 
 ## Solución
 

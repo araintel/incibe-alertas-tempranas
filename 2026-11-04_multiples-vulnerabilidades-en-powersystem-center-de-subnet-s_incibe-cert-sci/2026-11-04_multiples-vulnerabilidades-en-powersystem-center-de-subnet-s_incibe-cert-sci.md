@@ -30,7 +30,7 @@ PowerSYSTEM Center 2026, versiones 7.0.x a 7.1.x: ambas vulnerabilidades.
 
 ## Descripción
 
-Chinmay Patel, de Digital Boundary Group, ha informado sobre 2 vulnerabilidades de severidad crítica en...
+Chinmay Patel, de Digital Boundary Group, ha informado sobre 2 vulnerabilidades de severidad crítica en PowerSYSTEM Center que podrían permitir a un usuario autenticado acceder a recursos restringidos o ejecutar consultas SQL no autorizadas.
 
 ## Solución
 

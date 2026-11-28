@@ -40,7 +40,7 @@ Enterprise SCADA HMI 2023 anteriores o iguales a la versión 2023_P1.
 
 ## Descripción
 
-AVEVA a publicado 1 vulnerabilidad de severidad alta que, en caso de ser explotada, podría permitir a un...
+AVEVA a publicado 1 vulnerabilidad de severidad alta que, en caso de ser explotada, podría permitir a un atacante la ejecución de código.
 
 ## Solución
 

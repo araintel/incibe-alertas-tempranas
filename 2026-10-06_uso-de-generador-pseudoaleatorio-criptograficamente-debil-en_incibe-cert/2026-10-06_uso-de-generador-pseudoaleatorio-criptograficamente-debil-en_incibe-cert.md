@@ -26,7 +26,9 @@ Rejetto HTTP File Server —HFS—, versiones desde la 3.0.0 hasta la 3.2.0, amb
 
 ## Descripción
 
-Zach Hanley, de Horizon3.ai, ha informado sobre una vulnerabilidad de severidad crítica que, en caso de...
+Zach Hanley, de Horizon3.ai, ha informado sobre una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante remoto no autenticado falsificar una sesión de administrador y ejecutar código de forma remota en el servidor.
+
+Se han detectado intentos de explotación activa de [CVE-2026-61500](https://www.cve.org/CVERecord?id=CVE-2026-61500).
 
 ## Solución
 

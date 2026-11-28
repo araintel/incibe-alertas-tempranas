@@ -32,7 +32,7 @@ HP Poly Trio 8800 con versiones anteriores a UCS 7.2.8.
 
 ## Descripción
 
-Stephen Fewer, de Rapid7, ha reportado una vulnerabilidad de severidad crítica que, en caso de ser...
+Stephen Fewer, de Rapid7, ha reportado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante la ejecución remota de código comprometiendo la confidencialidad, integridad y disponibilidad de los sistemas afectados.
 
 ## Solución
 

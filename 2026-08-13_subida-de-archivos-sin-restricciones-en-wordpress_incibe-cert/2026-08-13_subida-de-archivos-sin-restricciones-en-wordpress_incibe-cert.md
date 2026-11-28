@@ -74,7 +74,7 @@ WordPress 4.7 anteriores a la versión 4.7.35.
 
 ## Descripción
 
-WordPress ha publicado 1 vulnerabilidad de severidad alta que, en caso de ser explotada, podría permitir...
+WordPress ha publicado 1 vulnerabilidad de severidad alta que, en caso de ser explotada, podría permitir a un atacante la ejecución remota de código.
 
 ## Solución
 

@@ -26,7 +26,7 @@ Autodesk Fusion: versiones 2704.1.53 o anteriores.
 
 ## Descripción
 
-Autodesk ha publicado una vulnerabilidad de severidad alta, cuya explotación podría permitir a un...
+Autodesk ha publicado una vulnerabilidad de severidad alta, cuya explotación podría permitir a un atacante revelar información confidencial.
 
 ## Solución
 

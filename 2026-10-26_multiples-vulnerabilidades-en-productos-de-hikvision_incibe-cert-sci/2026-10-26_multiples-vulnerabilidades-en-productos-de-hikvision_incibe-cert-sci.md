@@ -52,7 +52,9 @@ DS-A72024/48/72RH-CVS.
 
 ## Descripción
 
-[AVISO PRELIMINAR] Hikvision ha publicado un aviso sobre 2 vulnerabilidades críticas de PHP que afectan a...
+[AVISO PRELIMINAR]
+
+Hikvision ha publicado un aviso sobre 2 vulnerabilidades críticas de PHP que afectan a Hybrid SAN y Cluster Storage y podrían permitir a un atacante remoto sin autenticación ejecutar código mediante peticiones especialmente diseñadas. La investigación continúa abierta.
 
 ## Solución
 

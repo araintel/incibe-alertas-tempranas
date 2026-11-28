@@ -34,7 +34,7 @@ Brickcom Box
 
 ## Descripción
 
-CISA ha publicado dos vulnerabilidades de severidad alta que podrían permitir que un atacante remoto, no...
+CISA ha publicado dos vulnerabilidades de severidad alta que podrían permitir que un atacante remoto, no autenticado, obtenga acceso no autorizado a transmisiones de vídeo en vivo, recupere información visual confidencial de las instalaciones afectadas y obtenga el control del dispositivo como administrador.
 
 ## Solución
 

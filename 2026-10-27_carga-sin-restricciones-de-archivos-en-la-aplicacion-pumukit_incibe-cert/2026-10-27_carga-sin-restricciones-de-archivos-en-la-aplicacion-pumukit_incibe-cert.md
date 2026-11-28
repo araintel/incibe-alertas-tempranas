@@ -26,7 +26,11 @@ PuMuKIT, versiones anteriores a la 5.0.8.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta a la aplicación de...
+INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta a la aplicación de PuMuKIT, una plataforma de vídeo de código abierto. La vulnerabilidad ha sido descubierta por David Herrero de la Peña.
+
+A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE:
+
+[CVE-2026-4337](https://www.cve.org/CVERecord?id=CVE-2026-4337): CVSS v4.0: 8.8 | CVSS AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:H/SC:L/SI:L/SA:L | CWE- 434
 
 ## Solución
 

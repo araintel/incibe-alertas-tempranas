@@ -28,7 +28,7 @@ Las aplicaciones que utilizan la implementación de ImageResponse para Edge o qu
 
 ## Descripción
 
-Los investigadores RaghavMaheshwari124 y rafabd1 han informado sobre una vulnerabilidad de severidad...
+Los investigadores RaghavMaheshwari124 y rafabd1 han informado sobre una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante remoto ejecutar código en el servidor mediante contenido especialmente manipulado procesado por la función ImageResponse de Next.js.
 
 ## Solución
 

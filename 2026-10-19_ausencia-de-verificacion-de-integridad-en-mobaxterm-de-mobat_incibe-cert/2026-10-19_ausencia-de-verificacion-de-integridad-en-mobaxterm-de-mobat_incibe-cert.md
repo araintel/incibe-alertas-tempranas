@@ -26,7 +26,11 @@ MobaXterm Personal Edition (Portable), versión 26.4 GA, de Mobatek.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta a MobaXterm de...
+INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta a MobaXterm de Mobatek, un terminal para Windows que integra herramientas de conexión remota y utilidades Unix. La vulnerabilidad ha sido descubierta por Pedro J. Nunez-Cacho Fuentes (@tunelko).
+
+A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE:
+
+[CVE-2026-112161](https://www.cve.org/CVERecord?id=CVE-2026-112161): CVSS v4.0: 8,5 | CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N | CWE-345
 
 ## Solución
 

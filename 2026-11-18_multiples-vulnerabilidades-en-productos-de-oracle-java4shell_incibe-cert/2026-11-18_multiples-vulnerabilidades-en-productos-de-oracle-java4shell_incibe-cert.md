@@ -34,7 +34,17 @@ El boletín mensual también incluye productos de bases de datos, APEX, REST Dat
 
 ## Descripción
 
-Atención especial a [CVE-2026-114938](https://www.cve.org/CVERecord?id=CVE-2026-114938) (Java4Shell) Albert Yang y Quang Luong (Calif.io) han informado sobre...
+Atención especial a [CVE-2026-114938](https://www.cve.org/CVERecord?id=CVE-2026-114938) (Java4Shell)
+
+Albert Yang y Quang Luong (Calif.io) han informado sobre una vulnerabilidad en la descodificación de Base64 de Java. En los sistemas afectados, una aplicación que procese datos externos con la función vulnerable podría bloquearse. En determinadas condiciones, un atacante remoto sin credenciales también podría ejecutar código con los permisos del proceso Java. A 18/11/2026 existen demostraciones técnicas, pero las fuentes consultadas no confirman explotación en ataques reales contra estos productos.
+
+Oracle asigna a Java4Shell una severidad alta, con 8,1 en CVSS 3.1, aunque los investigadores la valoran como crítica, con 9,2 en CVSS 4.0.
+
+Atención especial también a [CVE-2026-114952](https://www.cve.org/CVERecord?id=CVE-2026-114952) por su fácil explotabilidad.
+
+Alcance de la actualización de noviembre
+
+Oracle ha publicado 655 parches para 640 vulnerabilidades: 57 de severidad crítica, 245 altas, 268 medias y 70 bajas. Según el producto, su explotación podría permitir tomar el control de servicios, consultar o alterar datos críticos, eludir la autenticación o interrumpir aplicaciones.
 
 ## Solución
 

@@ -30,7 +30,7 @@ SonicWall SMA 1000, incluidos los modelos 6210, 7210 y 8200v, con las siguientes
 
 ## Descripción
 
-SonicWall ha publicado 4 vulnerabilidades: una de severidad crítica, 2 de severidad alta y una de...
+SonicWall ha publicado 4 vulnerabilidades: una de severidad crítica, 2 de severidad alta y una de severidad media que, en caso de ser explotadas, podrían permitir realizar solicitudes desde el dispositivo hacia sistemas internos, ejecutar comandos, escribir archivos fuera de los directorios autorizados, ejecutar código o realizar ataques Cross-Site Scripting (XSS).
 
 ## Solución
 

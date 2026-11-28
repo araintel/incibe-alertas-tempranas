@@ -26,7 +26,13 @@ NoviGest Desktop App, versión 7.4.4-292: servicio Java RMI e importación de ar
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de 2 vulnerabilidades, una de severidad crítica y otra de severidad...
+INCIBE ha coordinado la publicación de 2 vulnerabilidades, una de severidad crítica y otra de severidad alta, que afectan a NoviGest Desktop App de Tactis Serviços Informáticos, LDA, un software de gestión clínica. Las vulnerabilidades han sido descubiertas por Pablo Jordán Lucia y Marina Jiali Villalta Cerezo.
+
+A estas vulnerabilidades se les han asignado los siguientes códigos, puntuaciones base CVSS v4.0, vectores del CVSS y tipos de vulnerabilidad CWE:
+
+[CVE-2026-112197](https://www.cve.org/CVERecord?id=CVE-2026-112197): CVSS v4.0: 9.4 | CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H | CWE-306
+
+[CVE-2026-112198](https://www.cve.org/CVERecord?id=CVE-2026-112198): CVSS v4.0: 8.3 | CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N | CWE-611
 
 ## Solución
 

@@ -34,7 +34,9 @@ Las configuraciones en las que BIG-IP APM actúa únicamente como cliente OAuth 
 
 ## Descripción
 
-F5 ha publicado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a...
+F5 ha publicado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante remoto no autenticado ejecutar código arbitrario y comprometer por completo el dispositivo afectado.
+
+F5 ha confirmado la explotación activa de esta vulnerabilidad.
 
 ## Solución
 

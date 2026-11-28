@@ -168,7 +168,7 @@ Jira Service Management Data Center and Server:
 
 ## Descripción
 
-Atlassian ha publicado su boletín mensual de seguridad en el que se incluyen 76 vulnerabilidades: 24 de...
+Atlassian ha publicado su boletín mensual de seguridad en el que se incluyen 76 vulnerabilidades: 24 de severidad crítica y 42 de severidad alta. Estas vulnerabilidades afectan a varios de sus productos y su explotación podría permitir a un atacante realizar una ejecución remota de código, una denegación de servicio o divulgación de información entre otros.
 
 ## Solución
 

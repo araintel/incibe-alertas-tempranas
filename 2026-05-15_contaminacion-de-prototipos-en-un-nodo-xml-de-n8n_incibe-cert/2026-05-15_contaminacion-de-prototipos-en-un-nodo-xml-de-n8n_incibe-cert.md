@@ -32,7 +32,7 @@ desde la 2.21.0 hasta la 2.22.0.
 
 ## Descripción
 
-simonkoeck ha descubierto una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría...
+simonkoeck ha descubierto una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir la ejecución de código en remoto en el host de n8n.
 
 ## Solución
 

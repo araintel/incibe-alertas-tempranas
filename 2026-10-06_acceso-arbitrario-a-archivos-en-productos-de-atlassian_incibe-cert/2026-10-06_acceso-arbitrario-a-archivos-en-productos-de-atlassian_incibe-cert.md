@@ -44,7 +44,7 @@ Los productos Atlassian Cloud afectados ya han sido actualizados por el fabrican
 
 ## Descripción
 
-Atlassian ha publicado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría...
+Atlassian ha publicado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante remoto no autenticado acceder a determinados archivos ubicados en el directorio raíz de la aplicación web.
 
 ## Solución
 

@@ -26,7 +26,7 @@ Thermo Fisher Torrent Suite Software, versiones 5.18 y anteriores.
 
 ## Descripción
 
-Akanksha Raghvesh y Abhinav Agarwal han informado sobre una vulnerabilidad de severidad alta que, en caso...
+Akanksha Raghvesh y Abhinav Agarwal han informado sobre una vulnerabilidad de severidad alta que, en caso de ser explotada, podría permitir a un atacante autenticado acceder a archivos almacenados en Torrent Server fuera de los directorios autorizados.
 
 ## Solución
 

@@ -34,7 +34,9 @@ El anuncio también contempla FortiSASE, FortiManager Cloud y despliegues en nub
 
 ## Descripción
 
-[AVISO PRELIMINAR] Fortinet ha anunciado actualizaciones que corrigen vulnerabilidades críticas y altas...
+[AVISO PRELIMINAR]
+
+Fortinet ha anunciado actualizaciones que corrigen vulnerabilidades críticas y altas identificadas mediante pruebas asistidas por inteligencia artificial. Recomienda priorizar los dispositivos expuestos a Internet.
 
 ## Solución
 

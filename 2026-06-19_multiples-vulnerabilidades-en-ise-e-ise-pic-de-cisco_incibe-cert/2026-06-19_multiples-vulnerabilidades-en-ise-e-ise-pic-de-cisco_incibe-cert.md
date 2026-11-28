@@ -36,7 +36,7 @@ Importante: ISE-PIC ha alcanzado el final de venta, la versión 3.4 es la últim
 
 ## Descripción
 
-CISCO ha publicado un aviso donde informan de dos vulnerabilidades, una de severidad crítica y otra alta...
+CISCO ha publicado un aviso donde informan de dos vulnerabilidades, una de severidad crítica y otra alta que, en caso de ser explotadas, podrían permitir la ejecución remota de código y la revelación de información.
 
 ## Solución
 

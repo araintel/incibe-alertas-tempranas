@@ -9,7 +9,7 @@ fecha_publicacion_iso: "2026-09-17T00:00:00+00:00"
 categoria_especifica: alerta_temprana
 categorias: ["Avisos de seguridad"]
 etiquetas: ["Acceso no autorizado", "Actualización", "Cisco", "Denegación de servicio - DoS - DDoS", "Divulgación de información", "Inyección", "Path Traversal", "RCE", "Vulnerabilidad"]
-cve: ["CVE-2026-20130", "CVE-2026-20176", "CVE-2026-20192", "CVE-2026-20194", "CVE-2026-20211", "CVE-2026-20234", "CVE-2026-20237", "CVE-2026-20242", "CVE-2026-20282", "CVE-2026-20283", "CVE-2026-20284", "CVE-2026-20287", "CVE-2026-20305", "CVE-2026-20306", "CVE-2026-20307", "CVE-2026-20322", "CVE-2026-20324", "CVE-2026-20325", "CVE-2026-20326", "CVE-2026-20329", "CVE-2026-20330", "CVE-2026-20331", "CVE-2026-20332", "CVE-2026-20333", "CVE-2026-20334", "CVE-2026-20335", "CVE-2026-20336", "CVE-2026-20340", "CVE-2026-20341", "CVE-2026-20342", "CVE-2026-20343", "CVE-2026-20344", "CVE-2026-20360", "CVE-2026-20361", "CVE-2026-76409", "CVE-2026-76412", "CVE-2026-76413", "CVE-2026-76420", "CVE-2026-76423", "CVE-2026-76424", "CVE-2026-76425", "CVE-2026-76426", "CVE-2026-76427", "CVE-2026-76428", "CVE-2026-76460"]
+cve: ["CVE-2026-20079", "CVE-2026-20130", "CVE-2026-20176", "CVE-2026-20192", "CVE-2026-20194", "CVE-2026-20211", "CVE-2026-20234", "CVE-2026-20237", "CVE-2026-20242", "CVE-2026-20282", "CVE-2026-20283", "CVE-2026-20284", "CVE-2026-20287", "CVE-2026-20305", "CVE-2026-20306", "CVE-2026-20307", "CVE-2026-20316", "CVE-2026-20322", "CVE-2026-20324", "CVE-2026-20325", "CVE-2026-20326", "CVE-2026-20329", "CVE-2026-20330", "CVE-2026-20331", "CVE-2026-20332", "CVE-2026-20333", "CVE-2026-20334", "CVE-2026-20335", "CVE-2026-20336", "CVE-2026-20340", "CVE-2026-20341", "CVE-2026-20342", "CVE-2026-20343", "CVE-2026-20344", "CVE-2026-20360", "CVE-2026-20361", "CVE-2026-76409", "CVE-2026-76412", "CVE-2026-76413", "CVE-2026-76420", "CVE-2026-76423", "CVE-2026-76424", "CVE-2026-76425", "CVE-2026-76426", "CVE-2026-76427", "CVE-2026-76428", "CVE-2026-76460"]
 territorio: "Internacional"
 identificador: "INCIBE-2026-643"
 importancia: "Crítica"
@@ -68,7 +68,9 @@ ThousandEyes Virtual Appliance.
 
 ## Descripción
 
-Cisco ha publicado 79 vulnerabilidades: 45 de severidad crítica, 10 de severidad alta y 24 de severidad...
+Cisco ha publicado 79 vulnerabilidades: 45 de severidad crítica, 10 de severidad alta y 24 de severidad media que, en caso de ser explotadas, podrían permitir la ejecución remota de código o comandos con privilegios de root, la omisión de controles de autenticación y autorización, el acceso o modificación de información sensible, inyecciones SQL, XML o de comandos, path traversal, la carga y escritura arbitraria de archivos, Server-Side Request Forgery (SSRF) o denegación de servicio (DoS).
+
+Cisco ha confirmado la explotación activa de la vulnerabilidad crítica [CVE-2026-76460](https://www.cve.org/CVERecord?id=CVE-2026-76460). Además, el fabricante ha relacionado esta publicación con la explotación activa de [CVE-2026-20079](https://www.cve.org/CVERecord?id=CVE-2026-20079) y [CVE-2026-20316](https://www.cve.org/CVERecord?id=CVE-2026-20316), divulgadas anteriormente. Todas ellas parcheadas.
 
 ## Solución
 

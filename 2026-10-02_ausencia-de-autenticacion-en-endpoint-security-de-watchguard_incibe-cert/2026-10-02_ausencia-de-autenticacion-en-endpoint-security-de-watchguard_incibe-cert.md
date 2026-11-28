@@ -26,7 +26,7 @@ WatchGuard Endpoint Security para Windows, versiones anteriores a 8.00.26.0012.
 
 ## Descripción
 
-WatchGuard ha publicado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría...
+WatchGuard ha publicado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante local autenticado eludir el control de acceso de un controlador y acceder al contenido de la memoria del núcleo y de otros procesos.
 
 ## Solución
 

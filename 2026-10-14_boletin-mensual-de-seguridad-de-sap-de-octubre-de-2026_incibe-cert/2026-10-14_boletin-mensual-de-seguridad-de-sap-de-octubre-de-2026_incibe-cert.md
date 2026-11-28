@@ -58,7 +58,7 @@ SAP Cloud Connector, SAP_CLOUD_CONNECTOR 2.0.
 
 ## Descripción
 
-SAP ha publicado 22 vulnerabilidades: 4 de severidad crítica, 3 de severidad alta, 14 de severidad media...
+SAP ha publicado 22 vulnerabilidades: 4 de severidad crítica, 3 de severidad alta, 14 de severidad media y una de severidad baja que, en caso de ser explotadas, podrían permitir la exfiltración de credenciales, la ejecución de código, el acceso a operaciones restringidas, la creación de cuentas con privilegios de administrador, inyecciones SQL, denegaciones de servicio, divulgación de información y Cross-Site Scripting (XSS).
 
 ## Solución
 

@@ -32,7 +32,7 @@ YN115CPN8RPIO: YN115CPN8RPIO Firmware versiones anteriores a 1.7.4.
 
 ## Descripción
 
-Carlo Gavazzi Automation ha publicado 20 vulnerabilidades: 2 de severidad crítica, 17 de severidad alta y...
+Carlo Gavazzi Automation ha publicado 20 vulnerabilidades: 2 de severidad crítica, 17 de severidad alta y 1 de severidad media que, en caso de ser explotadas, podrían permitir a un atacante obtener una shell con privilegios de root o evadir una función para iniciar sesión como administrador.
 
 ## Solución
 

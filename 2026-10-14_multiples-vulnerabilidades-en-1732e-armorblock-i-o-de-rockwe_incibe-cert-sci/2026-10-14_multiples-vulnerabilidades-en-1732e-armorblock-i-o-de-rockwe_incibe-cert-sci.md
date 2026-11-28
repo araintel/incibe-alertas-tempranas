@@ -30,7 +30,7 @@ Afectados únicamente por [CVE-2026-12655](https://www.cve.org/CVERecord?id=CVE-
 
 ## Descripción
 
-Rockwell Automation ha publicado 2 vulnerabilidades de severidad alta que, en caso de ser explotadas...
+Rockwell Automation ha publicado 2 vulnerabilidades de severidad alta que, en caso de ser explotadas, podrían permitir a un atacante no autenticado modificar la contraseña del servidor web, tomar el control de la cuenta de administrador, cambiar la configuración del dispositivo o provocar una denegación de servicio (DoS).
 
 ## Solución
 

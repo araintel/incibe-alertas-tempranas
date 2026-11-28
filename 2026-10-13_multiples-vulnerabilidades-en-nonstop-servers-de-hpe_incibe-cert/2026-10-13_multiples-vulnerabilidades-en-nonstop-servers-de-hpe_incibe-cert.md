@@ -28,7 +28,7 @@ Para la vulnerabilidad crítica está afectado XDR Streams T0248, versión T0248
 
 ## Descripción
 
-HPE ha publicado 45 vulnerabilidades: una de severidad crítica, 25 de severidad alta, 16 de severidad...
+HPE ha publicado 45 vulnerabilidades: una de severidad crítica, 25 de severidad alta, 16 de severidad media y 3 de severidad baja que, en caso de ser explotadas, podrían permitir provocar una denegación de servicio (DoS), corromper la memoria o causar desbordamientos de búfer y de pila.
 
 ## Solución
 

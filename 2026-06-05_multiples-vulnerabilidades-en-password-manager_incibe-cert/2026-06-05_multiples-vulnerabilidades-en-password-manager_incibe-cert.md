@@ -26,7 +26,15 @@ Password Manager (testeado en versiones anteriores a fecha 06/08/2025).
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de 3 vulnerabilidades de severidad media que afectan a Password...
+INCIBE ha coordinado la publicación de 3 vulnerabilidades de severidad media que afectan a Password Manager, una aplicación para la gestión de contraseñas de múltiples tipos de servicios. Las vulnerabilidades han sido descubiertas por Julen Garrido Estévez.
+
+A estas vulnerabilidades se les han asignado los siguientes códigos, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE de cada vulnerabilidad:
+
+[CVE-2026-10836](https://www.cve.org/CVERecord?id=CVE-2026-10836): CVSS v4.0: 5.1 | CVSS AV:N/AC:L/AT:N/PR:N/UI:A/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N | CWE-644
+
+[CVE-2026-10837](https://www.cve.org/CVERecord?id=CVE-2026-10837): CVSS v4.0: 5.1 | CVSS AV:N/AC:L/AT:N/PR:N/UI:A/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N | CWE-601
+
+[CVE-2026-10839](https://www.cve.org/CVERecord?id=CVE-2026-10839): CVSS v4.0: 5.1 | CVSS AV:N/AC:L/AT:N/PR:N/UI:A/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N | CWE-601
 
 ## Solución
 

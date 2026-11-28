@@ -68,7 +68,7 @@ Consultar el aviso del fabricante para obtener el listado completo de productos 
 
 ## Descripción
 
-El investigador Zachary Mitev ha reportado una vulnerabilidad en Mitsubishi Electric de severidad alta...
+El investigador Zachary Mitev ha reportado una vulnerabilidad en Mitsubishi Electric de severidad alta que, en caso de ser explotada podría permitir a un atacante situado dentro del alcance de la red inalámbrica acceder al dispositivo afectado sin autorización, obteniendo información sensible, modificando parámetros de condifuración o provocando una denegación de servicio.
 
 ## Solución
 

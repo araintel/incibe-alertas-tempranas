@@ -26,7 +26,11 @@ Versiones anteriores de osTicket a la v1.17.8 y a la v1.18.4.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta a osTicket de...
+INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta a osTicket de Enhancesoft LLC, sistema de gestión de tickets de soporte técnico. La vulnerabilidad ha sido descubierta por Ismael de Frutos Díaz.
+
+A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE:
+
+[CVE-2026-18363](https://www.cve.org/CVERecord?id=CVE-2026-18363): CVSS v4.0: 9.1 | CVSS AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N | CWE-640
 
 ## Solución
 

@@ -26,7 +26,7 @@ El boletín identifica Android 14, 15, 16, 16-qpr2 y 17 para los componentes AOS
 
 ## Descripción
 
-Google ha publicado el boletín de seguridad de Android de noviembre de 2026, que recoge 216 CVE distintos...
+Google ha publicado el boletín de seguridad de Android de noviembre de 2026, que recoge 216 CVE distintos: 23 críticos y 193 altos según la clasificación específica de Android. El fallo más grave de Framework podría permitir ejecución remota de código sin privilegios adicionales ni interacción del usuario.
 
 ## Solución
 

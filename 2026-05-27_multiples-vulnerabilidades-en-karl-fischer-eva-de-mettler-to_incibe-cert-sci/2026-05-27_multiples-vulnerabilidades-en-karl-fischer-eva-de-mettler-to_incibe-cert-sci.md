@@ -34,7 +34,7 @@ EVA V3 Volumetric Karl Fischer Titrator.
 
 ## Descripción
 
-CERT@VDE en coordinación con Mettler-Toledo ha publicado 2 vulnerabilidades de severidad alta que, en...
+CERT@VDE en coordinación con Mettler-Toledo ha publicado 2 vulnerabilidades de severidad alta que, en caso de ser explotadas, podrían permitir a un atacante, mediante imágenes especialmente diseñadas, llegar a provocar una denegación de servicio, divulgación de información, corrupción de memoria y ejecución de código arbitrario.
 
 ## Solución
 

@@ -9,7 +9,7 @@ fecha_publicacion_iso: "2026-08-12T00:00:00+00:00"
 categoria_especifica: alerta_temprana
 categorias: ["Avisos de seguridad"]
 etiquetas: ["0day", "Explotación", "Microsoft", "Windows"]
-cve: ["CVE-2026-49163", "CVE-2026-50481", "CVE-2026-50515", "CVE-2026-50516", "CVE-2026-56161", "CVE-2026-56162", "CVE-2026-59115", "CVE-2026-59118", "CVE-2026-62815", "CVE-2026-62816", "CVE-2026-62817", "CVE-2026-62818", "CVE-2026-62819", "CVE-2026-62820", "CVE-2026-62822", "CVE-2026-62823", "CVE-2026-62824", "CVE-2026-62827", "CVE-2026-62830", "CVE-2026-62836", "CVE-2026-62869", "CVE-2026-62873", "CVE-2026-62878", "CVE-2026-62889", "CVE-2026-62890", "CVE-2026-62893", "CVE-2026-62896", "CVE-2026-62911", "CVE-2026-62918", "CVE-2026-63508", "CVE-2026-63513", "CVE-2026-63515", "CVE-2026-63518", "CVE-2026-63519", "CVE-2026-63522", "CVE-2026-63525", "CVE-2026-63526", "CVE-2026-63532", "CVE-2026-64898", "CVE-2026-64903", "CVE-2026-64907", "CVE-2026-64909", "CVE-2026-64910", "CVE-2026-64911", "CVE-2026-64921", "CVE-2026-65657", "CVE-2026-65664", "CVE-2026-65665", "CVE-2026-65667", "CVE-2026-65668", "CVE-2026-65789", "CVE-2026-65791", "CVE-2026-66799", "CVE-2026-66802", "CVE-2026-66807", "CVE-2026-68794", "CVE-2026-68804", "CVE-2026-68816", "CVE-2026-68820", "CVE-2026-68823", "CVE-2026-70130", "CVE-2026-70332", "CVE-2026-71331"]
+cve: ["CVE-2026-49163", "CVE-2026-50481", "CVE-2026-50515", "CVE-2026-50516", "CVE-2026-56161", "CVE-2026-56162", "CVE-2026-59115", "CVE-2026-59118", "CVE-2026-62721", "CVE-2026-62815", "CVE-2026-62816", "CVE-2026-62817", "CVE-2026-62818", "CVE-2026-62819", "CVE-2026-62820", "CVE-2026-62822", "CVE-2026-62823", "CVE-2026-62824", "CVE-2026-62827", "CVE-2026-62830", "CVE-2026-62836", "CVE-2026-62869", "CVE-2026-62873", "CVE-2026-62878", "CVE-2026-62889", "CVE-2026-62890", "CVE-2026-62893", "CVE-2026-62896", "CVE-2026-62911", "CVE-2026-62918", "CVE-2026-63508", "CVE-2026-63513", "CVE-2026-63515", "CVE-2026-63518", "CVE-2026-63519", "CVE-2026-63522", "CVE-2026-63525", "CVE-2026-63526", "CVE-2026-63532", "CVE-2026-64898", "CVE-2026-64903", "CVE-2026-64907", "CVE-2026-64909", "CVE-2026-64910", "CVE-2026-64911", "CVE-2026-64921", "CVE-2026-65657", "CVE-2026-65664", "CVE-2026-65665", "CVE-2026-65667", "CVE-2026-65668", "CVE-2026-65789", "CVE-2026-65791", "CVE-2026-66799", "CVE-2026-66802", "CVE-2026-66807", "CVE-2026-68794", "CVE-2026-68804", "CVE-2026-68816", "CVE-2026-68820", "CVE-2026-68823", "CVE-2026-70130", "CVE-2026-70332", "CVE-2026-71331"]
 territorio: "Internacional"
 identificador: "INCIBE-2026-546"
 importancia: "Crítica"
@@ -44,11 +44,21 @@ Windows
 
 ## Descripción
 
-La publicación de actualizaciones de seguridad de Microsoft, correspondiente a la publicación de...
+La publicación de actualizaciones de seguridad de Microsoft, correspondiente a la publicación de vulnerabilidades del 11 de agosto, consta de 421 vulnerabilidades. Estas vulnerabilidades afectan a varios de sus productos y su explotación podría permitir a un atacante ejecución remota de código, elevación de privilegios, revelación de información, denegación de servicio, omisión de características de seguridad, suplantación y tampering.
 
 ## Solución
 
 Instalar la actualización de seguridad correspondiente. En la página de Microsoft se informa de los distintos métodos para llevar a cabo dichas actualizaciones.
+
+[Actualización 16/09/2026] Se ha publicado una actualización fuera de ciclo KB5129195 aplica a:
+
+Windows 11, versión 25H2, todas las ediciones, compilación 26200.9457.
+
+Windows 11, versión 24H2, todas las ediciones, compilación 26100.9457.
+
+Arquitecturas x64 y ARM64.
+
+Esta actualización incorpora protecciones para [CVE-2026-62721](https://www.cve.org/CVERecord?id=CVE-2026-62721), una vulnerabilidad de elevación de privilegios en Windows User-Mode Power Service (UMPS).
 
 ## CVE
 

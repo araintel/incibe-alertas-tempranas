@@ -26,7 +26,7 @@ Versiones de kyverno desde la 1.18.0 hasta la 1.18.1, ambas incluidas.
 
 ## Descripción
 
-0xVijay ha reportado una vulnerabilidad de severidad crítica que en caso de ser explotada, podría...
+0xVijay ha reportado una vulnerabilidad de severidad crítica que en caso de ser explotada, podría permitir a un atacante interrumpir la red del clúster o realizar una escalada de privilegios.
 
 ## Solución
 

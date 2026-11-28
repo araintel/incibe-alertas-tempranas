@@ -26,7 +26,7 @@ Wazuh Manager, versiones desde la 4.14.3, inclusive, pero anteriores a la 4.14.8
 
 ## Descripción
 
-namd0ng y vikman90 han informado sobre una vulnerabilidad de severidad crítica que, en caso de ser...
+namd0ng y vikman90 han informado sobre una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un usuario autenticado ejecutar comandos con privilegios de root en el servidor Wazuh Manager.
 
 ## Solución
 

@@ -34,7 +34,7 @@ HMS indica que ningún otro producto PEAK-System está afectado.
 
 ## Descripción
 
-Ryan A., de Calif, Amy Burnett, de OpenAI Codex Security, y el equipo de Wiz han informado sobre 2...
+Ryan A., de Calif, Amy Burnett, de OpenAI Codex Security, y el equipo de Wiz han informado sobre 2 vulnerabilidades de severidad crítica en PHP, conocidas como PHP2Shell. HMS Networks ha confirmado que afectan a la interfaz web de determinados dispositivos PEAK-System y que podrían permitir la ejecución remota de código sin autenticación.
 
 ## Solución
 

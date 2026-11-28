@@ -26,7 +26,7 @@ ASE2000, versiones desde la 2.25 hasta la 2.37.
 
 ## Descripción
 
-Enoch Wang ha reportado 2 vulnerabilidades críticas que podrían permitir a un atacante leer o escribir...
+Enoch Wang ha reportado 2 vulnerabilidades críticas que podrían permitir a un atacante leer o escribir archivos locales arbitrarios, provocar que la aplicación emita solicitudes de red salientes o interceptar la conexión para suplantar la identidad del interlocutor de confianza, completar el protocolo de enlace TLS y leer o modificar las comunicaciones protegidas.
 
 ## Solución
 

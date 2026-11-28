@@ -28,7 +28,9 @@ Armatura One (USA), versiones anteriores a la 4.6.1.
 
 ## Descripción
 
-Andrew Capobianco, de RewCon.co, ha informado sobre 5 vulnerabilidades: 1 de severidad crítica, 3 de...
+Andrew Capobianco, de RewCon.co, ha informado sobre 5 vulnerabilidades: 1 de severidad crítica, 3 de severidad alta y 1 de severidad media que, en caso de ser explotadas, podrían permitir el acceso no autorizado a la base de datos, la obtención de credenciales, la ejecución de código con los máximos privilegios o el control del sistema físico de gestión de accesos.
+
+[CVE-2023-46604](https://www.cve.org/CVERecord?id=CVE-2023-46604) está incluida en su catálogo de vulnerabilidades explotadas conocidas (KEV) y ha sido utilizada en campañas de ransomware contra otras instalaciones de Apache ActiveMQ.
 
 ## Solución
 

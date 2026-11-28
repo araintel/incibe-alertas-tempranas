@@ -22,15 +22,19 @@ url_original: "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiple
 
 ## Recursos afectados
 
-FacturaScripts:2025.61
+FacturaScripts: anteriores a la 2026.1.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de 2 vulnerabilidades de severidad media, que afectan a...
+INCIBE ha coordinado la publicación de 2 vulnerabilidades de severidad media, que afectan a FacturaScripts, un software libre de contabilidad y facturación. Las vulnerabilidades han sido descubiertas por daffi1238 && nandoll.
+
+A estas vulnerabilidades se les han asignado los siguientes códigos, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE de cada vulnerabilidad:
+
+[CVE-2026-11959](https://www.cve.org/CVERecord?id=CVE-2026-11959) y [CVE-2026-11960](https://www.cve.org/CVERecord?id=CVE-2026-11960): CVSS v4.0: 6.9| CVSS AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N | CWE-79
 
 ## Solución
 
-Ambas vulnerabilidades han sido solucionadas en los commits:
+Ambas vulnerabilidades han sido solucionadas en los commits de la versión 2026.1 (publicada el 28 de abril de 2026):
 
 https://github.com/NeoRazorX/facturascripts/commit/aa728f642b467bb73bf183067912bd97536d06a6
 

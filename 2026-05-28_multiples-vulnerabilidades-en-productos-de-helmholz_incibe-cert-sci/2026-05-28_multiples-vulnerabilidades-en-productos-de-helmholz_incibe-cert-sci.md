@@ -32,7 +32,7 @@ myREX24V2.virtual, versiones de firmware 2.20.0 o anteriores.
 
 ## Descripción
 
-CERT@VDE ha informado de un total de 43 vulnerabilidades, 16 de severidad alta y 27 media que, en caso de...
+CERT@VDE ha informado de un total de 43 vulnerabilidades, 16 de severidad alta y 27 media que, en caso de ser explotadas, podrían provocar una pérdida total de la confidencialidad, integridad y/o disponibilidad.
 
 ## Solución
 

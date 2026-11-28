@@ -34,7 +34,7 @@ PHP 7.3 también está afectado y no dispone de corrección por haber finalizado
 
 ## Descripción
 
-[AVISO PRELIMINAR] Synology ha publicado un aviso sobre dos vulnerabilidades críticas de PHP que afectan...
+Synology ha publicado un aviso sobre dos vulnerabilidades críticas de PHP que afectan a varios paquetes de DSM y podrían permitir la ejecución remota de código. El fabricante ha publicado versiones corregidas para los paquetes con soporte.
 
 ## Solución
 

@@ -26,7 +26,7 @@ ChromaDB desde la versión 10.0.0.
 
 ## Descripción
 
-Esteban Tonglet, de HiddenLayer, ha descubierto una vulnerabilidad de severidad crítica que, en caso de...
+Esteban Tonglet, de HiddenLayer, ha descubierto una vulnerabilidad de severidad crítica que, en caso de ser explotada, permite la ejecución de código en remoto.
 
 ## Solución
 

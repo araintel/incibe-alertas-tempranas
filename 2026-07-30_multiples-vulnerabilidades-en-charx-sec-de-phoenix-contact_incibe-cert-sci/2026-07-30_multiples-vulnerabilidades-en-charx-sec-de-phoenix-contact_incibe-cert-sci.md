@@ -34,7 +34,7 @@ CHARX SEC-3000 (1139022).
 
 ## Descripción
 
-Phoenix Contact ha publicado 9 vulnerabilidades: 3 de severidad crítica, 3 de severidad alta y 3 de...
+Phoenix Contact ha publicado 9 vulnerabilidades: 3 de severidad crítica, 3 de severidad alta y 3 de severidad media. Su explotación podría permitir a un atacante ejecutar comandos arbitrarios, instalar firmware malicioso, comprometer completamente el dispositivo, provocar denegaciones de servicio (DoS) o escalar privilegios.
 
 ## Solución
 

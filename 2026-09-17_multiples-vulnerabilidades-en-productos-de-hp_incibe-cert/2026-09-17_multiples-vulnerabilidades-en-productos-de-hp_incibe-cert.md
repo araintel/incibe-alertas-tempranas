@@ -30,7 +30,7 @@ HP Linux Imaging and Printing Software (HPLIP).
 
 ## Descripción
 
-HP ha publicado 13 vulnerabilidades: 4 de severidad crítica, 5 de severidad alta y 4 de severidad media...
+HP ha publicado 13 vulnerabilidades: 4 de severidad crítica, 5 de severidad alta y 4 de severidad media que, en caso de ser explotadas, podrían permitir a un atacante realizar ejecución remota de código, escalada de privilegios, denegación de servicio, divulgación de información o modificación no autorizada de archivos en determinadas condiciones.
 
 ## Solución
 

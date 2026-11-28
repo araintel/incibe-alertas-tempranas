@@ -28,7 +28,7 @@ mymbCONNECT24, con firmware anterior a 2.21.6.
 
 ## Descripción
 
-MB connect line, en coordinación con CERT@VDE, ha publicado 2 vulnerabilidades, 1 de severidad crítica y...
+MB connect line, en coordinación con CERT@VDE, ha publicado 2 vulnerabilidades, 1 de severidad crítica y 1 alta, en la versión de PHP integrada en mbCONNECT24 y mymbCONNECT24. Ambas forman parte de PHP2Shell y podrían permitir a un atacante remoto ejecutar código sin autenticación.
 
 ## Solución
 

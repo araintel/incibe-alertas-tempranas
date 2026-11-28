@@ -28,7 +28,7 @@ e-mesh EMS versiones 4.1.6, 4.4.2 y 4.7.0.
 
 ## Descripción
 
-El equipo internacional de Hitachi Energy ha informado sobre dos vulnerabilidades de severidad alta que...
+El equipo internacional de Hitachi Energy ha informado sobre dos vulnerabilidades de severidad alta que, en caso de ser explotadas, podrían provocar una denegación de servicio, ejecución de código remoto y robo de credenciales, secuestro de sesión o acceso no autorizado.
 
 ## Solución
 

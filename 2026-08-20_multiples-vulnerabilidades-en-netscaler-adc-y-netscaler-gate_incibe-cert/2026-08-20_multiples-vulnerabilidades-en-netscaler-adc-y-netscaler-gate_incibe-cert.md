@@ -32,7 +32,7 @@ NetScaler ADC FIPS y NDcPP anteriores a la versión 13.1-37.277.
 
 ## Descripción
 
-Citrix ha publicado 2 vulnerabilidades: 1 de severidad crítica y 1 de severidad alta que, en caso de ser...
+Citrix ha publicado 2 vulnerabilidades: 1 de severidad crítica y 1 de severidad alta que, en caso de ser explotadas, podrían permitir a un atacante omitir la autenticación mediante una ruta alternativa, provocar un comportamiento impredecible o una denegación de servicio.
 
 ## Solución
 

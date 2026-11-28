@@ -58,7 +58,7 @@ SAP HANA Extended Application Services classic model (User Self Service), versi�
 
 ## Descripción
 
-SAP ha publicado su boletín mensual en el que se incluyen 17 vulnerabilidades: 3 de severidad crítica, 6...
+SAP ha publicado su boletín mensual en el que se incluyen 17 vulnerabilidades: 3 de severidad crítica, 6 de severidad alta, 7 de severidad media y 1 de severidad baja. Estas vulnerabilidades afectan a varios de sus productos y su explotación podría permitir a un atacante explotar vulnerabilidades de Allowlist Bypass, Cross-Site Scripting (XSS), DLL hijacking, HTTP Request Smuggling, corrupción de memoria, credenciales de ejemplo inseguras, falta de comprobación de autorización, mala configuración de seguridad, revelación de información, vulnerabilidad de ejecución remota de código, vulnerabilidad de inyección SQL, vulnerabilidad de tipo Open Redirect y vulnerabilidades múltiples.
 
 ## Solución
 

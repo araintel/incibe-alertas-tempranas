@@ -26,7 +26,7 @@ gRPC Erlang versiones anteriores a la 1.0.0 desde la versión 0.4.0 incluida.
 
 ## Descripción
 
-Peter Ullrich ha descubierto una vulnerabilidad en la implementación del protocolo gRPC en Elixir que...
+Peter Ullrich ha descubierto una vulnerabilidad en la implementación del protocolo gRPC en Elixir que puede provocar el colapso de todo el nodo BEAM mediante el agotamiento de la tabla de átomos y, cuando un término decodificado fluye hacia un sitio de llamada que lo invoca, lograr la ejecución remota de código en el servidor.
 
 ## Solución
 

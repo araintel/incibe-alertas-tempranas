@@ -26,7 +26,7 @@ MELSOFT Update Manager SW1DND-UDM-M: versiones desde la 1.000A hasta la 1.014Q, 
 
 ## Descripción
 
-Mitsubishi Electric ha informado sobre 4 vulnerabilidades: 1 de severidad crítica y 3 medias, que en caso...
+Mitsubishi Electric ha informado sobre 4 vulnerabilidades: 1 de severidad crítica y 3 medias, que en caso de ser explotadas, podrían permitir a un atacante local manipular o destruir información en el producto afectado, provocar una denegación de servicio en dicho producto o ejecutar código arbitrario cuando un archivo comprimido especialmente diseñado sea descomprimido por el componente 7-Zip incluido en MELSOFT Update Manager.
 
 ## Solución
 

@@ -26,7 +26,7 @@ Johnson Controls EasyIO FG, versiones de firmware 2.0b52 y anteriores.
 
 ## Descripción
 
-Gabriele Gardois, Zachary Bushell y Lorenzo De Carli han informado sobre 2 vulnerabilidades de severidad...
+Gabriele Gardois, Zachary Bushell y Lorenzo De Carli han informado sobre 2 vulnerabilidades de severidad alta que, en caso de ser explotadas, podrían permitir a un atacante obtener acceso no autorizado y comprometer por completo el dispositivo.
 
 ## Solución
 

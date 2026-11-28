@@ -34,7 +34,9 @@ Las siguientes versiones de FortiMail:
 
 ## Descripción
 
-Fortinet ha publicado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría...
+Fortinet ha publicado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante remoto no autenticado escribir archivos arbitrarios en el sistema y ejecutar código o comandos no autorizados.
+
+Fortinet y CISA han confirmado la explotación activa de [CVE-2026-104286](https://www.cve.org/CVERecord?id=CVE-2026-104286).
 
 ## Solución
 

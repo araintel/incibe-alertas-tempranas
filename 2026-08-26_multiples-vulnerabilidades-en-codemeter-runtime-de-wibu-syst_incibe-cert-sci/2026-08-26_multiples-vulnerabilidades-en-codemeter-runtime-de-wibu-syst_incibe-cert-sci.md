@@ -34,7 +34,7 @@ CodeMeter Runtime 6.x;
 
 ## Descripción
 
-WIBU-SYSTEMS ha publicado 5 vulnerabilidades de severidad alta, que en caso de ser explotadas podrían...
+WIBU-SYSTEMS ha publicado 5 vulnerabilidades de severidad alta, que en caso de ser explotadas podrían permitir a un atacante local escalar privilegios y ejecutar código con privilegios del sistema operativo, así como provocar una denegación de servicio, causar corrupción de ficheros, eludir mecanismos de validación y autenticación, acceder a información confidencial y alterar la configuración del sistema en las instalaciones donde CodeMeter Runtime está configurado como servidor de red remoto.
 
 ## Solución
 

@@ -30,7 +30,7 @@ Johnson Controls identifica estos productos de la marca Fire como afectados; no 
 
 ## Descripción
 
-Johnson Controls ha publicado un aviso sobre una vulnerabilidad de severidad crítica en la biblioteca...
+Johnson Controls ha publicado un aviso sobre una vulnerabilidad de severidad crítica en la biblioteca Brotli utilizada por productos de la marca Fire. Su explotación podría permitir revelar información, provocar una denegación de servicio o ejecutar código remoto.
 
 ## Solución
 

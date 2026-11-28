@@ -26,7 +26,7 @@ SolarWinds Dameware 2026.3 y versiones anteriores.
 
 ## Descripción
 
-Luiz Felipe Mol (Confu53) y Greg Bernatowicz, del Boeing Enterprise Security Red Team, han informado...
+Luiz Felipe Mol (Confu53) y Greg Bernatowicz, del Boeing Enterprise Security Red Team, han informado sobre 3 vulnerabilidades en Dameware. SolarWinds ha corregido estos fallos y otros dos en componentes de terceros: en total, 2 vulnerabilidades de severidad crítica, 2 altas y 1 media.
 
 ## Solución
 

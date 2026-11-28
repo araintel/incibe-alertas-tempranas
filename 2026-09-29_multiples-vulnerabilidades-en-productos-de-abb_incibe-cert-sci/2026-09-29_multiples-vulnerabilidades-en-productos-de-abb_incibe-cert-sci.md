@@ -30,7 +30,7 @@ ABB Protection and Control IED Manager PCM600, versiones 2.14 y anteriores.
 
 ## Descripción
 
-Abhinav Agarwal ha informado sobre una de las 3 vulnerabilidades de severidad alta publicadas por ABB que...
+Abhinav Agarwal ha informado sobre una de las 3 vulnerabilidades de severidad alta publicadas por ABB que, en caso de ser explotadas, podrían permitir ejecutar código arbitrario, provocar una denegación de servicio (DoS) o elevar privilegios hasta tomar el control del sistema afectado.
 
 ## Solución
 

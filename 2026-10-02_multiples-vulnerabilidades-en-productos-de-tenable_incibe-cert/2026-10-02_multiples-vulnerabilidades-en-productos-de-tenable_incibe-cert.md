@@ -26,7 +26,7 @@ Tenable Nessus, versión 10.12.4 y anteriores.
 
 ## Descripción
 
-Neil Graves ha informado sobre 9 vulnerabilidades: una de severidad crítica, 4 de severidad alta, 3 de...
+Neil Graves ha informado sobre 9 vulnerabilidades: una de severidad crítica, 4 de severidad alta, 3 de severidad media y una de severidad baja que, en caso de ser explotadas, podrían permitir comprometer el sistema, consultar o modificar información almacenada, provocar una denegación de servicio (DoS) o acceder a información limitada de la memoria.
 
 ## Solución
 

@@ -26,7 +26,7 @@ SolarWinds Observability Self-Hosted, versiones anteriores a 2026.2.3.
 
 ## Descripción
 
-Kai Huang, de Armadin, ha informado sobre 2 vulnerabilidades: una de severidad crítica y una de severidad...
+Kai Huang, de Armadin, ha informado sobre 2 vulnerabilidades: una de severidad crítica y una de severidad alta que, en caso de ser explotadas, podrían permitir a un atacante remoto no autenticado ejecutar código arbitrario en el sistema afectado.
 
 ## Solución
 

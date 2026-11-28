@@ -34,7 +34,9 @@ VeloCloud Orchestrator (VCO) on-premise, versiones:
 
 ## Descripción
 
-Arista ha publicado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría...
+Arista ha publicado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante remoto acceder a funciones internas privilegiadas y comprometer la confidencialidad, integridad y disponibilidad del orquestador y de los datos que gestiona.
+
+Arista ha confirmado la explotación activa de esta vulnerabilidad.
 
 ## Solución
 

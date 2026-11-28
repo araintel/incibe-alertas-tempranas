@@ -26,7 +26,7 @@ Johnson Controls American Dynamics Video Management System (ADVMS), versiones an
 
 ## Descripción
 
-Johnson Controls ha publicado una vulnerabilidad de severidad alta que, en caso de ser explotada, podría...
+Johnson Controls ha publicado una vulnerabilidad de severidad alta que, en caso de ser explotada, podría permitir a un atacante con acceso local y privilegios reducidos obtener información confidencial almacenada en un archivo ejecutable.
 
 ## Solución
 

@@ -26,7 +26,7 @@ Wärtsilä FOS-Onboard, versión 5.07.0923.01.
 
 ## Descripción
 
-Cydome Security Ltd. ha publicado 2 vulnerabilidades de severidad crítica que, en caso de ser explotadas...
+Cydome Security Ltd. ha publicado 2 vulnerabilidades de severidad crítica que, en caso de ser explotadas, podrían permitir a un atacante distribuir una actualización no autorizada, ejecutar código o extraer credenciales con las que suplantar a un cliente con privilegios.
 
 ## Solución
 

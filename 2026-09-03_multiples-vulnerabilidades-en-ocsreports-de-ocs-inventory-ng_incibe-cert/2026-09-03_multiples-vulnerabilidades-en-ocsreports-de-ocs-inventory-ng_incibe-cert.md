@@ -26,7 +26,19 @@ Ocsreports 2.12.4.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de 5 vulnerabilidades, 1 de severidad crítica y 4 de severidad alta...
+INCIBE ha coordinado la publicación de 5 vulnerabilidades, 1 de severidad crítica y 4 de severidad alta, que afectan a Ocsreports de OCS Inventory NG, una solución de código abierto para la gestión e inventario de activos hardware y software de una infraestructura informática. Las vulnerabilidades han sido descubiertas por Marc Monfort Muñoz.
+
+A estas vulnerabilidades se les han asignado los siguientes códigos, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE de cada vulnerabilidad:
+
+[CVE-2026-76174](https://www.cve.org/CVERecord?id=CVE-2026-76174): CVSS v4.0: 9.4 | CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H | CWE-434
+
+[CVE-2026-76178](https://www.cve.org/CVERecord?id=CVE-2026-76178): CVSS v4.0: 9.2 | CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:A/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N | CWE-79
+
+[CVE-2026-76175](https://www.cve.org/CVERecord?id=CVE-2026-76175): CVSS v4.0: 8.6 | CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N | CWE-89
+
+[CVE-2026-76176](https://www.cve.org/CVERecord?id=CVE-2026-76176): CVSS v4.0: 8.6 | CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N | CWE-89
+
+[CVE-2026-76177](https://www.cve.org/CVERecord?id=CVE-2026-76177): CVSS v4.0: 7.1 | CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:L/SI:N/SA:N | CWE-918
 
 ## Solución
 
@@ -37,9 +49,9 @@ Las vulnerabilidades han sido solucionadas por el equipo de OCS Inventory NG en 
 | CVE | Severidad | Explotación | Fabricante |
 |---|---|---|---|
 | [CVE-2026-76174](https://www.cve.org/CVERecord?id=CVE-2026-76174) | Crítica | No | OCS Inventory |
+| [CVE-2026-76178](https://www.cve.org/CVERecord?id=CVE-2026-76178) | Crítica | No | OCS Inventory |
 | [CVE-2026-76175](https://www.cve.org/CVERecord?id=CVE-2026-76175) | Alta | No | OCS Inventory |
 | [CVE-2026-76176](https://www.cve.org/CVERecord?id=CVE-2026-76176) | Alta | No | OCS Inventory |
 | [CVE-2026-76177](https://www.cve.org/CVERecord?id=CVE-2026-76177) | Alta | No | OCS Inventory |
-| [CVE-2026-76178](https://www.cve.org/CVERecord?id=CVE-2026-76178) | Crítica | No | OCS Inventory |
 
 Más información en el [aviso original de INCIBE-CERT](https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-ocsreports-de-ocs-inventory-ng).

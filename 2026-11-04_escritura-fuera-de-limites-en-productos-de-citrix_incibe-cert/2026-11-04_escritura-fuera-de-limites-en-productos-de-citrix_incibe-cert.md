@@ -30,7 +30,7 @@ Scout Cloud Gateway (SCG) On-Prem.
 
 ## Descripción
 
-Khai Tran y Sylvie Mayer, de OpenAI Codex Security, han informado sobre una vulnerabilidad de severidad...
+Khai Tran y Sylvie Mayer, de OpenAI Codex Security, han informado sobre una vulnerabilidad de severidad crítica en Brotli que afecta a los componentes de Unicon identificados por Citrix. Podría permitir corromper memoria, obtener información sensible, provocar una denegación de servicio o ejecutar código.
 
 ## Solución
 

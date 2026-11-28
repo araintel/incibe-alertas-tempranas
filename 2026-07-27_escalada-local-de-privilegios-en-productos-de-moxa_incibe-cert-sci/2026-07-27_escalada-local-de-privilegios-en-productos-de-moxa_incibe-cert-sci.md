@@ -44,7 +44,7 @@ Para comprobar las versiones de firmware afectadas, se recomienda revisar el avi
 
 ## Descripción
 
-Moxa ha publicado un aviso de seguridad para informar sobre una vulnerabilidad de severidad alta que, en...
+Moxa ha publicado un aviso de seguridad para informar sobre una vulnerabilidad de severidad alta que, en caso de ser explotada, podría permitir a un atacante con acceso a una cuenta de usuario local obtenga privilegios de administrador, acceda a información sensible y ejecute comandos con privilegios elevados.
 
 ## Solución
 

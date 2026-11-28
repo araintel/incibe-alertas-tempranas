@@ -26,7 +26,7 @@ Versiones de HPE Telco Network Function Virtualization Orchestrator v.7.6.0 y an
 
 ## Descripción
 
-HPE ha informado sobre 9 vulnerabilidades en HPE Telco Network Function Virtualization Orchestrator...
+HPE ha informado sobre 9 vulnerabilidades en HPE Telco Network Function Virtualization Orchestrator, incluyendo 2 vulnerabilidades de severidad crítica, 3 de severidad alta, 2 de severidad media y 2 de severidad baja. La explotación exitosa de las vulnerabilidades más críticas podría permitir a un atacante ejecutar código arbitrario, comprometer la confidencialidad e integridad de la información o provocar condiciones de denegación de servicio en los sistemas afectados.
 
 ## Solución
 

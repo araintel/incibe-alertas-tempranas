@@ -28,7 +28,7 @@ VMware Fusion, versiones 25H2 y 26H1.
 
 ## Descripción
 
-h4urek, Y², Stan S, Yeonghyeon Choi y Tianchu Chen han informado sobre 2 vulnerabilidades: una de...
+h4urek, Y², Stan S, Yeonghyeon Choi y Tianchu Chen han informado sobre 2 vulnerabilidades: una de severidad crítica y otra de severidad alta que, en caso de ser explotadas, podrían permitir a un atacante con privilegios de administrador en una máquina virtual ejecutar código en el sistema anfitrión.
 
 ## Solución
 

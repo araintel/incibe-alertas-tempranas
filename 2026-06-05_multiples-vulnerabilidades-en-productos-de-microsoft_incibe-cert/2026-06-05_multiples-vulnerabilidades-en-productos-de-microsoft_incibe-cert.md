@@ -28,7 +28,7 @@ Microsoft Exchange Online.
 
 ## Descripción
 
-Microsoft ha publicado 2 vulnerabilidades críticas que podrían permitir a una atacante divulgar...
+Microsoft ha publicado 2 vulnerabilidades críticas que podrían permitir a una atacante divulgar información privada o realizar una escalada de privilegios.
 
 ## Solución
 

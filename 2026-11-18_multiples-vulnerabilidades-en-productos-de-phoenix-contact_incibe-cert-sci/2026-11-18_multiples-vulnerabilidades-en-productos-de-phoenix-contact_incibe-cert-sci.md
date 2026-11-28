@@ -54,7 +54,7 @@ FL WLAN:
 
 ## Descripción
 
-Phoenix Contact ha publicado 3 vulnerabilidades, 1 de severidad crítica y 2 altas en equipos industriales...
+Phoenix Contact ha publicado 3 vulnerabilidades, 1 de severidad crítica y 2 altas en equipos industriales FL SWITCH, FL NAT y FL WLAN. La vulnerabilidad crítica, conocida como BlastRADIUS, podría permitir obtener acceso administrativo sin autorización. Las otras 2, conocidas como PHP2Shell, podrían permitir ejecutar código con los permisos del servidor web, consultar o modificar información de gestión o interrumpir la interfaz de administración.
 
 ## Solución
 

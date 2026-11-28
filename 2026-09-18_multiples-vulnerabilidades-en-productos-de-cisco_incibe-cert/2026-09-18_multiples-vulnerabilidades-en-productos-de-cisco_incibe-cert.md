@@ -84,7 +84,7 @@ Zero Touch Provisioning (ZTP):Todas las versiones y plataformas, excepto Cisco I
 
 ## Descripción
 
-Cisco ha publicado 7 vulnerabilidades: 2 de severidad crítica y 5 de severidad alta que, en caso de ser...
+Cisco ha publicado 7 vulnerabilidades: 2 de severidad crítica y 5 de severidad alta que, en caso de ser explotadas, podrían permitir a un atacante realizar una ejecución de código, una denegación de servicio o acceder a funciones o recursos protegidos sin autorización.
 
 ## Solución
 
@@ -121,6 +121,14 @@ Cisco IOS XR Software 26.2.1, mediante los SMU correspondientes;
 Cisco IOS XR Software 26.2.2, cuando esté disponible, sin necesidad de SMU;
 
 Cisco IOS XR Software 26.3.1, cuando esté disponible, sin necesidad de SMU.
+
+[Actualización 16/09/2026]
+
+Se han publicado nuevas actualizaciones para las versiones 25.1, 26.2, 26.3 que se deben actualizar a las versiones 25.1.2, 26.2.2 y 26.3.1.
+
+[Actualización 18/09/2026]
+
+Se ha publicado una nueva actualización para la versión 24.1 que se debe actualizar a la versiones 24.1.2
 
 ## CVE
 

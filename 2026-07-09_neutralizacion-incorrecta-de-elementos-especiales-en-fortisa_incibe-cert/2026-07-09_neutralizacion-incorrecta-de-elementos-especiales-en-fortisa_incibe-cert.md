@@ -32,7 +32,7 @@ FortiSandbox PaaS 5.0: versiones desde 5.0.4 a 5.0.5.
 
 ## Descripción
 
-Adham El Karn, del equipo de seguridad de productos de Fortinet, ha reportado una vulnerabilidad de...
+Adham El Karn, del equipo de seguridad de productos de Fortinet, ha reportado una vulnerabilidad de severidad critica que, en caso de ser explotada, podría permitir a un atacante ejecutar código o comandos no autorizados.
 
 ## Solución
 

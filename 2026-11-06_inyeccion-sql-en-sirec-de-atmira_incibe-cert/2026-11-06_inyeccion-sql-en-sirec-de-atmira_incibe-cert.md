@@ -26,7 +26,11 @@ SIREC de Atmira. Versiones afectadas no especificadas.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta a SIREC de Atmira...
+INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta a SIREC de Atmira, una plataforma de gestión de cobros y recuperación de deudas. La vulnerabilidad ha sido descubierta por Luis Ovejero Martin.
+
+A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE:
+
+[CVE-2026-123087](https://www.cve.org/CVERecord?id=CVE-2026-123087) | CVSS v4.0: 8,7 | CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N | CWE-89
 
 ## Solución
 

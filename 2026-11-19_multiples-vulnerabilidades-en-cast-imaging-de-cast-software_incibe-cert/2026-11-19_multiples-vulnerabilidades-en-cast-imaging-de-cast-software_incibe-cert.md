@@ -26,7 +26,7 @@ CAST Imaging 3.6.2.
 
 ## Descripción
 
-Jarosław Węgrzynowicz y Maciej Włodarczyk, de STM Cyber, han informado a CERT Polska sobre 8...
+Jarosław Węgrzynowicz y Maciej Włodarczyk, de STM Cyber, han informado a CERT Polska sobre 8 vulnerabilidades, 1 de severidad crítica, 3 altas, 3 medias y 1 baja. Su explotación podría permitir obtener acceso administrativo sin credenciales, leer archivos o registros de otros usuarios, acceder a credenciales del servidor o modificar configuraciones sin autorización.
 
 ## Solución
 

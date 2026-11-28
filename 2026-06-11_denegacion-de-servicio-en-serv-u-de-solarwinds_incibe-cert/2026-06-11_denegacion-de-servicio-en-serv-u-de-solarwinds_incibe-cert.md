@@ -26,7 +26,7 @@ SolarWinds Serv-U: versiones 15.5.4 y anteriores.
 
 ## Descripción
 
-SolarWinds ha publicado una vulnerabilidad de severidad alta, cuya explotación podría permitir a un...
+SolarWinds ha publicado una vulnerabilidad de severidad alta, cuya explotación podría permitir a un atacante llevar a cabo una denegación de servicio. Esta vulnerabilidad podría estar siendo explotada.
 
 ## Solución
 

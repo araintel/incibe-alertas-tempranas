@@ -30,7 +30,7 @@ Frontier X2, todas las versiones.
 
 ## Descripción
 
-Shakir Zari y Jerin Sunny han informado de una vulnerabilidad de severidad alta que podría permitir a un...
+Shakir Zari y Jerin Sunny han informado de una vulnerabilidad de severidad alta que podría permitir a un atacante leer y escribir valores de identificadores arbitrarios y modificar lecturas clínicas.
 
 ## Solución
 

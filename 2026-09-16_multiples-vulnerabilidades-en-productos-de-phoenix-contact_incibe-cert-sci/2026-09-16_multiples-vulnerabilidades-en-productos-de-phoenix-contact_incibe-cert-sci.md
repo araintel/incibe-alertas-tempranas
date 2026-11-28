@@ -30,7 +30,7 @@ IOL MA8 EIP DI8.
 
 ## Descripción
 
-Phoenix Contact ha publicado 20 vulnerabilidades: 2 de severidad crítica, 17 de severidad alta y 1 de...
+Phoenix Contact ha publicado 20 vulnerabilidades: 2 de severidad crítica, 17 de severidad alta y 1 de severidad media que, en caso de ser explotadas, podrían permitir a un atacante obtener una shell con privilegios de root o evadir una función para iniciar sesión como administrador.
 
 ## Solución
 

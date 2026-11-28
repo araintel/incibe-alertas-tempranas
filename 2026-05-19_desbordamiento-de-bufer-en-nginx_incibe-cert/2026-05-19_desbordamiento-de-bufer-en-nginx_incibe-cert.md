@@ -28,7 +28,7 @@ NGINX Plus desde la versión R32 hasta la R36.
 
 ## Descripción
 
-Markakd Zhenpeng Lin ha informado sobre una vulnerabilidad de severidad crítica que, en caso de ser...
+Markakd Zhenpeng Lin ha informado sobre una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante remoto, ejecutar código arbitrario en el sistema afectado.
 
 ## Solución
 

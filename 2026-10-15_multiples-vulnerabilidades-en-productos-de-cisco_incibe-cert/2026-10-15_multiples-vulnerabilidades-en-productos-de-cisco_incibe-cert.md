@@ -9,7 +9,7 @@ fecha_publicacion_iso: "2026-10-15T00:00:00+00:00"
 categoria_especifica: alerta_temprana
 categorias: ["Avisos de seguridad"]
 etiquetas: ["Acceso no autorizado", "Actualización", "Cisco", "Código arbitrario", "Denegación de servicio - DoS - DDoS", "Inyección", "Path Traversal", "RCE", "Vulnerabilidad", "XSS"]
-cve: ["CVE-2026-20353", "CVE-2026-76440", "CVE-2026-76441", "CVE-2026-76443", "CVE-2026-76519"]
+cve: ["CVE-2026-20353", "CVE-2026-76440", "CVE-2026-76441", "CVE-2026-76443", "CVE-2026-76461", "CVE-2026-76519"]
 territorio: "Internacional"
 identificador: "INCIBE-2026-745"
 importancia: "Crítica"
@@ -32,7 +32,9 @@ La vulnerabilidad [CVE-2026-76519](https://www.cve.org/CVERecord?id=CVE-2026-765
 
 ## Descripción
 
-Cisco ha publicado 6 vulnerabilidades: 5 de severidad crítica y una de severidad alta que, en caso de ser...
+Cisco ha publicado 6 vulnerabilidades: 5 de severidad crítica y una de severidad alta que, en caso de ser explotadas, podrían permitir a un atacante escribir archivos arbitrarios, ejecutar comandos con privilegios de root, eludir controles de acceso, realizar ataques de Path Traversal, ejecutar inyecciones de comandos, código o SQL, provocar Cross-Site Scripting (XSS) o causar una denegación de servicio (DoS).
+
+Cisco ha confirmado la explotación activa de [CVE-2026-76519](https://www.cve.org/CVERecord?id=CVE-2026-76519). El boletín de endurecimiento también indica que una vulnerabilidad perteneciente a la clase de neutralización incorrecta está siendo explotada activamente y remite al aviso específico de [CVE-2026-76461](https://www.cve.org/CVERecord?id=CVE-2026-76461).
 
 ## Solución
 

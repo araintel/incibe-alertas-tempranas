@@ -30,7 +30,7 @@ Brotli también afecta a determinados componentes de los servicios de datos de n
 
 ## Descripción
 
-Broadcom ha publicado 2 boletines que reúnen 19 vulnerabilidades en componentes PHP y Brotli incorporados...
+Broadcom ha publicado 2 boletines que reúnen 19 vulnerabilidades en componentes PHP y Brotli incorporados a VMware Tanzu: 8 de severidad crítica, 4 altas, 6 medias y 1 sin puntuación en el boletín. Su explotación podría permitir ejecutar código en el proceso que atiende la aplicación o descomprime los datos. Entre los efectos de los demás fallos figuran la interrupción del servicio, la elevación local de privilegios y la exposición de información.
 
 ## Solución
 

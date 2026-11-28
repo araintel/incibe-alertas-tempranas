@@ -36,7 +36,7 @@ Artifactory 7.111.x: versiones desde la 7.111.4 hasta la 7.111.20.
 
 ## Descripción
 
-JFrog ha publicado 1 vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a...
+JFrog ha publicado 1 vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante eludir la autenticación y obtener acceso administrativo.
 
 ## Solución
 

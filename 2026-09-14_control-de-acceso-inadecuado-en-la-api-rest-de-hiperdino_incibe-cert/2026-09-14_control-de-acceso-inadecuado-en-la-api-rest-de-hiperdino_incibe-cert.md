@@ -26,11 +26,15 @@ Hiperdino REST API v1.0.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de una vulnerabilidad de severidad crítica, que afecta en la API REST...
+INCIBE ha coordinado la publicación de una vulnerabilidad de severidad crítica, que afecta en la API REST de Hiperdino, puente para realizar acciones de forma automática y en tiempo real. La vulnerabilidad ha sido descubierta por Jorge Ramos Santana.
+
+A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE:
+
+[CVE-2026-12258](https://www.cve.org/CVERecord?id=CVE-2026-12258): CVSS v4.0: 9.2 | CVSS AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N | CWE-284
 
 ## Solución
 
-No hay solución reportada por el momento.
+La vulnerabilidad ha sido solucionada por el equipo de ciberseguridad del Grupo Dinosol.
 
 ## CVE
 

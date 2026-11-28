@@ -26,7 +26,11 @@ TSG Profleet versión 12.004.01.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de una vulnerabilidad de severidad crítica, que afecta a Profleet de...
+INCIBE ha coordinado la publicación de una vulnerabilidad de severidad crítica, que afecta a Profleet de TSG, proveedor de soluciones para el abastecimiento de combustible de flotas comerciales e industriales. La vulnerabilidad ha sido descubierta por Rubén Barrios.
+
+A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE:
+
+[CVE-2026-111472](https://www.cve.org/CVERecord?id=CVE-2026-111472): CVSS v4.0: 9.3 | CVSS AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N. | CWE-89
 
 ## Solución
 

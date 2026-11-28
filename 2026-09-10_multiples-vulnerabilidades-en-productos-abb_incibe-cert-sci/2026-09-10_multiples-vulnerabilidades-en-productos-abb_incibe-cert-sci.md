@@ -38,7 +38,7 @@ Las vulnerabilidades afectan a estos productos en aquellas instalaciones que inc
 
 ## Descripción
 
-ABB ha publicado 5 vulnerabilidades de severidad alta que, en caso de ser explotadas, podrían permitir a...
+ABB ha publicado 5 vulnerabilidades de severidad alta que, en caso de ser explotadas, podrían permitir a un atacante escalar privilegios, leer y sobrescribir datos sensibles de configuración o provocar una denegación de servicio.
 
 ## Solución
 

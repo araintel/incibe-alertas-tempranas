@@ -26,7 +26,11 @@ Customer invoicing web service.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de una vulnerabilidad de severidad crítica que afecta a servicio web...
+INCIBE ha coordinado la publicación de una vulnerabilidad de severidad crítica que afecta a servicio web de facturación de Copart, plataforma conecta a vendedores con compradores de todo el mundo. La vulnerabilidad ha sido descubierta por Mario Romeo Lázaro.
+
+A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE:
+
+[CVE-2026-14851](https://www.cve.org/CVERecord?id=CVE-2026-14851): CVSS v4.0: 9.2 | CVSS AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N | CWE-200
 
 ## Solución
 

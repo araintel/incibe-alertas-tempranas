@@ -28,7 +28,7 @@ Next.js: versión 16.0.0 y posteriores, anteriores a la 16.3.3.
 
 ## Descripción
 
-Vercel ha publicado 2 vulnerabilidades de severidad crítica que, en caso de ser explotadas, podrían...
+Vercel ha publicado 2 vulnerabilidades de severidad crítica que, en caso de ser explotadas, podrían permitir a un atacante realizar una ejecución remota de código.
 
 ## Solución
 

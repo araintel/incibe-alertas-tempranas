@@ -26,7 +26,7 @@ SMART EMS Web Application: todas las versiones anteriores a 3.5.4.
 
 ## Descripción
 
-lcfr-hax, sagitzadik-wiz, tomash-areion y amyb-oai han informado sobre 2 vulnerabilidades de severidad...
+lcfr-hax, sagitzadik-wiz, tomash-areion y amyb-oai han informado sobre 2 vulnerabilidades de severidad crítica en PHP, conocidas como PHP2Shell, que afectan a SMART EMS de Welotec. Su explotación podría permitir ejecutar código remotamente sin autenticación, con los permisos del proceso PHP y del contenedor de la aplicación.
 
 ## Solución
 

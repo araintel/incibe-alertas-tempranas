@@ -38,7 +38,7 @@ Cisco Meraki MX Security and SD-WAN Appliances: 18.107.14, 19.2.9, 26.1.7 y 26.2
 
 ## Descripción
 
-Cisco ha publicado 7 vulnerabilidades: 1 de severidad crítica y 6 de severidad alta que, en caso de ser...
+Cisco ha publicado 7 vulnerabilidades: 1 de severidad crítica y 6 de severidad alta que, en caso de ser explotadas, podrían permitir el acceso no autorizado a recursos, la corrupción de memoria, la inyección de comandos, eludir controles de seguridad o provocar una denegación de servicio (DoS).
 
 ## Solución
 

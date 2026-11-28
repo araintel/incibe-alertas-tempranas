@@ -26,7 +26,11 @@ Aplicación web de la videoteca de las Cortes de Castilla-La Mancha, accesible e
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de una vulnerabilidad de severidad media que afecta a la aplicación...
+INCIBE ha coordinado la publicación de una vulnerabilidad de severidad media que afecta a la aplicación web de la videoteca de las Cortes de Castilla-La Mancha. La vulnerabilidad ha sido descubierta por Sergio Ros Montero.
+
+La puntuación base CVSS v4.0, el vector y el tipo de vulnerabilidad CWE son los siguientes:
+
+[CVE-2026-103377](https://www.cve.org/CVERecord?id=CVE-2026-103377): CVSS v4.0: 5.1 | CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N | CWE-79
 
 ## Solución
 

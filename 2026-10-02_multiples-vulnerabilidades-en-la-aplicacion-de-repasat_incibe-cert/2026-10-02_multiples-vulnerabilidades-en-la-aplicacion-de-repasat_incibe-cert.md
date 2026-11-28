@@ -9,7 +9,7 @@ fecha_publicacion_iso: "2026-10-02T00:00:00+00:00"
 categoria_especifica: alerta_temprana
 categorias: ["Avisos de seguridad"]
 etiquetas: ["0day", "Actualización", "CNA", "Vulnerabilidad", "XSS"]
-cve: ["CVE-2026-59659", "CVE-2026-59660", "CVE-2026-59661", "CVE-2026-59662", "CVE-2026-59663", "CVE-2026-59664", "CVE-2026-59665", "CVE-2026-59666", "CVE-2026-59667", "CVE-2026-59668", "CVE-2026-59669", "CVE-2026-59670", "CVE-2026-59671", "CVE-2026-59672", "CVE-2026-59673"]
+cve: ["CVE-2026-59659", "CVE-2026-59660", "CVE-2026-59661", "CVE-2026-59662", "CVE-2026-59663", "CVE-2026-59664", "CVE-2026-59665", "CVE-2026-59666", "CVE-2026-59667", "CVE-2026-59668", "CVE-2026-59669", "CVE-2026-59670", "CVE-2026-59671", "CVE-2026-59672", "CVE-2026-59673", "CVE-2026-59683"]
 territorio: "Internacional"
 identificador: "INCIBE-2026-697"
 importancia: "Media"
@@ -26,7 +26,11 @@ Aplicación de Repasat.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de 15 vulnerabilidades de severidad media, que afectan a la...
+INCIBE ha coordinado la publicación de 15 vulnerabilidades de severidad media, que afectan a la aplicación de Repasat, software de gestión empresarial que permite unificar todas las operaciones de negocio en una sola plataforma. Las vulnerabilidades han sido descubiertas por David Padilla Alvarado.
+
+A estas vulnerabilidades se les han asignado los siguientes códigos, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE de cada vulnerabilidad:
+
+desde [CVE-2026-59669](https://www.cve.org/CVERecord?id=CVE-2026-59669) hasta [CVE-2026-59683](https://www.cve.org/CVERecord?id=CVE-2026-59683): 4.8 | CVSS:4.0 AV:N/AC:L/AT:N/PR:L/UI:A/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N | CWE-79.
 
 ## Solución
 

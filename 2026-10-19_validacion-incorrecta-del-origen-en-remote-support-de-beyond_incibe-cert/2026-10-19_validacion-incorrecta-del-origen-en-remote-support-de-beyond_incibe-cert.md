@@ -26,7 +26,9 @@ BeyondTrust Remote Support, todas las versiones hasta la 26.2.3, inclusive.
 
 ## Descripción
 
-BeyondTrust ha publicado una vulnerabilidad crítica que podría permitir a un atacante remoto no...
+BeyondTrust ha publicado una vulnerabilidad crítica que podría permitir a un atacante remoto no autenticado realizar operaciones sobre archivos del dispositivo afectado.
+
+BeyondTrust confirmó que la vulnerabilidad fue explotada como zero-day el 29 de agosto de 2026 contra una instancia alojada y una instalación autoalojada de Remote Support. En la actualización de su blog del 16 de octubre, indicó que no tenía constancia de actividad del actor posterior a agosto.
 
 ## Solución
 

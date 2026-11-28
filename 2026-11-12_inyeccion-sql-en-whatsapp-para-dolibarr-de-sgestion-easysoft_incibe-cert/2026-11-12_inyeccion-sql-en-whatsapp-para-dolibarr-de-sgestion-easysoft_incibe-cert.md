@@ -8,7 +8,7 @@ fecha_publicacion: "2026-11-12 00:00:00"
 fecha_publicacion_iso: "2026-11-12T00:00:00+00:00"
 categoria_especifica: alerta_temprana
 categorias: ["Avisos de seguridad"]
-etiquetas: ["CNA", "Inyección", "Software", "Vulnerabilidad"]
+etiquetas: ["0day", "CNA", "Inyección", "Software", "Vulnerabilidad"]
 cve: ["CVE-2026-76173"]
 territorio: "Internacional"
 identificador: "INCIBE-2026-862"
@@ -26,7 +26,11 @@ WhatsApp para Dolibarr, versión 1.9.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta a WhatsApp for...
+INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta a WhatsApp for Dolibarr de Sgestion / EasySoft, un módulo de terceros que integra la mensajería de WhatsApp en Dolibarr. La vulnerabilidad ha sido descubierta por Gabriel Jesús Machado Tavares.
+
+A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y tipo de vulnerabilidad CWE:
+
+[CVE-2026-76173](https://www.cve.org/CVERecord?id=CVE-2026-76173): CVSS v4.0: 8.8 | CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:L/SC:N/SI:N/SA:N | CWE-89
 
 ## Solución
 

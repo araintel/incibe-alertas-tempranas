@@ -28,7 +28,7 @@ Cloud Hosted Router (CHR): todas las versiones.
 
 ## Descripción
 
-Andre Santos ha reportado a CISA una vulnerabilidad de severidad alta en MikroTik que, en caso de ser...
+Andre Santos ha reportado a CISA una vulnerabilidad de severidad alta en MikroTik que, en caso de ser explotada, podría permitir a un atacante realizar ataques de fuerza bruta destinados a obtener credenciales válidas y acceder sin autorización a los servicios de administración del dispositivo.
 
 ## Solución
 

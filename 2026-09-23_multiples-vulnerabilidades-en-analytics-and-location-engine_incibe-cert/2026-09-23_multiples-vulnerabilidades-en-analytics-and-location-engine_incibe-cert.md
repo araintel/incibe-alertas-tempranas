@@ -26,7 +26,7 @@ HPE Networking Analytics and Location Engine (ALE), versión 5.0.0.0 y anteriore
 
 ## Descripción
 
-HPE ha publicado 10 vulnerabilidades: 2 de severidad crítica, 6 de severidad alta y 2 de severidad media...
+HPE ha publicado 10 vulnerabilidades: 2 de severidad crítica, 6 de severidad alta y 2 de severidad media que, en caso de ser explotadas, podrían permitir a un atacante obtener acceso no autorizado al sistema, escribir archivos con privilegios elevados, acceder a información sensible o provocar una denegación de servicio (DoS).
 
 ## Solución
 

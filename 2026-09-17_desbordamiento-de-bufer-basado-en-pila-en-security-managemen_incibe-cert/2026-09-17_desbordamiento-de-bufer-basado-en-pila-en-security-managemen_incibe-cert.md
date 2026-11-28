@@ -38,7 +38,7 @@ R80, R80.10, R80.20, R80.30, R80.40, R81 (todas EoS).
 
 ## Descripción
 
-Check Point ha publicado una vulnerabilidad crítica de desbordamiento de búfer basado en pila durante el...
+Check Point ha publicado una vulnerabilidad crítica de desbordamiento de búfer basado en pila durante el proceso de inicio de sesión no autenticado, lo que puede permitir a un atacante ejecutar código arbitrario de forma remota con privilegios de administrador.
 
 ## Solución
 

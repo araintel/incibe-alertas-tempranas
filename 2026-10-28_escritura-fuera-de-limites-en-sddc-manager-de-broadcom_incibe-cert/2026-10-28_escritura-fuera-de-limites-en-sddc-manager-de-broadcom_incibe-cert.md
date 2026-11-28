@@ -30,7 +30,9 @@ Broadcom considera crítico el impacto en SDDC Manager 9.1.1.x y alto en las ver
 
 ## Descripción
 
-Khai Tran y Sylvie Mayer, de OpenAI Codex Security, han informado sobre una vulnerabilidad en Brotli...
+Khai Tran y Sylvie Mayer, de OpenAI Codex Security, han informado sobre una vulnerabilidad en Brotli, integrado en Node.js. Broadcom confirma que afecta a SDDC Manager y podría permitir ejecutar código arbitrario.
+
+Existe explotación confirmada de Brotli, sin confirmación específica de ataques a SDDC Manager.
 
 ## Solución
 

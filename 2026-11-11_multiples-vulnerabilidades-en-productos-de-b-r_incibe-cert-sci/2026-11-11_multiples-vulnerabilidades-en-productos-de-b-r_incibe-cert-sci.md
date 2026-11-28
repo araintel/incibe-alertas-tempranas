@@ -38,7 +38,7 @@ ADI OPC UA Server, versiones anteriores a 3.0.0.
 
 ## Descripción
 
-B&R ha publicado un aviso sobre 2 vulnerabilidades de OpenSSL, una de severidad crítica y otra media, que...
+B&R ha publicado un aviso sobre 2 vulnerabilidades de OpenSSL, una de severidad crítica y otra media, que afectan a varios de sus productos. El procesamiento de archivos PKCS#12 o mensajes CMS/PKCS#7 manipulados podría interrumpir el servicio o permitir la ejecución de código.
 
 ## Solución
 

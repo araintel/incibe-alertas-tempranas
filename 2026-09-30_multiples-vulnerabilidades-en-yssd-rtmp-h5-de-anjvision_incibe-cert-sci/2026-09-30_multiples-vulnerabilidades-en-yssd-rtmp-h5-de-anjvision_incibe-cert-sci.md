@@ -26,7 +26,7 @@ Anjvision YSSD-RTMP-H5, versión de firmware 3.3.2.4_build_2024-12-26.
 
 ## Descripción
 
-Andrew Lee ha informado sobre 9 vulnerabilidades: una de severidad crítica, 6 de severidad alta y 2 de...
+Andrew Lee ha informado sobre 9 vulnerabilidades: una de severidad crítica, 6 de severidad alta y 2 de severidad media que, en caso de ser explotadas, podrían permitir acceder a información sensible o cuentas de usuario, ejecutar comandos en el sistema operativo o tomar el control completo del dispositivo.
 
 ## Solución
 

@@ -26,7 +26,7 @@ B&R Automation Studio versiones anteriores a la 6.5.
 
 ## Descripción
 
-ABB ha informado sobre 25 vulnerabilidades: 6 de severidad crítica, 12 de severidad alta y 6 de severidad...
+ABB ha informado sobre 25 vulnerabilidades: 6 de severidad crítica, 12 de severidad alta y 6 de severidad media y 1 baja que podrían permitir el acceso no autorizado, la exposición de datos o la ejecución remota de código.
 
 ## Solución
 

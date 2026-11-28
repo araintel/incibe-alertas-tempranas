@@ -38,7 +38,7 @@ Las versiones afectadas de los módulos de firmware son: 0100a, 0106a, 0106b, 01
 
 ## Descripción
 
-CISA ha informado sobre una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría...
+CISA ha informado sobre una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante remoto ejecutar comandos con privilegios de root y comprometer por completo el sistema de la cámara.
 
 ## Solución
 

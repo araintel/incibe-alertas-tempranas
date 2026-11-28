@@ -26,7 +26,7 @@ Mobile Access / SSL VPN, Remote Access VPN, Spark Firewall y Security Gateways, 
 
 ## Descripción
 
-Check Point Research, tras realizar una investigación, ha publicado 2 vulnerabilidades: 1 de severidad...
+Check Point Research, tras realizar una investigación, ha publicado 2 vulnerabilidades: 1 de severidad crítica y otra alta que en caso de ser explotadas podrían permitir a un atacante establece una conexión VPN de acceso remoto sin una contraseña válida o interactuar de intermediario en las conexiones VPN de sitio a sitio.
 
 ## Solución
 

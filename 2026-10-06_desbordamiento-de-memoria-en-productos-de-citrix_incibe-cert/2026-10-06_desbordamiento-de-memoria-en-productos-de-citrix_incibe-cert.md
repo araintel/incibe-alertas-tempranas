@@ -36,7 +36,7 @@ La vulnerabilidad solamente puede explotarse cuando NetScaler ADC o NetScaler Ga
 
 ## Descripción
 
-Bishop Fox y watchTowr han informado sobre una vulnerabilidad de severidad alta que, en caso de ser...
+Bishop Fox y watchTowr han informado sobre una vulnerabilidad de severidad alta que, en caso de ser explotada, podría provocar un desbordamiento de memoria y causar una denegación de servicio (DoS).
 
 ## Solución
 

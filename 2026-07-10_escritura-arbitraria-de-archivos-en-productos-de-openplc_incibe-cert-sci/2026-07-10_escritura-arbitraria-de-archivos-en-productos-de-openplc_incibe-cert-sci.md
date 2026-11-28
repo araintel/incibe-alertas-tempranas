@@ -26,7 +26,7 @@ OpenPLC v3.
 
 ## Descripción
 
-Grady DeRosa ha informado sobre una vulnerabilidad de severidad critica que, en caso de ser explotada...
+Grady DeRosa ha informado sobre una vulnerabilidad de severidad critica que, en caso de ser explotada, podría permitir a un atacante autenticado escribir archivos arbitrarios en el sistema de archivos y escalar esto a la ejecución de código nativo arbitrario a través del proceso normal de compilación de programas de OpenPLC, lo que potencialmente resultaría en la ejecución de código como el usuario de tiempo de ejecución de OpenPLC.
 
 ## Solución
 

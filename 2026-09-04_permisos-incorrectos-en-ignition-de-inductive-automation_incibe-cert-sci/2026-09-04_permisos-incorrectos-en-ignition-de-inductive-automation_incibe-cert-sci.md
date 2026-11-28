@@ -26,7 +26,7 @@ Inductive Automation Ignition: versión 8.1.53 y anteriores.
 
 ## Descripción
 
-Inductive Automation ha publicado 1 vulnerabilidad de severidad alta que, en caso de ser explotada...
+Inductive Automation ha publicado 1 vulnerabilidad de severidad alta que, en caso de ser explotada, podría permitir a un atacante autenticado crear proyectos.
 
 ## Solución
 

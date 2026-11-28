@@ -26,7 +26,7 @@ Todas las versiones de FURUNO FA-50 Class B AIS Transponder.
 
 ## Descripción
 
-Souvik Kandar y JPCERT/CC han informado de 2 vulnerabilidades de severidad alta que podrían permitir a un...
+Souvik Kandar y JPCERT/CC han informado de 2 vulnerabilidades de severidad alta que podrían permitir a un atacante modificar la configuración del dispositivo.
 
 ## Solución
 

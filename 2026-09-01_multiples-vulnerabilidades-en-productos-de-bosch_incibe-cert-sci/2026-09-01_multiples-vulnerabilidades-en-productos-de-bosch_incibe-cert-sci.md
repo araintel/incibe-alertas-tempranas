@@ -32,7 +32,7 @@ Bosch Sensortec BHI360_SensorAPI (C-Library): versión 2.1.0 y posteriores hasta
 
 ## Descripción
 
-Bosch ha publicado 5 vulnerabilidades: 3 de severidad alta y 2 de severidad media que, en caso de ser...
+Bosch ha publicado 5 vulnerabilidades: 3 de severidad alta y 2 de severidad media que, en caso de ser explotadas, podrían permitir a un atacante ejecutar código arbitrario o provocar una denegación de servicio.
 
 ## Solución
 

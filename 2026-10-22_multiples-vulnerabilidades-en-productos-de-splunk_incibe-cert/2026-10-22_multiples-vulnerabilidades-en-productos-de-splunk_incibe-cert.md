@@ -36,7 +36,7 @@ En Splunk Enterprise 9.4.x no está presente el servicio PostgreSQL al que afect
 
 ## Descripción
 
-Splunk ha publicado tres boletines de seguridad que corrigen vulnerabilidades en Splunk Enterprise y...
+Splunk ha publicado tres boletines de seguridad que corrigen vulnerabilidades en Splunk Enterprise y Splunk SOAR. Los boletines incluyen varias vulnerabilidades críticas de control de acceso, neutralización de entradas y componentes de terceros.
 
 ## Solución
 

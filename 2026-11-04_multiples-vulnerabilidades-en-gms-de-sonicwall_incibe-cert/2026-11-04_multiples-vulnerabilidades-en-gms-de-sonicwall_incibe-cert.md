@@ -26,7 +26,7 @@ SonicWall Global Management System (GMS), tanto Virtual Appliance como Windows, 
 
 ## Descripción
 
-Matei «Mal» Badanoiu y Andrei Lungu, de Pentest-Tools.com, han informado sobre dos vulnerabilidades en...
+Matei «Mal» Badanoiu y Andrei Lungu, de Pentest-Tools.com, han informado sobre dos vulnerabilidades en SonicWall GMS, una de severidad crítica y otra media. Podrían permitir leer archivos internos sin autenticación o acceder a información de la base de datos mediante inyección SQL.
 
 ## Solución
 

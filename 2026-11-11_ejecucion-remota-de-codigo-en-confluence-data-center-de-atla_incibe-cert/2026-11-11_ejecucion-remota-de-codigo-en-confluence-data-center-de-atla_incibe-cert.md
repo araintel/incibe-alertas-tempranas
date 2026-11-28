@@ -26,7 +26,7 @@ Confluence Data Center, ramas 1.x a 9.x, cuando esté habilitada la función Rem
 
 ## Descripción
 
-Atlassian ha publicado un aviso sobre una vulnerabilidad crítica en la biblioteca Apache Axis que utiliza...
+Atlassian ha publicado un aviso sobre una vulnerabilidad crítica en la biblioteca Apache Axis que utiliza Confluence Data Center. Un atacante remoto sin autenticar podría ejecutar código en el servidor si la API remota está habilitada.
 
 ## Solución
 

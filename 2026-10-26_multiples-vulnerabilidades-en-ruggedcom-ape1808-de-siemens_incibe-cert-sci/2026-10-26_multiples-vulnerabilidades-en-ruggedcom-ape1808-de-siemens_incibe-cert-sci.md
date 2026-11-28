@@ -28,7 +28,9 @@ Los productos de software enumerados en SSA-566435, incluidos Opcenter, Polarion
 
 ## Descripción
 
-Siemens ha publicado dos boletines sobre las vulnerabilidades críticas de PHP y ha confirmado la...
+Siemens ha publicado dos boletines sobre las vulnerabilidades críticas de PHP y ha confirmado la afectación de RUGGEDCOM APE1808 cuando incorpora PAN-OS vulnerable.
+
+Las vulnerabilidades originales de PHP podrían permitir ejecutar código de forma remota. Para PAN-OS, Palo Alto Networks describe un impacto en la disponibilidad y asigna una severidad alta.
 
 ## Solución
 

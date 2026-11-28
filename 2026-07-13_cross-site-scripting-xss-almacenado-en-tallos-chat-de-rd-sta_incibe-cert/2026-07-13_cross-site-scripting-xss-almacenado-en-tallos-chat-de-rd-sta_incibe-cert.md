@@ -26,7 +26,11 @@ Tallos Chat.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de una vulnerabilidad de severidad media que afecta a Tallos Chat de...
+INCIBE ha coordinado la publicación de una vulnerabilidad que afecta a Tallos Chat de RD Station Conversas, herramienta profesional de atención al cliente y ventas por chat. La vulnerabilidad ha sido descubierta por Leopoldo Angulo Gallego.
+
+A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE:
+
+[CVE-2026-4765](https://www.cve.org/CVERecord?id=CVE-2026-4765): CVSS v4.0: 0.0 | CVSS AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:N/SI:N/SA:N | CWE-79
 
 ## Solución
 
@@ -36,6 +40,6 @@ No hay solución reportada por el momento.
 
 | CVE | Severidad | Explotación | Fabricante |
 |---|---|---|---|
-| [CVE-2026-4765](https://www.cve.org/CVERecord?id=CVE-2026-4765) | Media | No | RD Station Conversas |
+| [CVE-2026-4765](https://www.cve.org/CVERecord?id=CVE-2026-4765) | Nula | No | RD Station Conversas |
 
 Más información en el [aviso original de INCIBE-CERT](https://www.incibe.es/incibe-cert/alerta-temprana/avisos/cross-site-scripting-xss-almacenado-en-tallos-chat-de-rd-station-conversas).

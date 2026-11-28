@@ -26,13 +26,13 @@ NetScaler ADC y NetScaler Gateway 14.1 anteriores a 14.1-72.61;
 
 NetScaler ADC y NetScaler Gateway 13.1 anteriores a 13.1-63.18;
 
-FIPS de NetScaler ADC anteriores a 14.1-72.61 FIPS;
+NetScaler ADC FIPS anteriores a 14.1-72.61 FIPS;
 
-Compatibilidad con FIPS y NDcPP de NetScaler ADC anteriores a la versión 13.1-37.272.
+NetScaler ADC FIPS y NDcPP anteriores a la versión 13.1-37.272.
 
 ## Descripción
 
-Citrix ha publicado 6 vulnerabilidades: 5 de severidad alta y 1 de severidad media que, en caso de ser...
+Citrix ha publicado 6 vulnerabilidades: 5 de severidad alta y 1 de severidad media que, en caso de ser explotadas, podrían permitir a un atacante leer la memoria, provocar un comportamiento impredecible o una denegación de servicio.
 
 ## Solución
 

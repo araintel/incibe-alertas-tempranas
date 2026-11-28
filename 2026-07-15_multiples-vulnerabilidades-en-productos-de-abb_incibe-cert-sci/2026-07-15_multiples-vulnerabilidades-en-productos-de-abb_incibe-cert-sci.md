@@ -36,7 +36,7 @@ Control Builder A: 1.4/4 y anteriores;
 
 ## Descripción
 
-Angelo Catalani, de la Agencia Nacional Italiana de Ciberseguridad (ACN), y ABB PSIRT han informado sobre...
+Angelo Catalani, de la Agencia Nacional Italiana de Ciberseguridad (ACN), y ABB PSIRT han informado sobre 6 vulnerabilidades: 1 de severidad crítica 3 de severidad alta y una media que podrían comprometer el sistema de diversas maneras u obtener el control total del sistema.
 
 ## Solución
 

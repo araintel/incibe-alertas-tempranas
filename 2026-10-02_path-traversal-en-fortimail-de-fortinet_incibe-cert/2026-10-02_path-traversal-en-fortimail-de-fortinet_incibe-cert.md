@@ -28,7 +28,15 @@ Fortinet ha confirmado que esta vulnerabilidad está siendo explotada activament
 
 ## Descripción
 
-Las siguientes versiones de FortiMail: 8.0.0 hasta 8.0.1; 7.6.0 hasta 7.6.6; 7.4.0 hasta 7.4.8; 7.2.0...
+Las siguientes versiones de FortiMail:
+
+8.0.0 hasta 8.0.1;
+
+7.6.0 hasta 7.6.6;
+
+7.4.0 hasta 7.4.8;
+
+7.2.0 hasta 7.2.9.
 
 ## Solución
 

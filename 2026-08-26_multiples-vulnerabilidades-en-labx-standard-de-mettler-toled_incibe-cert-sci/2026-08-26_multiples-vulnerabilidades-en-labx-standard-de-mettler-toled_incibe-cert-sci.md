@@ -28,7 +28,7 @@ Versión 21.4.25, que solo corrige las vulnerabilidades [CVE-2025-69419](https:/
 
 ## Descripción
 
-CERT@VDE en coordinación con Mettler-Toledo GmbH ha publicado 42 vulnerabilidades que afectan a LabX...
+CERT@VDE en coordinación con Mettler-Toledo GmbH ha publicado 42 vulnerabilidades que afectan a LabX Standard, de las cuales 1 es de severidad crítica, 40 de severidad alta y 1 de severidad media que, en caso de ser explotadas, podrían permitir provocar una denegación de servicio, causar corrupción de memoria, eludir mecanismos de validación de certificados y autenticación, acceder a información confidencial y ejecutar código arbitrario, entre otras.
 
 ## Solución
 

@@ -42,7 +42,9 @@ ControlLogix® 5580, 5380 y 5480: Versiones anteriores a la 36.013, 35.014, 34.0
 
 ## Descripción
 
-Rockwell Automation ha publicado 9 notas de seguridad con un total de 14 vulnerabilidades: 2 de severidad...
+Rockwell Automation ha publicado 9 notas de seguridad con un total de 14 vulnerabilidades: 2 de severidad crítica, 10 de severidad alta, 1 de severidad media y 1 baja, que en caso de ser explotadas podrían provocar una denegación de servicio, una escalada de privilegios o una ejecución remota de código.
+
+Alguna de ellas afecta a productos de terceros por lo que no se describirán en este aviso. Pero para más información se puede consultar su aviso oficial enlazado en referencias.
 
 ## Solución
 
@@ -74,15 +76,15 @@ ControlLogix®: versión 37.011 y posteriores, versión 36.013 y posteriores, ve
 | [CVE-2026-9622](https://www.cve.org/CVERecord?id=CVE-2026-9622) | Crítica | No | Rockwell Automation |
 | [CVE-2026-9624](https://www.cve.org/CVERecord?id=CVE-2026-9624) | Alta | No | Rockwell Automation |
 | [CVE-2026-9625](https://www.cve.org/CVERecord?id=CVE-2026-9625) | Alta | No | Rockwell Automation |
-| [CVE-2026-19471](https://www.cve.org/CVERecord?id=CVE-2026-19471) | Media | No | Rockwell Automation |
 | [CVE-2026-19472](https://www.cve.org/CVERecord?id=CVE-2026-19472) | Alta | No | Rockwell Automation |
 | [CVE-2026-12663](https://www.cve.org/CVERecord?id=CVE-2026-12663) | Alta | No | Rockwell Automation |
 | [CVE-2026-9637](https://www.cve.org/CVERecord?id=CVE-2026-9637) | Alta | No | Rockwell Automation |
 | [CVE-2026-9633](https://www.cve.org/CVERecord?id=CVE-2026-9633) | Alta | No | Rockwell Automation |
 | [CVE-2026-16675](https://www.cve.org/CVERecord?id=CVE-2026-16675) | Alta | No | Rockwell Automation |
 | [CVE-2025-12768](https://www.cve.org/CVERecord?id=CVE-2025-12768) | Alta | No | Rockwell Automation |
-| [CVE-2026-12661](https://www.cve.org/CVERecord?id=CVE-2026-12661) | Baja | No | Rockwell Automation |
 | [CVE-2021-42260](https://www.cve.org/CVERecord?id=CVE-2021-42260) | Alta | No | Rockwell Automation |
 | [CVE-2026-84235](https://www.cve.org/CVERecord?id=CVE-2026-84235) | Alta | No | Rockwell Automation |
+| [CVE-2026-19471](https://www.cve.org/CVERecord?id=CVE-2026-19471) | Media | No | Rockwell Automation |
+| [CVE-2026-12661](https://www.cve.org/CVERecord?id=CVE-2026-12661) | Baja | No | Rockwell Automation |
 
 Más información en el [aviso original de INCIBE-CERT](https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-rockwell-14).

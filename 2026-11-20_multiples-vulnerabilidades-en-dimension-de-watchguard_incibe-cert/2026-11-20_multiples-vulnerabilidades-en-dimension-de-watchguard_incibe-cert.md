@@ -26,7 +26,9 @@ WatchGuard Dimension desde la versión 2.0 hasta las versiones anteriores a 2.3.
 
 ## Descripción
 
-Yukusawa18 ha informado sobre 3 vulnerabilidades de severidad crítica en WatchGuard Dimension. Simone...
+Yukusawa18 ha informado sobre 3 vulnerabilidades de severidad crítica en WatchGuard Dimension. Simone Paganessi también ha participado en la identificación del fallo que afecta a los registros de diagnóstico.
+
+Una de las vulnerabilidades permitiría a un atacante remoto sin credenciales ejecutar código en el servidor. Las otras 2 permitirían a un administrador con privilegios limitados suplantar a otro administrador, incluso a un superadministrador, mientras la sesión de la víctima esté activa.
 
 ## Solución
 

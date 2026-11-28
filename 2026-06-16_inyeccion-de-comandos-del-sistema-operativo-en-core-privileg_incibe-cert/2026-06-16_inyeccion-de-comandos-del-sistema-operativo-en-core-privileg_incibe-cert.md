@@ -28,7 +28,7 @@ boks-server 9.0.0.0 hasta 9.0.0.4.
 
 ## Descripción
 
-Fortra ha publicado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría...
+Fortra ha publicado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir la ejecución de código arbitrario, afectando a la confidencialidad, integridad y disponibilidad de los sistemas afectados.
 
 ## Solución
 

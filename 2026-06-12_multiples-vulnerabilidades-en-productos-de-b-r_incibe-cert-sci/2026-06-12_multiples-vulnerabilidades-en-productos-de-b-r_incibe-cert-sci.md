@@ -30,7 +30,7 @@ X20EDS410, todas las versiones.
 
 ## Descripción
 
-B&R ha publicado 5 vulnerabilidades de severidad alta presentes en el kernel Linux y componentes de...
+B&R ha publicado 5 vulnerabilidades de severidad alta presentes en el kernel Linux y componentes de terceros incluidos en diversos productos de la compañía. La explotación de estas vulnerabilidades podría permitir a un atacante local con privilegios bajos escalarlos en el sistema afectado hasta obtener control total del dispositivo. Adicionalmente, algunas de las vulnerabilidades podrían provocar corrupción de memoria, denegación de servicio o filtración de información sensible.
 
 ## Solución
 

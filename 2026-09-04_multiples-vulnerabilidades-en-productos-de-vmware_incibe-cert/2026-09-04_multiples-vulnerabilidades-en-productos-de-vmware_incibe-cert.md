@@ -28,7 +28,7 @@ VMware Fusion, versiones 25H2 y 26H1.
 
 ## Descripción
 
-h4urek, de secsys lab, Y² y Stan S de TrendAI Zero Day Initiative han informado sobre 2 vulnerabilidades...
+h4urek, de secsys lab, Y² y Stan S de TrendAI Zero Day Initiative han informado sobre 2 vulnerabilidades de severidad crítica que, en caso de ser explotadas, podrían permitir a un atacante ejecutar código en el host.
 
 ## Solución
 

@@ -26,7 +26,17 @@ Portal de empleo de GlobalEduca.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de 5 vulnerabilidades, una de severidad alta y cuatro de severidad...
+INCIBE ha coordinado la publicación de 5 vulnerabilidades, una de severidad alta y cuatro de severidad media con valoración provisional, que afectan al portal de empleo de GlobalEduca. El portal permite a los centros educativos gestionar las candidaturas en sus procesos de selección. Las vulnerabilidades han sido descubiertas por Bertrand Lorente Yáñez.
+
+A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y tipo de vulnerabilidad CWE:
+
+[CVE-2026-124828](https://www.cve.org/CVERecord?id=CVE-2026-124828): CVSS v4.0: 7.1 | CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N | CWE-639
+
+[CVE-2026-124829](https://www.cve.org/CVERecord?id=CVE-2026-124829), [CVE-2026-124831](https://www.cve.org/CVERecord?id=CVE-2026-124831) y [CVE-2026-124832](https://www.cve.org/CVERecord?id=CVE-2026-124832):
+
+CVSS v4.0: 6.3 | CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N | CWE-79
+
+[CVE-2026-124830](https://www.cve.org/CVERecord?id=CVE-2026-124830): CVSS v4.0: 6.3 | CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N | CWE-434
 
 ## Solución
 

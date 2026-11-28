@@ -26,7 +26,7 @@ Sensor Proxy versión 1.4.1 y anteriores.
 
 ## Descripción
 
-Neil Graves, de LVL 0x00, LLC ha informado a Tenable de una vulnerabilidad crítica que podría permitir a...
+Neil Graves, de LVL 0x00, LLC ha informado a Tenable de una vulnerabilidad crítica que podría permitir a un atacante remoto ejecutar código con privilegios elevados al inducir a un operador a conectar el sensor a un host malicioso.
 
 ## Solución
 

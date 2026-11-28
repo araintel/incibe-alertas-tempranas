@@ -28,7 +28,7 @@ Tenable Identity Exposure 3.77.17 y versiones anteriores de esa rama.
 
 ## Descripción
 
-Takumi Ito ha informado sobre una vulnerabilidad de severidad crítica de inyección de comandos en Tenable...
+Takumi Ito ha informado sobre una vulnerabilidad de severidad crítica de inyección de comandos en Tenable Identity Exposure. El fabricante también corrige 2 vulnerabilidades medias, relacionadas con denegación de servicio y exposición de información sensible.
 
 ## Solución
 

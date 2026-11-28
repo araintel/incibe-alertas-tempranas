@@ -42,7 +42,7 @@ Oracle Solaris: 11.
 
 ## Descripción
 
-Oracle ha publicado una alerta sobre 2 vulnerabilidades críticas de PHP, conocidas como PHP2Shell, que...
+Oracle ha publicado una alerta sobre 2 vulnerabilidades críticas de PHP, conocidas como PHP2Shell, que afectan a productos Oracle Communications y Oracle Solaris y podrían permitir ejecutar código de forma remota sin autenticación.
 
 ## Solución
 

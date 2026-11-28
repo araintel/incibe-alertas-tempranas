@@ -40,7 +40,7 @@ SAGE RTU 4400, versiones anteriores a C3414-500-S02L0.
 
 ## Descripción
 
-Investigadores del programa CyTRICS del Departamento de Energía de Estados Unidos, de Lawrence Livermore...
+Investigadores del programa CyTRICS del Departamento de Energía de Estados Unidos, de Lawrence Livermore National Laboratory y de Sandia National Laboratories han informado sobre una vulnerabilidad, mientras que Schneider Electric ha identificado internamente otra. Las 2 vulnerabilidades son de severidad alta y, en caso de ser explotadas, podrían permitir controlar dispositivos sin autorización, provocar fallos operativos o instalar firmware manipulado para modificar el comportamiento de los equipos.
 
 ## Solución
 

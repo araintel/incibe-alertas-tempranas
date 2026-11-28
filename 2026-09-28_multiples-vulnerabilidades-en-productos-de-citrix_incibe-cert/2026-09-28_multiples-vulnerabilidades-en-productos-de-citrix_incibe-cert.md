@@ -38,7 +38,9 @@ El aviso no afecta a los servicios en la nube administrados directamente por Cit
 
 ## Descripción
 
-Michael Tucker, Chew Keong Tan, Alex Bernier y Maxim Suhanov han informado sobre 8 vulnerabilidades: 3 de...
+Michael Tucker, Chew Keong Tan, Alex Bernier y Maxim Suhanov han informado sobre 8 vulnerabilidades: 3 de severidad crítica y 5 de severidad alta que, en caso de ser explotadas, podrían permitir la ejecución remota de código, la denegación de servicio (DoS), el contrabando de peticiones HTTP, la evasión de políticas de seguridad o la predicción de números de secuencia TCP.
+
+Citrix ha confirmado la explotación activa de [CVE-2026-88771](https://www.cve.org/CVERecord?id=CVE-2026-88771) y [CVE-2026-88772](https://www.cve.org/CVERecord?id=CVE-2026-88772) en instalaciones de NetScaler que no habían sido actualizadas.
 
 ## Solución
 

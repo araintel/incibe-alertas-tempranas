@@ -54,7 +54,7 @@ VPLCNEXT CONTROL 500.
 
 ## Descripción
 
-CERT@VDE en coordinación con Phoenix Contact ha informado de 2 vulnerabilidades de severidad alta que, en...
+CERT@VDE en coordinación con Phoenix Contact ha informado de 2 vulnerabilidades de severidad alta que, en caso de ser explotadas, podrían permitir la escalada local de privilegios y comprometer la integridad y disponibilidad del Controlador del PLCnext.
 
 ## Solución
 

@@ -26,7 +26,7 @@ Todas las versiones de BioFlo 320 Bioreactor.
 
 ## Descripción
 
-BIO-ISAC ha informado sobre una vulnerabilidad de severidad critica que podría permitir a un atacante...
+BIO-ISAC ha informado sobre una vulnerabilidad de severidad critica que podría permitir a un atacante obtener acceso completo a la funcionalidad y los datos del biorreactor.
 
 ## Solución
 

@@ -32,7 +32,9 @@ Scalable Platforms. ElasticXL, Maestro y Chassis con R81.20 o R82 sin la correcc
 
 ## Descripción
 
-Check Point ha publicado un boletín sobre 5 vulnerabilidades, 2 de severidad crítica, 2 altas y 1 baja...
+Check Point ha publicado un boletín sobre 5 vulnerabilidades, 2 de severidad crítica, 2 altas y 1 baja, en sus productos de seguridad.
+
+Check Point Research observó ataques entre el 30 de octubre y el 4 de noviembre contra Security Gateways sin parche con el portal Mobile Access expuesto a Internet. Los atacantes explotaron PHP2Shell para obtener acceso inicial y un fallo de DynamicCLI para conseguir privilegios de root y mantener el acceso.
 
 ## Solución
 

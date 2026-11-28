@@ -26,7 +26,7 @@ El Critical Patch Update de octubre afecta a múltiples familias de productos Or
 
 ## Descripción
 
-Oracle ha publicado 1.295 nuevos parches de seguridad para distintas familias de productos. Entre las...
+Oracle ha publicado 1.295 nuevos parches de seguridad para distintas familias de productos. Entre las vulnerabilidades abordadas hay fallos críticos de puntuación CVSS 3.1 10,0 que pueden permitir a un atacante remoto sin autenticar comprometer productos accesibles por red.
 
 ## Solución
 

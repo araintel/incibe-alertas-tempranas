@@ -42,7 +42,7 @@ Las versiones que carecen de soporte: 3.1, 3.2 y 3.3 no han sido analizadas y se
 
 ## Descripción
 
-OpenSSL ha informado de 18 vulnerabilidades nuevas, 1 de severidad crítica, 10 altas, 3 medias y 4 bajas...
+OpenSSL ha informado de 18 vulnerabilidades nuevas, 1 de severidad crítica, 10 altas, 3 medias y 4 bajas. En caso de ser explotadas podrían provocar fallos en el proceso, corrupción del montículo o ejecución de código en remoto, entre otras acciones.
 
 ## Solución
 

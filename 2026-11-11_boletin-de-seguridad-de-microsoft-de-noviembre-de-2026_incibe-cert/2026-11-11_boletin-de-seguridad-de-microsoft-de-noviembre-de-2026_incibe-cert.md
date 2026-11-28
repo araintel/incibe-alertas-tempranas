@@ -36,7 +36,7 @@ Consultar las ediciones, compilaciones y demás productos afectados en la guía 
 
 ## Descripción
 
-Microsoft ha publicado sus actualizaciones de seguridad de noviembre. Entre los fallos descritos figuran...
+Microsoft ha publicado sus actualizaciones de seguridad de noviembre. Entre los fallos descritos figuran 23 vulnerabilidades críticas y una de severidad media en Outlook que se está explotando activamente. Los fallos podrían permitir ejecutar código, elevar privilegios o suplantar a usuarios.
 
 ## Solución
 

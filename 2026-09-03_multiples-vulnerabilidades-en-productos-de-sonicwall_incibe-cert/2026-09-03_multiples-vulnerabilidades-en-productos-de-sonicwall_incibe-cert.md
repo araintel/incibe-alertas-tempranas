@@ -26,7 +26,7 @@ Modelos SMA1000 - 6210, 7210, 8200v: versión 12.4.3-03453 (platform-hotfix) y a
 
 ## Descripción
 
-SonicWall ha publicado 2 vulnerabilidades de severidad crítica que, en caso de ser explotadas, podrían...
+SonicWall ha publicado 2 vulnerabilidades de severidad crítica que, en caso de ser explotadas, podrían permitir a un atacante obtener acceso no autorizado a funciones sensibles o la ejecución remota de código.
 
 ## Solución
 

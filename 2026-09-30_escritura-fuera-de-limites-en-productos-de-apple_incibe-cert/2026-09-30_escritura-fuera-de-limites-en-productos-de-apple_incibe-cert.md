@@ -32,7 +32,9 @@ macOS Tahoe, versiones anteriores a la 26.7.1.
 
 ## Descripción
 
-Meta Product Security ha informado sobre una vulnerabilidad de severidad alta que, en caso de ser...
+Meta Product Security ha informado sobre una vulnerabilidad de severidad alta que, en caso de ser explotada, podría permitir la ejecución de código arbitrario mediante el procesamiento de un archivo especialmente manipulado.
+
+Apple ha confirmado que esta vulnerabilidad podría haber sido explotada en ataques altamente sofisticados dirigidos contra personas concretas que utilizaban versiones de iOS anteriores a iOS 27.
 
 ## Solución
 

@@ -46,7 +46,7 @@ También están afectadas las implementaciones híbridas de Citrix Secure Privat
 
 ## Descripción
 
-Michael Tucker, Chew Keong Tan y Alex Bernier, del equipo JPMorgan Chase XOR Team, y Maxim Suhanov han...
+Michael Tucker, Chew Keong Tan y Alex Bernier, del equipo JPMorgan Chase XOR Team, y Maxim Suhanov han informado sobre una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante remoto no autenticado ejecutar código arbitrario o provocar una denegación de servicio (DoS).
 
 ## Solución
 

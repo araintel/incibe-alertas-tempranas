@@ -34,7 +34,7 @@ La función NX-API está deshabilitada de forma predeterminada en los switches N
 
 ## Descripción
 
-Cisco ha publicado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir...
+Cisco ha publicado una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante remoto no autenticado ejecutar código arbitrario con privilegios de root o provocar una denegación de servicio (DoS).
 
 ## Solución
 

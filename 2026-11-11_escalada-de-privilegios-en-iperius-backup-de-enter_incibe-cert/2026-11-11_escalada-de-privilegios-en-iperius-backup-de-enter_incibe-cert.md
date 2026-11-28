@@ -8,7 +8,7 @@ fecha_publicacion: "2026-11-11 00:00:00"
 fecha_publicacion_iso: "2026-11-11T00:00:00+00:00"
 categoria_especifica: alerta_temprana
 categorias: ["Avisos de seguridad"]
-etiquetas: ["Actualización", "CNA", "Escalada de privilegios", "Software", "Vulnerabilidad", "Windows"]
+etiquetas: ["0day", "Actualización", "CNA", "Escalada de privilegios", "Software", "Vulnerabilidad", "Windows"]
 cve: ["CVE-2026-112174"]
 territorio: "Internacional"
 identificador: "INCIBE-2026-854"
@@ -26,7 +26,11 @@ Iperius Backup, versión 8.8.3 para Windows.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta a Iperius Backup...
+INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta a Iperius Backup de Enter, un software de copias de seguridad para Windows. La vulnerabilidad ha sido descubierta por Jonas Fernández.
+
+A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y tipo de vulnerabilidad CWE:
+
+[CVE-2026-112174](https://www.cve.org/CVERecord?id=CVE-2026-112174): CVSS v4.0: 9.3 | CVSS:4.0 AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H | CWE-250
 
 ## Solución
 

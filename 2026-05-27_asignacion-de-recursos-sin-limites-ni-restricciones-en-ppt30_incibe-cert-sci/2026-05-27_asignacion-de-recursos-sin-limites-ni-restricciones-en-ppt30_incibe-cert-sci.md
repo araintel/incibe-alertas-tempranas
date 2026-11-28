@@ -26,7 +26,7 @@ PPT30 Operating System: versiones anteriores a 1.8.0.
 
 ## Descripción
 
-B&R ha publicado una vulnerabilidad de severidad alta que podría permitir a un atacante que el servidor...
+B&R ha publicado una vulnerabilidad de severidad alta que podría permitir a un atacante que el servidor OPC-UA quedara inaccesible de forma permanente.
 
 ## Solución
 

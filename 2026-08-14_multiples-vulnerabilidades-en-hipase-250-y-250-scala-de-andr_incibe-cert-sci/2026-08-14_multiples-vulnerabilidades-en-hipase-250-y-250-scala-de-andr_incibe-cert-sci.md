@@ -28,7 +28,7 @@ HIPASE-250 versión anterior o igual a 7.20;
 
 ## Descripción
 
-Duc Anh Nguyen y Ta Duc Thien, del equipo de pruebas de NTCS OT, informaron a CISA de 4 vulnerabilidades...
+Duc Anh Nguyen y Ta Duc Thien, del equipo de pruebas de NTCS OT, informaron a CISA de 4 vulnerabilidades, 3 de severidad alta y 1 de severidad media que, en caso de ser explotadas, podrían permitir a un atacante leer datos del dispositivo u obtener acceso a las estaciones de trabajo afectadas
 
 ## Solución
 

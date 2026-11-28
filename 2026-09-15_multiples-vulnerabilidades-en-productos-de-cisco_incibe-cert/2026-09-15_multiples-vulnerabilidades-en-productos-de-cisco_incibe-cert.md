@@ -32,7 +32,9 @@ Cisco AsyncOS para Cisco Secure Email Gateway.
 
 ## Descripción
 
-Cisco ha publicado 6 vulnerabilidades: 5 de severidad crítica y una de severidad alta que, en caso de ser...
+Cisco ha publicado 6 vulnerabilidades: 5 de severidad crítica y una de severidad alta que, en caso de ser explotadas, podrían permitir la ejecución remota de código con privilegios de administrador, el acceso no autorizado a recursos, path traversal, inyecciones de código, comandos o SQL, Cross-Site Scripting (XSS) y denegación de servicio (DoS).
+
+Cisco ha confirmado la explotación activa de [CVE-2026-76461](https://www.cve.org/CVERecord?id=CVE-2026-76461).
 
 ## Solución
 

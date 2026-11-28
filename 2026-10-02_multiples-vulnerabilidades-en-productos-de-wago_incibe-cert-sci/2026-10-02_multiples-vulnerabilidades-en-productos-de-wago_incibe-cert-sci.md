@@ -72,7 +72,7 @@ Versiones de firmware anteriores a la 4.8.9 (FW30) y versiones personalizadas an
 
 ## Descripción
 
-WAGO ha publicado 4 vulnerabilidades: 1 de severidad crítica, 1 de severidad alta y 2 de severidad media...
+WAGO ha publicado 4 vulnerabilidades: 1 de severidad crítica, 1 de severidad alta y 2 de severidad media que, en caso de ser explotadas, podrían permitir la lectura o modificación de archivos, la ejecución de código arbitrario, el compromiso completo del dispositivo o provocar una denegación de servicio (DoS).
 
 ## Solución
 

@@ -26,7 +26,13 @@ SABBATIC.
 
 ## Descripción
 
-INCIBE ha coordinado la publicación de 5 vulnerabilidades de severidad media, que afectan a la aplicación...
+INCIBE ha coordinado la publicación de 5 vulnerabilidades de severidad media, que afectan a la aplicación de SABBATIC, software para la digitalización de tickets de gasto y facturas. Las vulnerabilidades han sido descubiertas por David Padilla Alvarado y Víctor Manuel Pérez Cámara.
+
+A estas vulnerabilidades se les han asignado los siguientes códigos, puntuación base CVSS v4.0, vector del CVSS y el tipo de vulnerabilidad CWE de cada vulnerabilidad:
+
+Desde [CVE-2026-5697](https://www.cve.org/CVERecord?id=CVE-2026-5697) hasta [CVE-2026-5700](https://www.cve.org/CVERecord?id=CVE-2026-5700): 4.8 | CVSS:4.0/ AV:N/AC:L/AT:N/PR:L/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N | CWE-79
+
+[CVE-2026-5702](https://www.cve.org/CVERecord?id=CVE-2026-5702): CVSS v4.0: 4.8 | CVSS AV:N/AC:L/AT:N/PR:L/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N | CWE-352
 
 ## Solución
 

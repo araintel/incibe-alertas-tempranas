@@ -76,7 +76,7 @@ de 4.7.0 a 4.7.36.
 
 ## Descripción
 
-Robert Ressl ha informado sobre una vulnerabilidad de severidad crítica que, en caso de ser explotada...
+Robert Ressl ha informado sobre una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante remoto no autenticado incluir un archivo PHP local situado fuera de los directorios del tema activo y, bajo determinadas condiciones, ejecutar código de forma remota.
 
 ## Solución
 

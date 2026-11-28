@@ -26,7 +26,7 @@ sequelize, versiones anteriores a la 6.37.4.
 
 ## Descripción
 
-t-tera ha publicado 1 vulnerabilidad de severidad crítica, que en caso de ser explotada, podría permitir...
+t-tera ha publicado 1 vulnerabilidad de severidad crítica, que en caso de ser explotada, podría permitir inyectar código SQL.
 
 ## Solución
 

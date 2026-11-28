@@ -32,7 +32,7 @@ Modicon M580 Safety: todas las versiones con un nivel de aplicación inferior a 
 
 ## Descripción
 
-Schneider Electric ha publicado 4 vulnerabilidades: 1 de severidad crítica y 3 de severidad alta que, en...
+Schneider Electric ha publicado 4 vulnerabilidades: 1 de severidad crítica y 3 de severidad alta que, en caso de ser explotadas podrían permitir a un atacante ejecutar comandos del sistema operativo, ejecutar código, acceder a información del servidor, escalar privilegios o provocar la pérdida de confidencialidad, integridad y disponibilidad del PLC.
 
 ## Solución
 

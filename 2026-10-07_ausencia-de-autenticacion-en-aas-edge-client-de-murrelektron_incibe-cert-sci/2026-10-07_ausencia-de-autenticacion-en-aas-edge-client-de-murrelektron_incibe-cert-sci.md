@@ -26,7 +26,7 @@ Todas las versiones de Murrelektronik Software AAS Edge Client.
 
 ## Descripción
 
-kta1kri ha informado sobre una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría...
+kta1kri ha informado sobre una vulnerabilidad de severidad crítica que, en caso de ser explotada, podría permitir a un atacante remoto no autenticado leer o modificar los datos de los submodelos Asset Administration Shell (AAS). La información manipulada se almacenaría localmente y se enviaría al servidor AAS central configurado.
 
 ## Solución
 

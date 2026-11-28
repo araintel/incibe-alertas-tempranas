@@ -44,7 +44,7 @@ SCX xPOE.
 
 ## Descripción
 
-Phoenix Contact ha publicado información sobre el impacto de 2 vulnerabilidades de severidad crítica de...
+Phoenix Contact ha publicado información sobre el impacto de 2 vulnerabilidades de severidad crítica de PHP, conocidas como PHP2Shell, en varias familias de productos. En determinadas condiciones, un atacante sin autenticar podría ejecutar código en los dispositivos afectados.
 
 ## Solución
 

@@ -46,7 +46,7 @@ Para conocer las versiones afectadas por las vulnerabilidades, consultar los enl
 
 ## Descripción
 
-F5 ha publicado una notificación de seguridad fuera de ciclo donde informa de 6 vulnerabilidades, 2 de...
+F5 ha publicado una notificación de seguridad fuera de ciclo donde informa de 6 vulnerabilidades, 2 de severidad crítica, 3 alta y 1 media. En caso de ser explotadas podrían forzar el reinicio del dispositivo, la ejecución de código en remoto o lograr la revelación de memoria.
 
 ## Solución
 
@@ -59,8 +59,8 @@ Según el producto y la versión afectada, y en la medida de lo posible, actuali
 | [CVE-2026-42055](https://www.cve.org/CVERecord?id=CVE-2026-42055) | Crítica | No | F5 |
 | [CVE-2026-42530](https://www.cve.org/CVERecord?id=CVE-2026-42530) | Crítica | No | F5 |
 | [CVE-2026-50107](https://www.cve.org/CVERecord?id=CVE-2026-50107) | Alta | No | F5 |
-| [CVE-2026-48142](https://www.cve.org/CVERecord?id=CVE-2026-48142) | Media | No | F5 |
-| [CVE-2026-11311](https://www.cve.org/CVERecord?id=CVE-2026-11311) | Alta | No | F5 |
 | [CVE-2026-32682](https://www.cve.org/CVERecord?id=CVE-2026-32682) | Alta | No | F5 |
+| [CVE-2026-11311](https://www.cve.org/CVERecord?id=CVE-2026-11311) | Alta | No | F5 |
+| [CVE-2026-48142](https://www.cve.org/CVERecord?id=CVE-2026-48142) | Media | No | F5 |
 
 Más información en el [aviso original de INCIBE-CERT](https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-nginx).

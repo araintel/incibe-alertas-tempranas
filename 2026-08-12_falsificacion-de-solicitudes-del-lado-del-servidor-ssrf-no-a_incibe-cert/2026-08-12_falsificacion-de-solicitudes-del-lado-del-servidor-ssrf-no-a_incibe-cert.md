@@ -26,7 +26,7 @@ SeaweedFS versiones anteriores a la 0.0.0-20260512171120-69da20bdaec9.
 
 ## Descripción
 
-KadirArslan ha publicado una vulnerabilidad de severidad crítica en SeaweedFS que, en caso de ser...
+KadirArslan ha publicado una vulnerabilidad de severidad crítica en SeaweedFS que, en caso de ser explotada, podría permitir a un atacante acceder a servicios internos que de otro modo no estarían expuestos.
 
 ## Solución
 

@@ -30,7 +30,7 @@ Idira - Secure Access with an HTML5 Gateway, en instalaciones locales: 15.0.3.0 
 
 ## Descripción
 
-Palo Alto Networks ha publicado el alcance de 1 vulnerabilidad de severidad crítica en el componente Java...
+Palo Alto Networks ha publicado el alcance de 1 vulnerabilidad de severidad crítica en el componente Java que utilizan varios productos Idira. Si una aplicación afectada procesa datos Base64 de origen no fiable en un sistema con la aceleración de hardware vulnerable, un atacante remoto sin credenciales podría ejecutar código con los permisos de la aplicación.
 
 ## Solución
 

@@ -50,7 +50,7 @@ Software de control y desarrollo MELSOFT y SDK relacionados con CC-Link IE TSN.
 
 ## Descripción
 
-Mitsubishi Electric ha publicado información sobre 1 vulnerabilidad de severidad alta que, en caso de ser...
+Mitsubishi Electric ha publicado información sobre 1 vulnerabilidad de severidad alta que, en caso de ser explotada, podría permitir a un atacante alterar los valores de control transmitidos, provocando un funcionamiento incorrecto de los equipos o interfiriendo en sus funciones de control, lo que puede derivar en una denegación de servicio (DoS).
 
 ## Solución
 
