@@ -1,12 +1,16 @@
 # Índice de alertas tempranas
 
-689 avisos, del más reciente al más antiguo.
+693 avisos, del más reciente al más antiguo.
 
 
 ## 2026
 
 | Fecha | Aviso | Importancia | Tipo |
 |---|---|---|---|
+| 2026-11-30 | [Verificación incorrecta de la firma criptográfica en Mendix OIDC Provider de Siemens](2026-11-30_verificacion-incorrecta-de-la-firma-criptografica-en-mendix_incibe-cert-sci/2026-11-30_verificacion-incorrecta-de-la-firma-criptografica-en-mendix_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-11-30 | [Múltiples vulnerabilidades en productos de la familia MATRIX de Bosch](2026-11-30_multiples-vulnerabilidades-en-productos-de-la-familia-matrix_incibe-cert-sci/2026-11-30_multiples-vulnerabilidades-en-productos-de-la-familia-matrix_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-11-30 | [Inyección de entidades externas XML en Multidomain MDM de Informatica](2026-11-30_inyeccion-de-entidades-externas-xml-en-multidomain-mdm-de-in_incibe-cert/2026-11-30_inyeccion-de-entidades-externas-xml-en-multidomain-mdm-de-in_incibe-cert.md) | Alta | General |
+| 2026-11-30 | [Desbordamiento de búfer en el router DI-8100 de D-Link](2026-11-30_desbordamiento-de-bufer-en-el-router-di-8100-de-d-link_incibe-cert/2026-11-30_desbordamiento-de-bufer-en-el-router-di-8100-de-d-link_incibe-cert.md) | Crítica | General |
 | 2026-11-27 | [Path Traversal en Medusa de MedusaJS](2026-11-27_path-traversal-en-medusa-de-medusajs_incibe-cert/2026-11-27_path-traversal-en-medusa-de-medusajs_incibe-cert.md) | Media | General |
 | 2026-11-27 | [\[Actualización 27/11/2026\] Múltiples vulnerabilidades en productos de Synology](2026-11-27_multiples-vulnerabilidades-en-productos-de-synology_incibe-cert/2026-11-27_multiples-vulnerabilidades-en-productos-de-synology_incibe-cert.md) | Crítica | General |
 | 2026-11-27 | [Escritura parcial de archivos de sesión de PHP en Carbon Black App Control Server de Broadcom](2026-11-27_escritura-parcial-de-archivos-de-sesion-de-php-en-carbon-bla_incibe-cert/2026-11-27_escritura-parcial-de-archivos-de-sesion-de-php-en-carbon-bla_incibe-cert.md) | Crítica | General |
@@ -17,8 +21,8 @@
 | 2026-11-26 | [\[Actualización 26/11/2026\] Múltiples vulnerabilidades en Enclave Security de Tenable](2026-11-26_multiples-vulnerabilidades-en-enclave-security-de-tenable_incibe-cert/2026-11-26_multiples-vulnerabilidades-en-enclave-security-de-tenable_incibe-cert.md) | Crítica | General |
 | 2026-11-26 | [Desbordamiento de búfer en controladores AK-SM 8xxA de Danfoss](2026-11-26_desbordamiento-de-bufer-en-controladores-ak-sm-8xxa-de-danfo_incibe-cert-sci/2026-11-26_desbordamiento-de-bufer-en-controladores-ak-sm-8xxa-de-danfo_incibe-cert-sci.md) | Crítica | SCI |
 | 2026-11-26 | [Cross-Site Scripting almacenado en JobRouter Premium de JobRouter](2026-11-26_cross-site-scripting-almacenado-en-jobrouter-premium-de-jobr_incibe-cert/2026-11-26_cross-site-scripting-almacenado-en-jobrouter-premium-de-jobr_incibe-cert.md) | Media | General |
+| 2026-11-26 | [\[Actualización 26/11/2026\] Múltiples vulnerabilidades en Serv-U de SolarWinds](2026-11-25_multiples-vulnerabilidades-en-serv-u-de-solarwinds_incibe-cert/2026-11-25_multiples-vulnerabilidades-en-serv-u-de-solarwinds_incibe-cert.md) | Crítica | General |
 | 2026-11-25 | [Uso de memoria liberada en ctrlX OS de Bosch](2026-11-25_uso-de-memoria-liberada-en-ctrlx-os-de-bosch_incibe-cert-sci/2026-11-25_uso-de-memoria-liberada-en-ctrlx-os-de-bosch_incibe-cert-sci.md) | Crítica | SCI |
-| 2026-11-25 | [\[Actualización 26/11/2026\] Múltiples vulnerabilidades en Serv-U de SolarWinds](2026-11-25_multiples-vulnerabilidades-en-serv-u-de-solarwinds_incibe-cert/2026-11-25_multiples-vulnerabilidades-en-serv-u-de-solarwinds_incibe-cert.md) | Crítica | General |
 | 2026-11-25 | [Múltiples vulnerabilidades en productos de Broadcom](2026-11-25_multiples-vulnerabilidades-en-productos-de-broadcom_incibe-cert/2026-11-25_multiples-vulnerabilidades-en-productos-de-broadcom_incibe-cert.md) | Crítica | General |
 | 2026-11-25 | [Múltiples vulnerabilidades en la plataforma web de Vorecol](2026-11-25_multiples-vulnerabilidades-en-la-plataforma-web-de-vorecol_incibe-cert/2026-11-25_multiples-vulnerabilidades-en-la-plataforma-web-de-vorecol_incibe-cert.md) | Alta | General |
 | 2026-11-25 | [Desbordamiento de memoria en productos de Schneider Electric](2026-11-25_desbordamiento-de-memoria-en-productos-de-schneider-electric_incibe-cert-sci/2026-11-25_desbordamiento-de-memoria-en-productos-de-schneider-electric_incibe-cert-sci.md) | Crítica | SCI |

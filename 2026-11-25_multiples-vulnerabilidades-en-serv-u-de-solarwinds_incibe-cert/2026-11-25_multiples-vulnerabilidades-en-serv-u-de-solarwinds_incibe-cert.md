@@ -4,8 +4,8 @@ slug: "actualizacion-26-11-2026-multiples-vulnerabilidades-en-serv-u-de-solarwin
 tipo: aviso
 estado: publish
 autor: "INCIBE-CERT"
-fecha_publicacion: "2026-11-25 00:00:00"
-fecha_publicacion_iso: "2026-11-25T00:00:00+00:00"
+fecha_publicacion: "2026-11-26 00:00:00"
+fecha_publicacion_iso: "2026-11-26T00:00:00+00:00"
 categoria_especifica: alerta_temprana
 categorias: ["Avisos de seguridad"]
 etiquetas: ["Actualización", "Escalada de privilegios", "Intercambio de archivos", "Linux", "Permisos", "Remoto", "Vulnerabilidad"]
@@ -18,7 +18,7 @@ url_original: "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiple
 ---
 
 
-**INCIBE-CERT publicó el 25 de noviembre de 2026 el aviso INCIBE-2026-950 de importancia crítica (5 sobre 5).**
+**INCIBE-CERT publicó el 26 de noviembre de 2026 el aviso INCIBE-2026-950 de importancia crítica (5 sobre 5).**
 
 ## Recursos afectados
 
