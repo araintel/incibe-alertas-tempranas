@@ -1,12 +1,15 @@
 # Índice de alertas tempranas
 
-693 avisos, del más reciente al más antiguo.
+696 avisos, del más reciente al más antiguo.
 
 
 ## 2026
 
 | Fecha | Aviso | Importancia | Tipo |
 |---|---|---|---|
+| 2026-12-01 | [Omisión de autenticación en phpMiniAdmin de Osalabs](2026-12-01_omision-de-autenticacion-en-phpminiadmin-de-osalabs_incibe-cert/2026-12-01_omision-de-autenticacion-en-phpminiadmin-de-osalabs_incibe-cert.md) | Crítica | General |
+| 2026-12-01 | [Múltiples vulnerabilidades en productos de CODESYS](2026-12-01_multiples-vulnerabilidades-en-productos-de-codesys_incibe-cert-sci/2026-12-01_multiples-vulnerabilidades-en-productos-de-codesys_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-12-01 | [Desbordamiento de búfer en productos de HPE](2026-12-01_desbordamiento-de-bufer-en-productos-de-hpe_incibe-cert/2026-12-01_desbordamiento-de-bufer-en-productos-de-hpe_incibe-cert.md) | Crítica | General |
 | 2026-11-30 | [Verificación incorrecta de la firma criptográfica en Mendix OIDC Provider de Siemens](2026-11-30_verificacion-incorrecta-de-la-firma-criptografica-en-mendix_incibe-cert-sci/2026-11-30_verificacion-incorrecta-de-la-firma-criptografica-en-mendix_incibe-cert-sci.md) | Crítica | SCI |
 | 2026-11-30 | [Múltiples vulnerabilidades en productos de la familia MATRIX de Bosch](2026-11-30_multiples-vulnerabilidades-en-productos-de-la-familia-matrix_incibe-cert-sci/2026-11-30_multiples-vulnerabilidades-en-productos-de-la-familia-matrix_incibe-cert-sci.md) | Crítica | SCI |
 | 2026-11-30 | [Inyección de entidades externas XML en Multidomain MDM de Informatica](2026-11-30_inyeccion-de-entidades-externas-xml-en-multidomain-mdm-de-in_incibe-cert/2026-11-30_inyeccion-de-entidades-externas-xml-en-multidomain-mdm-de-in_incibe-cert.md) | Alta | General |
@@ -21,8 +24,8 @@
 | 2026-11-26 | [\[Actualización 26/11/2026\] Múltiples vulnerabilidades en Enclave Security de Tenable](2026-11-26_multiples-vulnerabilidades-en-enclave-security-de-tenable_incibe-cert/2026-11-26_multiples-vulnerabilidades-en-enclave-security-de-tenable_incibe-cert.md) | Crítica | General |
 | 2026-11-26 | [Desbordamiento de búfer en controladores AK-SM 8xxA de Danfoss](2026-11-26_desbordamiento-de-bufer-en-controladores-ak-sm-8xxa-de-danfo_incibe-cert-sci/2026-11-26_desbordamiento-de-bufer-en-controladores-ak-sm-8xxa-de-danfo_incibe-cert-sci.md) | Crítica | SCI |
 | 2026-11-26 | [Cross-Site Scripting almacenado en JobRouter Premium de JobRouter](2026-11-26_cross-site-scripting-almacenado-en-jobrouter-premium-de-jobr_incibe-cert/2026-11-26_cross-site-scripting-almacenado-en-jobrouter-premium-de-jobr_incibe-cert.md) | Media | General |
+| 2026-11-26 | [\[Actualización 26/11/2026\] Múltiples vulnerabilidades en Serv-U de SolarWinds](2026-11-25_multiples-vulnerabilidades-en-serv-u-de-solarwinds_incibe-cert/2026-11-25_multiples-vulnerabilidades-en-serv-u-de-solarwinds_incibe-cert.md) | Crítica | General |
 | 2026-11-25 | [Uso de memoria liberada en ctrlX OS de Bosch](2026-11-25_uso-de-memoria-liberada-en-ctrlx-os-de-bosch_incibe-cert-sci/2026-11-25_uso-de-memoria-liberada-en-ctrlx-os-de-bosch_incibe-cert-sci.md) | Crítica | SCI |
-| 2026-11-25 | [\[Actualización 26/11/2026\] Múltiples vulnerabilidades en Serv-U de SolarWinds](2026-11-25_multiples-vulnerabilidades-en-serv-u-de-solarwinds_incibe-cert/2026-11-25_multiples-vulnerabilidades-en-serv-u-de-solarwinds_incibe-cert.md) | Crítica | General |
 | 2026-11-25 | [Múltiples vulnerabilidades en productos de Broadcom](2026-11-25_multiples-vulnerabilidades-en-productos-de-broadcom_incibe-cert/2026-11-25_multiples-vulnerabilidades-en-productos-de-broadcom_incibe-cert.md) | Crítica | General |
 | 2026-11-25 | [Múltiples vulnerabilidades en la plataforma web de Vorecol](2026-11-25_multiples-vulnerabilidades-en-la-plataforma-web-de-vorecol_incibe-cert/2026-11-25_multiples-vulnerabilidades-en-la-plataforma-web-de-vorecol_incibe-cert.md) | Alta | General |
 | 2026-11-25 | [Desbordamiento de memoria en productos de Schneider Electric](2026-11-25_desbordamiento-de-memoria-en-productos-de-schneider-electric_incibe-cert-sci/2026-11-25_desbordamiento-de-memoria-en-productos-de-schneider-electric_incibe-cert-sci.md) | Crítica | SCI |
