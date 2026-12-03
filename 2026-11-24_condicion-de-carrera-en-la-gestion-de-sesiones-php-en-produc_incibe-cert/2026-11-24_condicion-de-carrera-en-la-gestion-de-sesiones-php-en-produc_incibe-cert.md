@@ -1,11 +1,11 @@
 ---
-titulo: "Condición de carrera en la gestión de sesiones PHP en productos de Cisco"
-slug: "condicion-de-carrera-en-la-gestion-de-sesiones-php-en-productos-de-cisco"
+titulo: "[Actualización 02/12/2026] Condición de carrera en la gestión de sesiones PHP en productos de Cisco"
+slug: "actualizacion-02-12-2026-condicion-de-carrera-en-la-gestion-de-sesiones-php-en-productos-de-cisco"
 tipo: aviso
 estado: publish
 autor: "INCIBE-CERT"
-fecha_publicacion: "2026-11-24 00:00:00"
-fecha_publicacion_iso: "2026-11-24T00:00:00+00:00"
+fecha_publicacion: "2026-12-02 00:00:00"
+fecha_publicacion_iso: "2026-12-02T00:00:00+00:00"
 categoria_especifica: alerta_temprana
 categorias: ["Avisos de seguridad"]
 etiquetas: ["Actualización", "Cisco", "Código arbitrario", "Comunicaciones y redes", "PHP", "RCE", "Vulnerabilidad", "Wireless"]
@@ -18,7 +18,7 @@ url_original: "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/condicio
 ---
 
 
-**INCIBE-CERT publicó el 24 de noviembre de 2026 el aviso INCIBE-2026-942 de importancia crítica (5 sobre 5).**
+**INCIBE-CERT publicó el 2 de diciembre de 2026 el aviso INCIBE-2026-942 de importancia crítica (5 sobre 5).**
 
 ## Recursos afectados
 

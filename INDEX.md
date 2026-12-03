@@ -1,12 +1,22 @@
 # Índice de alertas tempranas
 
-696 avisos, del más reciente al más antiguo.
+705 avisos, del más reciente al más antiguo.
 
 
 ## 2026
 
 | Fecha | Aviso | Importancia | Tipo |
 |---|---|---|---|
+| 2026-12-02 | [Múltiples vulnerabilidades en u-link VPN-Client de Weidmueller](2026-12-02_multiples-vulnerabilidades-en-u-link-vpn-client-de-weidmuell_incibe-cert-sci/2026-12-02_multiples-vulnerabilidades-en-u-link-vpn-client-de-weidmuell_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-12-02 | [Múltiples vulnerabilidades en productos de Phoenix Contact](2026-12-02_multiples-vulnerabilidades-en-productos-de-phoenix-contact_incibe-cert-sci/2026-12-02_multiples-vulnerabilidades-en-productos-de-phoenix-contact_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-12-02 | [Múltiples vulnerabilidades en productos de Innovar Healthcare](2026-12-02_multiples-vulnerabilidades-en-productos-de-innovar-healthcar_incibe-cert-sci/2026-12-02_multiples-vulnerabilidades-en-productos-de-innovar-healthcar_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-12-02 | [Múltiples vulnerabilidades en PowerISO de PowerISO Computing](2026-12-02_multiples-vulnerabilidades-en-poweriso-de-poweriso-computing_incibe-cert/2026-12-02_multiples-vulnerabilidades-en-poweriso-de-poweriso-computing_incibe-cert.md) | Alta | General |
+| 2026-12-02 | [Múltiples vulnerabilidades en Networking Central On-Premises de HPE](2026-12-02_multiples-vulnerabilidades-en-networking-central-on-premises_incibe-cert/2026-12-02_multiples-vulnerabilidades-en-networking-central-on-premises_incibe-cert.md) | Crítica | General |
+| 2026-12-02 | [Múltiples vulnerabilidades en DCMTK de OFFIS](2026-12-02_multiples-vulnerabilidades-en-dcmtk-de-offis_incibe-cert-sci/2026-12-02_multiples-vulnerabilidades-en-dcmtk-de-offis_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-12-02 | [Múltiples vulnerabilidades en AirLink OS de Semtech](2026-12-02_multiples-vulnerabilidades-en-airlink-os-de-semtech_incibe-cert-sci/2026-12-02_multiples-vulnerabilidades-en-airlink-os-de-semtech_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-12-02 | [Desbordamiento de búfer en AL1590 de ifm](2026-12-02_desbordamiento-de-bufer-en-al1590-de-ifm_incibe-cert-sci/2026-12-02_desbordamiento-de-bufer-en-al1590-de-ifm_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-12-02 | [Credenciales embebidas en los medidores SevenExcellence de METTLER TOLEDO](2026-12-02_credenciales-embebidas-en-los-medidores-sevenexcellence-de-m_incibe-cert-sci/2026-12-02_credenciales-embebidas-en-los-medidores-sevenexcellence-de-m_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-12-02 | [\[Actualización 02/12/2026\] Condición de carrera en la gestión de sesiones PHP en productos de Cisco](2026-11-24_condicion-de-carrera-en-la-gestion-de-sesiones-php-en-produc_incibe-cert/2026-11-24_condicion-de-carrera-en-la-gestion-de-sesiones-php-en-produc_incibe-cert.md) | Crítica | General |
 | 2026-12-01 | [Omisión de autenticación en phpMiniAdmin de Osalabs](2026-12-01_omision-de-autenticacion-en-phpminiadmin-de-osalabs_incibe-cert/2026-12-01_omision-de-autenticacion-en-phpminiadmin-de-osalabs_incibe-cert.md) | Crítica | General |
 | 2026-12-01 | [Múltiples vulnerabilidades en productos de CODESYS](2026-12-01_multiples-vulnerabilidades-en-productos-de-codesys_incibe-cert-sci/2026-12-01_multiples-vulnerabilidades-en-productos-de-codesys_incibe-cert-sci.md) | Crítica | SCI |
 | 2026-12-01 | [Desbordamiento de búfer en productos de HPE](2026-12-01_desbordamiento-de-bufer-en-productos-de-hpe_incibe-cert/2026-12-01_desbordamiento-de-bufer-en-productos-de-hpe_incibe-cert.md) | Crítica | General |
@@ -34,7 +44,6 @@
 | 2026-11-24 | [Múltiples vulnerabilidades en el portal de empleo de GlobalEduca](2026-11-24_multiples-vulnerabilidades-en-el-portal-de-empleo-de-globale_incibe-cert/2026-11-24_multiples-vulnerabilidades-en-el-portal-de-empleo-de-globale_incibe-cert.md) | Alta | General |
 | 2026-11-24 | [Inyección SQL en CabinPaq de Don Hierro](2026-11-24_inyeccion-sql-en-cabinpaq-de-don-hierro_incibe-cert/2026-11-24_inyeccion-sql-en-cabinpaq-de-don-hierro_incibe-cert.md) | Alta | General |
 | 2026-11-24 | [Falta de autenticación en cámaras industriales de ifm](2026-11-24_falta-de-autenticacion-en-camaras-industriales-de-ifm_incibe-cert-sci/2026-11-24_falta-de-autenticacion-en-camaras-industriales-de-ifm_incibe-cert-sci.md) | Crítica | SCI |
-| 2026-11-24 | [Condición de carrera en la gestión de sesiones PHP en productos de Cisco](2026-11-24_condicion-de-carrera-en-la-gestion-de-sesiones-php-en-produc_incibe-cert/2026-11-24_condicion-de-carrera-en-la-gestion-de-sesiones-php-en-produc_incibe-cert.md) | Crítica | General |
 | 2026-11-23 | [Uso de credenciales predeterminadas en controladores de refrigeración de Danfoss](2026-11-23_uso-de-credenciales-predeterminadas-en-controladores-de-refr_incibe-cert-sci/2026-11-23_uso-de-credenciales-predeterminadas-en-controladores-de-refr_incibe-cert-sci.md) | Crítica | SCI |
 | 2026-11-23 | [Múltiples vulnerabilidades en productos de Palo Alto Networks](2026-11-23_multiples-vulnerabilidades-en-productos-de-palo-alto-network_incibe-cert/2026-11-23_multiples-vulnerabilidades-en-productos-de-palo-alto-network_incibe-cert.md) | Crítica | General |
 | 2026-11-23 | [Múltiples vulnerabilidades en el núcleo de Linux](2026-11-23_multiples-vulnerabilidades-en-el-nucleo-de-linux_incibe-cert/2026-11-23_multiples-vulnerabilidades-en-el-nucleo-de-linux_incibe-cert.md) | Crítica | General |
