@@ -1,6 +1,6 @@
 # Índice de alertas tempranas
 
-714 avisos, del más reciente al más antiguo.
+715 avisos, del más reciente al más antiguo.
 
 
 ## 2026
@@ -10,6 +10,7 @@
 | 2026-12-04 | [Múltiples vulnerabilidades en productos de Mitel](2026-12-04_multiples-vulnerabilidades-en-productos-de-mitel_incibe-cert/2026-12-04_multiples-vulnerabilidades-en-productos-de-mitel_incibe-cert.md) | Crítica | General |
 | 2026-12-04 | [Múltiples vulnerabilidades en Central Management System de Synology](2026-12-04_multiples-vulnerabilidades-en-central-management-system-de-s_incibe-cert/2026-12-04_multiples-vulnerabilidades-en-central-management-system-de-s_incibe-cert.md) | Crítica | General |
 | 2026-12-04 | [Escritura fuera de límites en Hyprland de hyprwm](2026-12-04_escritura-fuera-de-limites-en-hyprland-de-hyprwm_incibe-cert/2026-12-04_escritura-fuera-de-limites-en-hyprland-de-hyprwm_incibe-cert.md) | Alta | General |
+| 2026-12-04 | [Desbordamiento de búfer en productos de B&R](2026-12-04_desbordamiento-de-bufer-en-productos-de-b-r_incibe-cert-sci/2026-12-04_desbordamiento-de-bufer-en-productos-de-b-r_incibe-cert-sci.md) | Crítica | SCI |
 | 2026-12-03 | [Múltiples vulnerabilidades en productos de MB connect line](2026-12-03_multiples-vulnerabilidades-en-productos-de-mb-connect-line_incibe-cert-sci/2026-12-03_multiples-vulnerabilidades-en-productos-de-mb-connect-line_incibe-cert-sci.md) | Crítica | SCI |
 | 2026-12-03 | [Múltiples vulnerabilidades en productos de Helmholz](2026-12-03_multiples-vulnerabilidades-en-productos-de-helmholz_incibe-cert-sci/2026-12-03_multiples-vulnerabilidades-en-productos-de-helmholz_incibe-cert-sci.md) | Crítica | SCI |
 | 2026-12-03 | [Múltiples vulnerabilidades en productos de ABB](2026-12-03_multiples-vulnerabilidades-en-productos-de-abb_incibe-cert-sci/2026-12-03_multiples-vulnerabilidades-en-productos-de-abb_incibe-cert-sci.md) | Crítica | SCI |
