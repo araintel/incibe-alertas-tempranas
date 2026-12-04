@@ -1,12 +1,18 @@
 # Índice de alertas tempranas
 
-705 avisos, del más reciente al más antiguo.
+711 avisos, del más reciente al más antiguo.
 
 
 ## 2026
 
 | Fecha | Aviso | Importancia | Tipo |
 |---|---|---|---|
+| 2026-12-03 | [Múltiples vulnerabilidades en productos de MB connect line](2026-12-03_multiples-vulnerabilidades-en-productos-de-mb-connect-line_incibe-cert-sci/2026-12-03_multiples-vulnerabilidades-en-productos-de-mb-connect-line_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-12-03 | [Múltiples vulnerabilidades en productos de Helmholz](2026-12-03_multiples-vulnerabilidades-en-productos-de-helmholz_incibe-cert-sci/2026-12-03_multiples-vulnerabilidades-en-productos-de-helmholz_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-12-03 | [Múltiples vulnerabilidades en productos de ABB](2026-12-03_multiples-vulnerabilidades-en-productos-de-abb_incibe-cert-sci/2026-12-03_multiples-vulnerabilidades-en-productos-de-abb_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-12-03 | [Múltiples vulnerabilidades en Endpoint Security de WatchGuard](2026-12-03_multiples-vulnerabilidades-en-endpoint-security-de-watchguar_incibe-cert/2026-12-03_multiples-vulnerabilidades-en-endpoint-security-de-watchguar_incibe-cert.md) | Crítica | General |
+| 2026-12-03 | [Múltiples vulnerabilidades de XSS en la aplicación web de GVET](2026-12-03_multiples-vulnerabilidades-de-xss-en-la-aplicacion-web-de-gv_incibe-cert/2026-12-03_multiples-vulnerabilidades-de-xss-en-la-aplicacion-web-de-gv_incibe-cert.md) | Media | General |
+| 2026-12-03 | [Cross-Site Scripting (XSS) almacenado en GoAnywhere MFT de Fortra](2026-12-03_cross-site-scripting-xss-almacenado-en-goanywhere-mft-de-for_incibe-cert/2026-12-03_cross-site-scripting-xss-almacenado-en-goanywhere-mft-de-for_incibe-cert.md) | Crítica | General |
 | 2026-12-02 | [Múltiples vulnerabilidades en u-link VPN-Client de Weidmueller](2026-12-02_multiples-vulnerabilidades-en-u-link-vpn-client-de-weidmuell_incibe-cert-sci/2026-12-02_multiples-vulnerabilidades-en-u-link-vpn-client-de-weidmuell_incibe-cert-sci.md) | Crítica | SCI |
 | 2026-12-02 | [Múltiples vulnerabilidades en productos de Phoenix Contact](2026-12-02_multiples-vulnerabilidades-en-productos-de-phoenix-contact_incibe-cert-sci/2026-12-02_multiples-vulnerabilidades-en-productos-de-phoenix-contact_incibe-cert-sci.md) | Crítica | SCI |
 | 2026-12-02 | [Múltiples vulnerabilidades en productos de Innovar Healthcare](2026-12-02_multiples-vulnerabilidades-en-productos-de-innovar-healthcar_incibe-cert-sci/2026-12-02_multiples-vulnerabilidades-en-productos-de-innovar-healthcar_incibe-cert-sci.md) | Crítica | SCI |
