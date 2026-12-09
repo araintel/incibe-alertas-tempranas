@@ -1,12 +1,29 @@
 # Índice de alertas tempranas
 
-715 avisos, del más reciente al más antiguo.
+731 avisos, del más reciente al más antiguo.
 
 
 ## 2026
 
 | Fecha | Aviso | Importancia | Tipo |
 |---|---|---|---|
+| 2026-12-09 | [Uso de memoria liberada en productos de WAGO](2026-12-09_uso-de-memoria-liberada-en-productos-de-wago_incibe-cert-sci/2026-12-09_uso-de-memoria-liberada-en-productos-de-wago_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-12-09 | [Omisión de autenticación en TeamCity On-Premises de JetBrains](2026-12-09_omision-de-autenticacion-en-teamcity-on-premises-de-jetbrain_incibe-cert/2026-12-09_omision-de-autenticacion-en-teamcity-on-premises-de-jetbrain_incibe-cert.md) | Crítica | General |
+| 2026-12-09 | [Múltiples vulnerabilidades en WhatsUp Gold de Progress](2026-12-09_multiples-vulnerabilidades-en-whatsup-gold-de-progress_incibe-cert/2026-12-09_multiples-vulnerabilidades-en-whatsup-gold-de-progress_incibe-cert.md) | Crítica | General |
+| 2026-12-09 | [Múltiples vulnerabilidades en productos de Wiesemann & Theis](2026-12-09_multiples-vulnerabilidades-en-productos-de-wiesemann-theis_incibe-cert-sci/2026-12-09_multiples-vulnerabilidades-en-productos-de-wiesemann-theis_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-12-09 | [Múltiples vulnerabilidades en productos de WatchGuard](2026-12-09_multiples-vulnerabilidades-en-productos-de-watchguard_incibe-cert/2026-12-09_multiples-vulnerabilidades-en-productos-de-watchguard_incibe-cert.md) | Crítica | General |
+| 2026-12-09 | [Múltiples vulnerabilidades en productos de Siemens](2026-12-09_multiples-vulnerabilidades-en-productos-de-siemens_incibe-cert/2026-12-09_multiples-vulnerabilidades-en-productos-de-siemens_incibe-cert.md) | Crítica | General |
+| 2026-12-09 | [Múltiples vulnerabilidades en productos de Schneider Electric](2026-12-09_multiples-vulnerabilidades-en-productos-de-schneider-electri_incibe-cert-sci/2026-12-09_multiples-vulnerabilidades-en-productos-de-schneider-electri_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-12-09 | [Múltiples vulnerabilidades en productos de SAP](2026-12-09_multiples-vulnerabilidades-en-productos-de-sap_incibe-cert/2026-12-09_multiples-vulnerabilidades-en-productos-de-sap_incibe-cert.md) | Crítica | General |
+| 2026-12-09 | [Múltiples vulnerabilidades en productos de Microsoft](2026-12-09_multiples-vulnerabilidades-en-productos-de-microsoft_incibe-cert/2026-12-09_multiples-vulnerabilidades-en-productos-de-microsoft_incibe-cert.md) | Crítica | General |
+| 2026-12-09 | [Múltiples vulnerabilidades en productos de METZ CONNECT](2026-12-09_multiples-vulnerabilidades-en-productos-de-metz-connect_incibe-cert-sci/2026-12-09_multiples-vulnerabilidades-en-productos-de-metz-connect_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-12-09 | [Múltiples vulnerabilidades en productos de MediaTek](2026-12-09_multiples-vulnerabilidades-en-productos-de-mediatek_incibe-cert/2026-12-09_multiples-vulnerabilidades-en-productos-de-mediatek_incibe-cert.md) | Crítica | General |
+| 2026-12-09 | [Múltiples vulnerabilidades en productos de Ivanti](2026-12-09_multiples-vulnerabilidades-en-productos-de-ivanti_incibe-cert/2026-12-09_multiples-vulnerabilidades-en-productos-de-ivanti_incibe-cert.md) | Crítica | General |
+| 2026-12-09 | [Múltiples vulnerabilidades en productos de HPE](2026-12-09_multiples-vulnerabilidades-en-productos-de-hpe_incibe-cert/2026-12-09_multiples-vulnerabilidades-en-productos-de-hpe_incibe-cert.md) | Crítica | General |
+| 2026-12-09 | [Múltiples vulnerabilidades en HEOS de Harman](2026-12-09_multiples-vulnerabilidades-en-heos-de-harman_incibe-cert-sci/2026-12-09_multiples-vulnerabilidades-en-heos-de-harman_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-12-09 | [Inyección SQL ciega basada en tiempo en Koha](2026-12-09_inyeccion-sql-ciega-basada-en-tiempo-en-koha_incibe-cert/2026-12-09_inyeccion-sql-ciega-basada-en-tiempo-en-koha_incibe-cert.md) | Alta | General |
+| 2026-12-09 | [Boletín de seguridad de Android: diciembre 2026](2026-12-09_boletin-de-seguridad-de-android-diciembre-2026_incibe-cert/2026-12-09_boletin-de-seguridad-de-android-diciembre-2026_incibe-cert.md) | Crítica | General |
+| 2026-12-09 | [\[Actualización 09/12/2026\] Uso de memoria liberada en ctrlX OS de Bosch](2026-11-25_uso-de-memoria-liberada-en-ctrlx-os-de-bosch_incibe-cert-sci/2026-11-25_uso-de-memoria-liberada-en-ctrlx-os-de-bosch_incibe-cert-sci.md) | Crítica | SCI |
 | 2026-12-04 | [Múltiples vulnerabilidades en productos de Mitel](2026-12-04_multiples-vulnerabilidades-en-productos-de-mitel_incibe-cert/2026-12-04_multiples-vulnerabilidades-en-productos-de-mitel_incibe-cert.md) | Crítica | General |
 | 2026-12-04 | [Múltiples vulnerabilidades en Central Management System de Synology](2026-12-04_multiples-vulnerabilidades-en-central-management-system-de-s_incibe-cert/2026-12-04_multiples-vulnerabilidades-en-central-management-system-de-s_incibe-cert.md) | Crítica | General |
 | 2026-12-04 | [Escritura fuera de límites en Hyprland de hyprwm](2026-12-04_escritura-fuera-de-limites-en-hyprland-de-hyprwm_incibe-cert/2026-12-04_escritura-fuera-de-limites-en-hyprland-de-hyprwm_incibe-cert.md) | Alta | General |
@@ -45,7 +62,6 @@
 | 2026-11-26 | [Desbordamiento de búfer en controladores AK-SM 8xxA de Danfoss](2026-11-26_desbordamiento-de-bufer-en-controladores-ak-sm-8xxa-de-danfo_incibe-cert-sci/2026-11-26_desbordamiento-de-bufer-en-controladores-ak-sm-8xxa-de-danfo_incibe-cert-sci.md) | Crítica | SCI |
 | 2026-11-26 | [Cross-Site Scripting almacenado en JobRouter Premium de JobRouter](2026-11-26_cross-site-scripting-almacenado-en-jobrouter-premium-de-jobr_incibe-cert/2026-11-26_cross-site-scripting-almacenado-en-jobrouter-premium-de-jobr_incibe-cert.md) | Media | General |
 | 2026-11-26 | [\[Actualización 26/11/2026\] Múltiples vulnerabilidades en Serv-U de SolarWinds](2026-11-25_multiples-vulnerabilidades-en-serv-u-de-solarwinds_incibe-cert/2026-11-25_multiples-vulnerabilidades-en-serv-u-de-solarwinds_incibe-cert.md) | Crítica | General |
-| 2026-11-25 | [Uso de memoria liberada en ctrlX OS de Bosch](2026-11-25_uso-de-memoria-liberada-en-ctrlx-os-de-bosch_incibe-cert-sci/2026-11-25_uso-de-memoria-liberada-en-ctrlx-os-de-bosch_incibe-cert-sci.md) | Crítica | SCI |
 | 2026-11-25 | [Múltiples vulnerabilidades en productos de Broadcom](2026-11-25_multiples-vulnerabilidades-en-productos-de-broadcom_incibe-cert/2026-11-25_multiples-vulnerabilidades-en-productos-de-broadcom_incibe-cert.md) | Crítica | General |
 | 2026-11-25 | [Múltiples vulnerabilidades en la plataforma web de Vorecol](2026-11-25_multiples-vulnerabilidades-en-la-plataforma-web-de-vorecol_incibe-cert/2026-11-25_multiples-vulnerabilidades-en-la-plataforma-web-de-vorecol_incibe-cert.md) | Alta | General |
 | 2026-11-25 | [Desbordamiento de memoria en productos de Schneider Electric](2026-11-25_desbordamiento-de-memoria-en-productos-de-schneider-electric_incibe-cert-sci/2026-11-25_desbordamiento-de-memoria-en-productos-de-schneider-electric_incibe-cert-sci.md) | Crítica | SCI |

@@ -1,11 +1,11 @@
 ---
-titulo: "Uso de memoria liberada en ctrlX OS de Bosch"
-slug: "uso-de-memoria-liberada-en-ctrlx-os-de-bosch"
+titulo: "[Actualización 09/12/2026] Uso de memoria liberada en ctrlX OS de Bosch"
+slug: "actualizacion-09-12-2026-uso-de-memoria-liberada-en-ctrlx-os-de-bosch"
 tipo: aviso_sci
 estado: publish
 autor: "INCIBE-CERT"
-fecha_publicacion: "2026-11-25 00:00:00"
-fecha_publicacion_iso: "2026-11-25T00:00:00+00:00"
+fecha_publicacion: "2026-12-09 00:00:00"
+fecha_publicacion_iso: "2026-12-09T00:00:00+00:00"
 categoria_especifica: alerta_temprana
 categorias: ["Avisos SCI"]
 etiquetas: ["Actualización", "Código arbitrario", "Comunicaciones y redes", "Denegación de servicio - DoS - DDoS", "Linux", "RCE", "Sistemas de control industrial", "Vulnerabilidad"]
@@ -18,7 +18,7 @@ url_original: "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/uso-
 ---
 
 
-**INCIBE-CERT publicó el 25 de noviembre de 2026 el aviso INCIBE-2026-946 de importancia crítica (5 sobre 5).**
+**INCIBE-CERT publicó el 9 de diciembre de 2026 el aviso INCIBE-2026-946 de importancia crítica (5 sobre 5).**
 
 ## Recursos afectados
 
