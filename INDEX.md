@@ -1,12 +1,13 @@
 # Índice de alertas tempranas
 
-731 avisos, del más reciente al más antiguo.
+732 avisos, del más reciente al más antiguo.
 
 
 ## 2026
 
 | Fecha | Aviso | Importancia | Tipo |
 |---|---|---|---|
+| 2026-12-10 | [Validación incorrecta de certificados X.509 en Mbed TLS](2026-12-10_validacion-incorrecta-de-certificados-x-509-en-mbed-tls_incibe-cert/2026-12-10_validacion-incorrecta-de-certificados-x-509-en-mbed-tls_incibe-cert.md) | Crítica | General |
 | 2026-12-09 | [Uso de memoria liberada en productos de WAGO](2026-12-09_uso-de-memoria-liberada-en-productos-de-wago_incibe-cert-sci/2026-12-09_uso-de-memoria-liberada-en-productos-de-wago_incibe-cert-sci.md) | Crítica | SCI |
 | 2026-12-09 | [Omisión de autenticación en TeamCity On-Premises de JetBrains](2026-12-09_omision-de-autenticacion-en-teamcity-on-premises-de-jetbrain_incibe-cert/2026-12-09_omision-de-autenticacion-en-teamcity-on-premises-de-jetbrain_incibe-cert.md) | Crítica | General |
 | 2026-12-09 | [Múltiples vulnerabilidades en WhatsUp Gold de Progress](2026-12-09_multiples-vulnerabilidades-en-whatsup-gold-de-progress_incibe-cert/2026-12-09_multiples-vulnerabilidades-en-whatsup-gold-de-progress_incibe-cert.md) | Crítica | General |
@@ -15,7 +16,7 @@
 | 2026-12-09 | [Múltiples vulnerabilidades en productos de Siemens](2026-12-09_multiples-vulnerabilidades-en-productos-de-siemens_incibe-cert/2026-12-09_multiples-vulnerabilidades-en-productos-de-siemens_incibe-cert.md) | Crítica | General |
 | 2026-12-09 | [Múltiples vulnerabilidades en productos de Schneider Electric](2026-12-09_multiples-vulnerabilidades-en-productos-de-schneider-electri_incibe-cert-sci/2026-12-09_multiples-vulnerabilidades-en-productos-de-schneider-electri_incibe-cert-sci.md) | Crítica | SCI |
 | 2026-12-09 | [Múltiples vulnerabilidades en productos de SAP](2026-12-09_multiples-vulnerabilidades-en-productos-de-sap_incibe-cert/2026-12-09_multiples-vulnerabilidades-en-productos-de-sap_incibe-cert.md) | Crítica | General |
-| 2026-12-09 | [Múltiples vulnerabilidades en productos de Microsoft](2026-12-09_multiples-vulnerabilidades-en-productos-de-microsoft_incibe-cert/2026-12-09_multiples-vulnerabilidades-en-productos-de-microsoft_incibe-cert.md) | Crítica | General |
+| 2026-12-09 | [Boletín de seguridad de Microsoft de diciembre de 2026](2026-12-09_multiples-vulnerabilidades-en-productos-de-microsoft_incibe-cert/2026-12-09_multiples-vulnerabilidades-en-productos-de-microsoft_incibe-cert.md) | Crítica | General |
 | 2026-12-09 | [Múltiples vulnerabilidades en productos de METZ CONNECT](2026-12-09_multiples-vulnerabilidades-en-productos-de-metz-connect_incibe-cert-sci/2026-12-09_multiples-vulnerabilidades-en-productos-de-metz-connect_incibe-cert-sci.md) | Crítica | SCI |
 | 2026-12-09 | [Múltiples vulnerabilidades en productos de MediaTek](2026-12-09_multiples-vulnerabilidades-en-productos-de-mediatek_incibe-cert/2026-12-09_multiples-vulnerabilidades-en-productos-de-mediatek_incibe-cert.md) | Crítica | General |
 | 2026-12-09 | [Múltiples vulnerabilidades en productos de Ivanti](2026-12-09_multiples-vulnerabilidades-en-productos-de-ivanti_incibe-cert/2026-12-09_multiples-vulnerabilidades-en-productos-de-ivanti_incibe-cert.md) | Crítica | General |

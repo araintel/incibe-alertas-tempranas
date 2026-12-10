@@ -1,6 +1,6 @@
 ---
-titulo: "Múltiples vulnerabilidades en productos de Microsoft"
-slug: "multiples-vulnerabilidades-en-productos-de-microsoft"
+titulo: "Boletín de seguridad de Microsoft de diciembre de 2026"
+slug: "boletin-de-seguridad-de-microsoft-de-diciembre-de-2026"
 tipo: aviso
 estado: publish
 autor: "INCIBE-CERT"
@@ -52,7 +52,7 @@ Para cada producto restante, seleccionar la versión en la guía de Microsoft, a
 |---|---|---|---|
 | [CVE-2026-139934](https://www.cve.org/CVERecord?id=CVE-2026-139934) | Crítica | Sí | MICROSOFT |
 | [CVE-2026-145693](https://www.cve.org/CVERecord?id=CVE-2026-145693) | Crítica | Sí | MICROSOFT |
-| [CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748) | Crítica | No | MICROSOFT |
+| [CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748) | Crítica | Sí | MICROSOFT |
 | [CVE-2026-109470](https://www.cve.org/CVERecord?id=CVE-2026-109470) | Crítica | No | MICROSOFT |
 | [CVE-2026-118158](https://www.cve.org/CVERecord?id=CVE-2026-118158) | Crítica | No | MICROSOFT |
 | [CVE-2026-132575](https://www.cve.org/CVERecord?id=CVE-2026-132575) | Crítica | No | MICROSOFT |
