@@ -1,12 +1,19 @@
 # Índice de alertas tempranas
 
-737 avisos, del más reciente al más antiguo.
+744 avisos, del más reciente al más antiguo.
 
 
 ## 2026
 
 | Fecha | Aviso | Importancia | Tipo |
 |---|---|---|---|
+| 2026-12-11 | [Resolución incorrecta de rutas equivalentes en Internet Information Services de Microsoft](2026-12-11_resolucion-incorrecta-de-rutas-equivalentes-en-internet-info_incibe-cert/2026-12-11_resolucion-incorrecta-de-rutas-equivalentes-en-internet-info_incibe-cert.md) | Crítica | General |
+| 2026-12-11 | [Múltiples vulnerabilidades en Web Help Desk de SolarWinds](2026-12-11_multiples-vulnerabilidades-en-web-help-desk-de-solarwinds_incibe-cert/2026-12-11_multiples-vulnerabilidades-en-web-help-desk-de-solarwinds_incibe-cert.md) | Crítica | General |
+| 2026-12-11 | [Múltiples vulnerabilidades en SureLine de Sunhillo](2026-12-11_multiples-vulnerabilidades-en-sureline-de-sunhillo_incibe-cert-sci/2026-12-11_multiples-vulnerabilidades-en-sureline-de-sunhillo_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-12-11 | [Múltiples vulnerabilidades en SkyView HDX EFIS de Dynon](2026-12-11_multiples-vulnerabilidades-en-skyview-hdx-efis-de-dynon_incibe-cert-sci/2026-12-11_multiples-vulnerabilidades-en-skyview-hdx-efis-de-dynon_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-12-11 | [Múltiples vulnerabilidades en productos de Janitza](2026-12-11_multiples-vulnerabilidades-en-productos-de-janitza_incibe-cert-sci/2026-12-11_multiples-vulnerabilidades-en-productos-de-janitza_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-12-11 | [Múltiples vulnerabilidades en PowerPanel Business Edition de CyberPower](2026-12-11_multiples-vulnerabilidades-en-powerpanel-business-edition-de_incibe-cert-sci/2026-12-11_multiples-vulnerabilidades-en-powerpanel-business-edition-de_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-12-11 | [Múltiples vulnerabilidades en Logger1000A de Sungrow](2026-12-11_multiples-vulnerabilidades-en-logger1000a-de-sungrow_incibe-cert-sci/2026-12-11_multiples-vulnerabilidades-en-logger1000a-de-sungrow_incibe-cert-sci.md) | Crítica | SCI |
 | 2026-12-10 | [Validación incorrecta de certificados X.509 en Mbed TLS](2026-12-10_validacion-incorrecta-de-certificados-x-509-en-mbed-tls_incibe-cert/2026-12-10_validacion-incorrecta-de-certificados-x-509-en-mbed-tls_incibe-cert.md) | Crítica | General |
 | 2026-12-10 | [Múltiples vulnerabilidades en productos de Fortinet](2026-12-10_multiples-vulnerabilidades-en-productos-de-fortinet_incibe-cert/2026-12-10_multiples-vulnerabilidades-en-productos-de-fortinet_incibe-cert.md) | Crítica | General |
 | 2026-12-10 | [Múltiples vulnerabilidades en HikCentral Professional de Hikvision](2026-12-10_multiples-vulnerabilidades-en-hikcentral-professional-de-hik_incibe-cert-sci/2026-12-10_multiples-vulnerabilidades-en-hikcentral-professional-de-hik_incibe-cert-sci.md) | Crítica | SCI |
