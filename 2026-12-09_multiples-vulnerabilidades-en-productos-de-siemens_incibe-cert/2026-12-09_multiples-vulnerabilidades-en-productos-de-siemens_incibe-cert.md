@@ -1,6 +1,6 @@
 ---
-titulo: "Múltiples vulnerabilidades en productos de Siemens"
-slug: "multiples-vulnerabilidades-en-productos-de-siemens"
+titulo: "Boletín de seguridad de Siemens: diciembre de 2026"
+slug: "boletin-de-seguridad-de-siemens-diciembre-de-2026"
 tipo: aviso
 estado: publish
 autor: "INCIBE-CERT"

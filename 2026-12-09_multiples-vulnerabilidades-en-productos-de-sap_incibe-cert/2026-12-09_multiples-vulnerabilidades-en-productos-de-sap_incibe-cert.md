@@ -1,6 +1,6 @@
 ---
-titulo: "Múltiples vulnerabilidades en productos de SAP"
-slug: "multiples-vulnerabilidades-en-productos-de-sap"
+titulo: "Boletín de seguridad de SAP: diciembre de 2026"
+slug: "boletin-de-seguridad-de-sap-diciembre-de-2026"
 tipo: aviso
 estado: publish
 autor: "INCIBE-CERT"

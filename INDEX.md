@@ -1,6 +1,6 @@
 # Índice de alertas tempranas
 
-732 avisos, del más reciente al más antiguo.
+737 avisos, del más reciente al más antiguo.
 
 
 ## 2026
@@ -8,14 +8,19 @@
 | Fecha | Aviso | Importancia | Tipo |
 |---|---|---|---|
 | 2026-12-10 | [Validación incorrecta de certificados X.509 en Mbed TLS](2026-12-10_validacion-incorrecta-de-certificados-x-509-en-mbed-tls_incibe-cert/2026-12-10_validacion-incorrecta-de-certificados-x-509-en-mbed-tls_incibe-cert.md) | Crítica | General |
+| 2026-12-10 | [Múltiples vulnerabilidades en productos de Fortinet](2026-12-10_multiples-vulnerabilidades-en-productos-de-fortinet_incibe-cert/2026-12-10_multiples-vulnerabilidades-en-productos-de-fortinet_incibe-cert.md) | Crítica | General |
+| 2026-12-10 | [Múltiples vulnerabilidades en HikCentral Professional de Hikvision](2026-12-10_multiples-vulnerabilidades-en-hikcentral-professional-de-hik_incibe-cert-sci/2026-12-10_multiples-vulnerabilidades-en-hikcentral-professional-de-hik_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-12-10 | [Inyección de código en Secure Email Gateway de Cisco](2026-12-10_inyeccion-de-codigo-en-secure-email-gateway-de-cisco_incibe-cert/2026-12-10_inyeccion-de-codigo-en-secure-email-gateway-de-cisco_incibe-cert.md) | Media | General |
+| 2026-12-10 | [Inyección de código en BIG-IP APM de F5](2026-12-10_inyeccion-de-codigo-en-big-ip-apm-de-f5_incibe-cert/2026-12-10_inyeccion-de-codigo-en-big-ip-apm-de-f5_incibe-cert.md) | Crítica | General |
+| 2026-12-10 | [Boletín de seguridad de Atlassian: diciembre de 2026](2026-12-10_boletin-de-seguridad-de-atlassian-diciembre-de-2026_incibe-cert/2026-12-10_boletin-de-seguridad-de-atlassian-diciembre-de-2026_incibe-cert.md) | Crítica | General |
 | 2026-12-09 | [Uso de memoria liberada en productos de WAGO](2026-12-09_uso-de-memoria-liberada-en-productos-de-wago_incibe-cert-sci/2026-12-09_uso-de-memoria-liberada-en-productos-de-wago_incibe-cert-sci.md) | Crítica | SCI |
 | 2026-12-09 | [Omisión de autenticación en TeamCity On-Premises de JetBrains](2026-12-09_omision-de-autenticacion-en-teamcity-on-premises-de-jetbrain_incibe-cert/2026-12-09_omision-de-autenticacion-en-teamcity-on-premises-de-jetbrain_incibe-cert.md) | Crítica | General |
 | 2026-12-09 | [Múltiples vulnerabilidades en WhatsUp Gold de Progress](2026-12-09_multiples-vulnerabilidades-en-whatsup-gold-de-progress_incibe-cert/2026-12-09_multiples-vulnerabilidades-en-whatsup-gold-de-progress_incibe-cert.md) | Crítica | General |
 | 2026-12-09 | [Múltiples vulnerabilidades en productos de Wiesemann & Theis](2026-12-09_multiples-vulnerabilidades-en-productos-de-wiesemann-theis_incibe-cert-sci/2026-12-09_multiples-vulnerabilidades-en-productos-de-wiesemann-theis_incibe-cert-sci.md) | Crítica | SCI |
 | 2026-12-09 | [Múltiples vulnerabilidades en productos de WatchGuard](2026-12-09_multiples-vulnerabilidades-en-productos-de-watchguard_incibe-cert/2026-12-09_multiples-vulnerabilidades-en-productos-de-watchguard_incibe-cert.md) | Crítica | General |
-| 2026-12-09 | [Múltiples vulnerabilidades en productos de Siemens](2026-12-09_multiples-vulnerabilidades-en-productos-de-siemens_incibe-cert/2026-12-09_multiples-vulnerabilidades-en-productos-de-siemens_incibe-cert.md) | Crítica | General |
+| 2026-12-09 | [Boletín de seguridad de Siemens: diciembre de 2026](2026-12-09_multiples-vulnerabilidades-en-productos-de-siemens_incibe-cert/2026-12-09_multiples-vulnerabilidades-en-productos-de-siemens_incibe-cert.md) | Crítica | General |
 | 2026-12-09 | [Múltiples vulnerabilidades en productos de Schneider Electric](2026-12-09_multiples-vulnerabilidades-en-productos-de-schneider-electri_incibe-cert-sci/2026-12-09_multiples-vulnerabilidades-en-productos-de-schneider-electri_incibe-cert-sci.md) | Crítica | SCI |
-| 2026-12-09 | [Múltiples vulnerabilidades en productos de SAP](2026-12-09_multiples-vulnerabilidades-en-productos-de-sap_incibe-cert/2026-12-09_multiples-vulnerabilidades-en-productos-de-sap_incibe-cert.md) | Crítica | General |
+| 2026-12-09 | [Boletín de seguridad de SAP: diciembre de 2026](2026-12-09_multiples-vulnerabilidades-en-productos-de-sap_incibe-cert/2026-12-09_multiples-vulnerabilidades-en-productos-de-sap_incibe-cert.md) | Crítica | General |
 | 2026-12-09 | [Boletín de seguridad de Microsoft de diciembre de 2026](2026-12-09_multiples-vulnerabilidades-en-productos-de-microsoft_incibe-cert/2026-12-09_multiples-vulnerabilidades-en-productos-de-microsoft_incibe-cert.md) | Crítica | General |
 | 2026-12-09 | [Múltiples vulnerabilidades en productos de METZ CONNECT](2026-12-09_multiples-vulnerabilidades-en-productos-de-metz-connect_incibe-cert-sci/2026-12-09_multiples-vulnerabilidades-en-productos-de-metz-connect_incibe-cert-sci.md) | Crítica | SCI |
 | 2026-12-09 | [Múltiples vulnerabilidades en productos de MediaTek](2026-12-09_multiples-vulnerabilidades-en-productos-de-mediatek_incibe-cert/2026-12-09_multiples-vulnerabilidades-en-productos-de-mediatek_incibe-cert.md) | Crítica | General |
