@@ -1,11 +1,11 @@
 ---
-titulo: "Boletín de seguridad de Microsoft de diciembre de 2026"
-slug: "boletin-de-seguridad-de-microsoft-de-diciembre-de-2026"
+titulo: "[Actualización 14/12/2026] Boletín de seguridad de Microsoft de diciembre de 2026"
+slug: "actualizacion-14-12-2026-boletin-de-seguridad-de-microsoft-de-diciembre-de-2026"
 tipo: aviso
 estado: publish
 autor: "INCIBE-CERT"
-fecha_publicacion: "2026-12-09 00:00:00"
-fecha_publicacion_iso: "2026-12-09T00:00:00+00:00"
+fecha_publicacion: "2026-12-14 00:00:00"
+fecha_publicacion_iso: "2026-12-14T00:00:00+00:00"
 categoria_especifica: alerta_temprana
 categorias: ["Avisos de seguridad"]
 etiquetas: ["Actualización", "Autenticación", "Código arbitrario", "Correo electrónico", "Escalada de privilegios", "Explotación", "Microsoft", "RCE", "Suplantación", "Vulnerabilidad", "Windows", "XSS"]
@@ -18,7 +18,7 @@ url_original: "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiple
 ---
 
 
-**INCIBE-CERT publicó el 9 de diciembre de 2026 el aviso INCIBE-2026-992 de importancia crítica (5 sobre 5).**
+**INCIBE-CERT publicó el 14 de diciembre de 2026 el aviso INCIBE-2026-992 de importancia crítica (5 sobre 5).**
 
 ## Recursos afectados
 
