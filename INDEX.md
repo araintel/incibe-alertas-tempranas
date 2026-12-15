@@ -1,12 +1,24 @@
 # Índice de alertas tempranas
 
-744 avisos, del más reciente al más antiguo.
+755 avisos, del más reciente al más antiguo.
 
 
 ## 2026
 
 | Fecha | Aviso | Importancia | Tipo |
 |---|---|---|---|
+| 2026-12-15 | [Múltiples vulnerabilidades en productos de Siemens](2026-12-15_multiples-vulnerabilidades-en-productos-de-siemens_incibe-cert-sci/2026-12-15_multiples-vulnerabilidades-en-productos-de-siemens_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-12-15 | [Múltiples vulnerabilidades en Clibo Manager de Quantico Web](2026-12-15_multiples-vulnerabilidades-en-clibo-manager-de-quantico-web_incibe-cert/2026-12-15_multiples-vulnerabilidades-en-clibo-manager-de-quantico-web_incibe-cert.md) | Alta | General |
+| 2026-12-15 | [Evasión de autenticación en GX Works3 de Mitsubishi Electric](2026-12-15_evasion-de-autenticacion-en-gx-works3-de-mitsubishi-electric_incibe-cert-sci/2026-12-15_evasion-de-autenticacion-en-gx-works3-de-mitsubishi-electric_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-12-15 | [Divulgación de información confidencial en la API de Kubysoft](2026-12-15_divulgacion-de-informacion-confidencial-en-la-api-de-kubysof_incibe-cert/2026-12-15_divulgacion-de-informacion-confidencial-en-la-api-de-kubysof_incibe-cert.md) | Alta | General |
+| 2026-12-15 | [\[Actualización 15/12/2026\] Múltiples vulnerabilidades en productos de Fortinet](2026-12-10_multiples-vulnerabilidades-en-productos-de-fortinet_incibe-cert/2026-12-10_multiples-vulnerabilidades-en-productos-de-fortinet_incibe-cert.md) | Crítica | General |
+| 2026-12-14 | [Múltiples vulnerabilidades en Sage CRM](2026-12-14_multiples-vulnerabilidades-en-sage-crm_incibe-cert/2026-12-14_multiples-vulnerabilidades-en-sage-crm_incibe-cert.md) | Crítica | General |
+| 2026-12-14 | [Múltiples vulnerabilidades en NetScaler Console de Citrix](2026-12-14_multiples-vulnerabilidades-en-netscaler-console-de-citrix_incibe-cert/2026-12-14_multiples-vulnerabilidades-en-netscaler-console-de-citrix_incibe-cert.md) | Crítica | General |
+| 2026-12-14 | [Múltiples vulnerabilidades en el módulo de NACEX para PrestaShop](2026-12-14_multiples-vulnerabilidades-en-el-modulo-de-nacex-para-presta_incibe-cert/2026-12-14_multiples-vulnerabilidades-en-el-modulo-de-nacex-para-presta_incibe-cert.md) | Crítica | General |
+| 2026-12-14 | [Múltiples vulnerabilidades en Blackboard Learn (Ultra) de Anthology Inc.](2026-12-14_multiples-vulnerabilidades-en-blackboard-learn-ultra-de-anth_incibe-cert/2026-12-14_multiples-vulnerabilidades-en-blackboard-learn-ultra-de-anth_incibe-cert.md) | Alta | General |
+| 2026-12-14 | [Inyección de código en Vault de Autodesk](2026-12-14_inyeccion-de-codigo-en-vault-de-autodesk_incibe-cert/2026-12-14_inyeccion-de-codigo-en-vault-de-autodesk_incibe-cert.md) | Crítica | General |
+| 2026-12-14 | [\[Actualización 15/12/2026\] Inyección de código en FactoryTalk Services Platform de Rockwell Automation](2026-12-14_inyeccion-de-codigo-en-factorytalk-services-platform-de-rock_incibe-cert-sci/2026-12-14_inyeccion-de-codigo-en-factorytalk-services-platform-de-rock_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-12-14 | [Desbordamiento de búfer en productos de HPE](2026-12-14_desbordamiento-de-bufer-en-productos-de-hpe_incibe-cert/2026-12-14_desbordamiento-de-bufer-en-productos-de-hpe_incibe-cert.md) | Crítica | General |
 | 2026-12-14 | [\[Actualización 14/12/2026\] Boletín de seguridad de Microsoft de diciembre de 2026](2026-12-09_multiples-vulnerabilidades-en-productos-de-microsoft_incibe-cert/2026-12-09_multiples-vulnerabilidades-en-productos-de-microsoft_incibe-cert.md) | Crítica | General |
 | 2026-12-11 | [Resolución incorrecta de rutas equivalentes en Internet Information Services de Microsoft](2026-12-11_resolucion-incorrecta-de-rutas-equivalentes-en-internet-info_incibe-cert/2026-12-11_resolucion-incorrecta-de-rutas-equivalentes-en-internet-info_incibe-cert.md) | Crítica | General |
 | 2026-12-11 | [Múltiples vulnerabilidades en Web Help Desk de SolarWinds](2026-12-11_multiples-vulnerabilidades-en-web-help-desk-de-solarwinds_incibe-cert/2026-12-11_multiples-vulnerabilidades-en-web-help-desk-de-solarwinds_incibe-cert.md) | Crítica | General |
@@ -16,7 +28,6 @@
 | 2026-12-11 | [Múltiples vulnerabilidades en PowerPanel Business Edition de CyberPower](2026-12-11_multiples-vulnerabilidades-en-powerpanel-business-edition-de_incibe-cert-sci/2026-12-11_multiples-vulnerabilidades-en-powerpanel-business-edition-de_incibe-cert-sci.md) | Crítica | SCI |
 | 2026-12-11 | [Múltiples vulnerabilidades en Logger1000A de Sungrow](2026-12-11_multiples-vulnerabilidades-en-logger1000a-de-sungrow_incibe-cert-sci/2026-12-11_multiples-vulnerabilidades-en-logger1000a-de-sungrow_incibe-cert-sci.md) | Crítica | SCI |
 | 2026-12-10 | [Validación incorrecta de certificados X.509 en Mbed TLS](2026-12-10_validacion-incorrecta-de-certificados-x-509-en-mbed-tls_incibe-cert/2026-12-10_validacion-incorrecta-de-certificados-x-509-en-mbed-tls_incibe-cert.md) | Crítica | General |
-| 2026-12-10 | [Múltiples vulnerabilidades en productos de Fortinet](2026-12-10_multiples-vulnerabilidades-en-productos-de-fortinet_incibe-cert/2026-12-10_multiples-vulnerabilidades-en-productos-de-fortinet_incibe-cert.md) | Crítica | General |
 | 2026-12-10 | [Múltiples vulnerabilidades en HikCentral Professional de Hikvision](2026-12-10_multiples-vulnerabilidades-en-hikcentral-professional-de-hik_incibe-cert-sci/2026-12-10_multiples-vulnerabilidades-en-hikcentral-professional-de-hik_incibe-cert-sci.md) | Crítica | SCI |
 | 2026-12-10 | [Inyección de código en Secure Email Gateway de Cisco](2026-12-10_inyeccion-de-codigo-en-secure-email-gateway-de-cisco_incibe-cert/2026-12-10_inyeccion-de-codigo-en-secure-email-gateway-de-cisco_incibe-cert.md) | Media | General |
 | 2026-12-10 | [Inyección de código en BIG-IP APM de F5](2026-12-10_inyeccion-de-codigo-en-big-ip-apm-de-f5_incibe-cert/2026-12-10_inyeccion-de-codigo-en-big-ip-apm-de-f5_incibe-cert.md) | Crítica | General |

@@ -1,11 +1,11 @@
 ---
-titulo: "Múltiples vulnerabilidades en productos de Fortinet"
-slug: "multiples-vulnerabilidades-en-productos-de-fortinet"
+titulo: "[Actualización 15/12/2026] Múltiples vulnerabilidades en productos de Fortinet"
+slug: "actualizacion-15-12-2026-multiples-vulnerabilidades-en-productos-de-fortinet"
 tipo: aviso
 estado: publish
 autor: "INCIBE-CERT"
-fecha_publicacion: "2026-12-10 00:00:00"
-fecha_publicacion_iso: "2026-12-10T00:00:00+00:00"
+fecha_publicacion: "2026-12-15 00:00:00"
+fecha_publicacion_iso: "2026-12-15T00:00:00+00:00"
 categoria_especifica: alerta_temprana
 categorias: ["Avisos de seguridad"]
 etiquetas: ["Acceso no autorizado", "Actualización", "Autenticación", "Cloud", "Código arbitrario", "Comunicaciones y redes", "Contraseña", "Control de acceso", "Cortafuego", "Explotación", "Gestión de identidades", "Path Traversal", "RCE", "Vulnerabilidad", "Web"]
@@ -18,7 +18,7 @@ url_original: "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiple
 ---
 
 
-**INCIBE-CERT publicó el 10 de diciembre de 2026 el aviso INCIBE-2026-1007 de importancia crítica (5 sobre 5).**
+**INCIBE-CERT publicó el 15 de diciembre de 2026 el aviso INCIBE-2026-1007 de importancia crítica (5 sobre 5).**
 
 ## Recursos afectados
 
