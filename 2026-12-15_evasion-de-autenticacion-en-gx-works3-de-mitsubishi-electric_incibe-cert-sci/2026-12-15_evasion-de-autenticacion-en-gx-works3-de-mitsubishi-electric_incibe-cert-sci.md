@@ -1,6 +1,6 @@
 ---
-titulo: "Evasión de autenticación en GX Works3 de Mitsubishi Electric"
-slug: "evasion-de-autenticacion-en-gx-works3-de-mitsubishi-electric"
+titulo: "Omisión de autenticación en GX Works3 de Mitsubishi Electric"
+slug: "omision-de-autenticacion-en-gx-works3-de-mitsubishi-electric"
 tipo: aviso_sci
 estado: publish
 autor: "INCIBE-CERT"
