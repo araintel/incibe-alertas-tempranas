@@ -1,12 +1,20 @@
 # Índice de alertas tempranas
 
-764 avisos, del más reciente al más antiguo.
+771 avisos, del más reciente al más antiguo.
 
 
 ## 2026
 
 | Fecha | Aviso | Importancia | Tipo |
 |---|---|---|---|
+| 2026-12-17 | [Validación incorrecta de cabeceras HTTP en lighttpd](2026-12-17_validacion-incorrecta-de-cabeceras-http-en-lighttpd_incibe-cert/2026-12-17_validacion-incorrecta-de-cabeceras-http-en-lighttpd_incibe-cert.md) | Media | General |
+| 2026-12-17 | [Uso de credenciales codificadas en SICAM FSI Manager de Siemens](2026-12-17_uso-de-credenciales-codificadas-en-sicam-fsi-manager-de-siem_incibe-cert-sci/2026-12-17_uso-de-credenciales-codificadas-en-sicam-fsi-manager-de-siem_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-12-17 | [Protección insuficiente de la contraseña de administrador en productos de Econolite](2026-12-17_proteccion-insuficiente-de-la-contrasena-de-administrador-en_incibe-cert-sci/2026-12-17_proteccion-insuficiente-de-la-contrasena-de-administrador-en_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-12-17 | [Múltiples vulnerabilidades en CronosWeb de i2A Proyectos Informáticos](2026-12-17_multiples-vulnerabilidades-en-cronosweb-de-i2a-proyectos-inf_incibe-cert/2026-12-17_multiples-vulnerabilidades-en-cronosweb-de-i2a-proyectos-inf_incibe-cert.md) | Alta | General |
+| 2026-12-17 | [Múltiples vulnerabilidades en 389 Directory Server de Red Hat](2026-12-17_multiples-vulnerabilidades-en-389-directory-server-de-red-ha_incibe-cert/2026-12-17_multiples-vulnerabilidades-en-389-directory-server-de-red-ha_incibe-cert.md) | Crítica | General |
+| 2026-12-17 | [Divulgación de información en el módulo JSON:API del núcleo de Drupal](2026-12-17_divulgacion-de-informacion-en-el-modulo-json-api-del-nucleo_incibe-cert/2026-12-17_divulgacion-de-informacion-en-el-modulo-json-api-del-nucleo_incibe-cert.md) | Crítica | General |
+| 2026-12-17 | [Desbordamiento de búfer en productos de Cisco](2026-12-17_desbordamiento-de-bufer-en-productos-de-cisco_incibe-cert/2026-12-17_desbordamiento-de-bufer-en-productos-de-cisco_incibe-cert.md) | Crítica | General |
+| 2026-12-17 | [\[Actualización 17/12/2026\] Múltiples vulnerabilidades en productos de Fortinet](2026-12-10_multiples-vulnerabilidades-en-productos-de-fortinet_incibe-cert/2026-12-10_multiples-vulnerabilidades-en-productos-de-fortinet_incibe-cert.md) | Crítica | General |
 | 2026-12-16 | [Múltiples vulnerabilidades en productos de Oracle](2026-12-16_multiples-vulnerabilidades-en-productos-de-oracle_incibe-cert/2026-12-16_multiples-vulnerabilidades-en-productos-de-oracle_incibe-cert.md) | Crítica | General |
 | 2026-12-16 | [Múltiples vulnerabilidades en Pandora ITSM de Pandora FMS](2026-12-16_multiples-vulnerabilidades-en-pandora-itsm-de-pandora-fms_incibe-cert/2026-12-16_multiples-vulnerabilidades-en-pandora-itsm-de-pandora-fms_incibe-cert.md) | Crítica | General |
 | 2026-12-16 | [Múltiples vulnerabilidades en HP Advance](2026-12-16_multiples-vulnerabilidades-en-hp-advance_incibe-cert/2026-12-16_multiples-vulnerabilidades-en-hp-advance_incibe-cert.md) | Crítica | General |
@@ -20,7 +28,6 @@
 | 2026-12-15 | [Múltiples vulnerabilidades en Clibo Manager de Quantico Web](2026-12-15_multiples-vulnerabilidades-en-clibo-manager-de-quantico-web_incibe-cert/2026-12-15_multiples-vulnerabilidades-en-clibo-manager-de-quantico-web_incibe-cert.md) | Alta | General |
 | 2026-12-15 | [Omisión de autenticación en GX Works3 de Mitsubishi Electric](2026-12-15_evasion-de-autenticacion-en-gx-works3-de-mitsubishi-electric_incibe-cert-sci/2026-12-15_evasion-de-autenticacion-en-gx-works3-de-mitsubishi-electric_incibe-cert-sci.md) | Crítica | SCI |
 | 2026-12-15 | [Divulgación de información confidencial en la API de Kubysoft](2026-12-15_divulgacion-de-informacion-confidencial-en-la-api-de-kubysof_incibe-cert/2026-12-15_divulgacion-de-informacion-confidencial-en-la-api-de-kubysof_incibe-cert.md) | Alta | General |
-| 2026-12-15 | [\[Actualización 15/12/2026\] Múltiples vulnerabilidades en productos de Fortinet](2026-12-10_multiples-vulnerabilidades-en-productos-de-fortinet_incibe-cert/2026-12-10_multiples-vulnerabilidades-en-productos-de-fortinet_incibe-cert.md) | Crítica | General |
 | 2026-12-14 | [Múltiples vulnerabilidades en Sage CRM](2026-12-14_multiples-vulnerabilidades-en-sage-crm_incibe-cert/2026-12-14_multiples-vulnerabilidades-en-sage-crm_incibe-cert.md) | Crítica | General |
 | 2026-12-14 | [Múltiples vulnerabilidades en NetScaler Console de Citrix](2026-12-14_multiples-vulnerabilidades-en-netscaler-console-de-citrix_incibe-cert/2026-12-14_multiples-vulnerabilidades-en-netscaler-console-de-citrix_incibe-cert.md) | Crítica | General |
 | 2026-12-14 | [Múltiples vulnerabilidades en el módulo de NACEX para PrestaShop](2026-12-14_multiples-vulnerabilidades-en-el-modulo-de-nacex-para-presta_incibe-cert/2026-12-14_multiples-vulnerabilidades-en-el-modulo-de-nacex-para-presta_incibe-cert.md) | Crítica | General |
