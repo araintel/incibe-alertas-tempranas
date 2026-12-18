@@ -1,12 +1,25 @@
 # Índice de alertas tempranas
 
-771 avisos, del más reciente al más antiguo.
+784 avisos, del más reciente al más antiguo.
 
 
 ## 2026
 
 | Fecha | Aviso | Importancia | Tipo |
 |---|---|---|---|
+| 2026-12-18 | [Omisión de autenticación en SMA 1000 de SonicWall](2026-12-18_omision-de-autenticacion-en-sma-1000-de-sonicwall_incibe-cert/2026-12-18_omision-de-autenticacion-en-sma-1000-de-sonicwall_incibe-cert.md) | Crítica | General |
+| 2026-12-18 | [Omisión de autenticación en Keycloak y Red Hat Single Sign-On](2026-12-18_omision-de-autenticacion-en-keycloak-y-red-hat-single-sign-o_incibe-cert/2026-12-18_omision-de-autenticacion-en-keycloak-y-red-hat-single-sign-o_incibe-cert.md) | Crítica | General |
+| 2026-12-18 | [Múltiples vulnerabilidades en TPDIN-SC48-20 de Tycon Systems](2026-12-18_multiples-vulnerabilidades-en-tpdin-sc48-20-de-tycon-systems_incibe-cert-sci/2026-12-18_multiples-vulnerabilidades-en-tpdin-sc48-20-de-tycon-systems_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-12-18 | [Múltiples vulnerabilidades en Samba](2026-12-18_multiples-vulnerabilidades-en-samba_incibe-cert/2026-12-18_multiples-vulnerabilidades-en-samba_incibe-cert.md) | Crítica | General |
+| 2026-12-18 | [Múltiples vulnerabilidades en productos de Siemens](2026-12-18_multiples-vulnerabilidades-en-productos-de-siemens_incibe-cert-sci/2026-12-18_multiples-vulnerabilidades-en-productos-de-siemens_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-12-18 | [Múltiples vulnerabilidades en productos de Mitel](2026-12-18_multiples-vulnerabilidades-en-productos-de-mitel_incibe-cert/2026-12-18_multiples-vulnerabilidades-en-productos-de-mitel_incibe-cert.md) | Crítica | General |
+| 2026-12-18 | [Múltiples vulnerabilidades en productos de Broadcom](2026-12-18_multiples-vulnerabilidades-en-productos-de-broadcom_incibe-cert/2026-12-18_multiples-vulnerabilidades-en-productos-de-broadcom_incibe-cert.md) | Crítica | General |
+| 2026-12-18 | [Múltiples vulnerabilidades en PHP](2026-12-18_multiples-vulnerabilidades-en-php_incibe-cert/2026-12-18_multiples-vulnerabilidades-en-php_incibe-cert.md) | Crítica | General |
+| 2026-12-18 | [Múltiples vulnerabilidades en HG15 de Tenda Technology Co.](2026-12-18_multiples-vulnerabilidades-en-hg15-de-tenda-technology-co_incibe-cert-sci/2026-12-18_multiples-vulnerabilidades-en-hg15-de-tenda-technology-co_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-12-18 | [Múltiples vulnerabilidades en FUEL CMS de Daylight Studio](2026-12-18_multiples-vulnerabilidades-en-fuel-cms-de-daylight-studio_incibe-cert/2026-12-18_multiples-vulnerabilidades-en-fuel-cms-de-daylight-studio_incibe-cert.md) | Alta | General |
+| 2026-12-18 | [Escritura fuera de límites en productos de Sprecher Automation](2026-12-18_escritura-fuera-de-limites-en-productos-de-sprecher-automati_incibe-cert-sci/2026-12-18_escritura-fuera-de-limites-en-productos-de-sprecher-automati_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-12-18 | [Desbordamiento de búfer en CI Server de Yokogawa](2026-12-18_desbordamiento-de-bufer-en-ci-server-de-yokogawa_incibe-cert/2026-12-18_desbordamiento-de-bufer-en-ci-server-de-yokogawa_incibe-cert.md) | Crítica | General |
+| 2026-12-18 | [Corrupción de memoria en Node.js](2026-12-18_corrupcion-de-memoria-en-node-js_incibe-cert/2026-12-18_corrupcion-de-memoria-en-node-js_incibe-cert.md) | Crítica | General |
 | 2026-12-17 | [Validación incorrecta de cabeceras HTTP en lighttpd](2026-12-17_validacion-incorrecta-de-cabeceras-http-en-lighttpd_incibe-cert/2026-12-17_validacion-incorrecta-de-cabeceras-http-en-lighttpd_incibe-cert.md) | Media | General |
 | 2026-12-17 | [Uso de credenciales codificadas en SICAM FSI Manager de Siemens](2026-12-17_uso-de-credenciales-codificadas-en-sicam-fsi-manager-de-siem_incibe-cert-sci/2026-12-17_uso-de-credenciales-codificadas-en-sicam-fsi-manager-de-siem_incibe-cert-sci.md) | Crítica | SCI |
 | 2026-12-17 | [Protección insuficiente de la contraseña de administrador en productos de Econolite](2026-12-17_proteccion-insuficiente-de-la-contrasena-de-administrador-en_incibe-cert-sci/2026-12-17_proteccion-insuficiente-de-la-contrasena-de-administrador-en_incibe-cert-sci.md) | Crítica | SCI |
@@ -28,12 +41,12 @@
 | 2026-12-15 | [Múltiples vulnerabilidades en Clibo Manager de Quantico Web](2026-12-15_multiples-vulnerabilidades-en-clibo-manager-de-quantico-web_incibe-cert/2026-12-15_multiples-vulnerabilidades-en-clibo-manager-de-quantico-web_incibe-cert.md) | Alta | General |
 | 2026-12-15 | [Omisión de autenticación en GX Works3 de Mitsubishi Electric](2026-12-15_evasion-de-autenticacion-en-gx-works3-de-mitsubishi-electric_incibe-cert-sci/2026-12-15_evasion-de-autenticacion-en-gx-works3-de-mitsubishi-electric_incibe-cert-sci.md) | Crítica | SCI |
 | 2026-12-15 | [Divulgación de información confidencial en la API de Kubysoft](2026-12-15_divulgacion-de-informacion-confidencial-en-la-api-de-kubysof_incibe-cert/2026-12-15_divulgacion-de-informacion-confidencial-en-la-api-de-kubysof_incibe-cert.md) | Alta | General |
+| 2026-12-15 | [\[Actualización 15/12/2026\] Inyección de código en FactoryTalk Services Platform de Rockwell Automation](2026-12-14_inyeccion-de-codigo-en-factorytalk-services-platform-de-rock_incibe-cert-sci/2026-12-14_inyeccion-de-codigo-en-factorytalk-services-platform-de-rock_incibe-cert-sci.md) | Crítica | SCI |
 | 2026-12-14 | [Múltiples vulnerabilidades en Sage CRM](2026-12-14_multiples-vulnerabilidades-en-sage-crm_incibe-cert/2026-12-14_multiples-vulnerabilidades-en-sage-crm_incibe-cert.md) | Crítica | General |
 | 2026-12-14 | [Múltiples vulnerabilidades en NetScaler Console de Citrix](2026-12-14_multiples-vulnerabilidades-en-netscaler-console-de-citrix_incibe-cert/2026-12-14_multiples-vulnerabilidades-en-netscaler-console-de-citrix_incibe-cert.md) | Crítica | General |
 | 2026-12-14 | [Múltiples vulnerabilidades en el módulo de NACEX para PrestaShop](2026-12-14_multiples-vulnerabilidades-en-el-modulo-de-nacex-para-presta_incibe-cert/2026-12-14_multiples-vulnerabilidades-en-el-modulo-de-nacex-para-presta_incibe-cert.md) | Crítica | General |
 | 2026-12-14 | [Múltiples vulnerabilidades en Blackboard Learn (Ultra) de Anthology Inc.](2026-12-14_multiples-vulnerabilidades-en-blackboard-learn-ultra-de-anth_incibe-cert/2026-12-14_multiples-vulnerabilidades-en-blackboard-learn-ultra-de-anth_incibe-cert.md) | Alta | General |
 | 2026-12-14 | [Inyección de código en Vault de Autodesk](2026-12-14_inyeccion-de-codigo-en-vault-de-autodesk_incibe-cert/2026-12-14_inyeccion-de-codigo-en-vault-de-autodesk_incibe-cert.md) | Crítica | General |
-| 2026-12-14 | [\[Actualización 15/12/2026\] Inyección de código en FactoryTalk Services Platform de Rockwell Automation](2026-12-14_inyeccion-de-codigo-en-factorytalk-services-platform-de-rock_incibe-cert-sci/2026-12-14_inyeccion-de-codigo-en-factorytalk-services-platform-de-rock_incibe-cert-sci.md) | Crítica | SCI |
 | 2026-12-14 | [Desbordamiento de búfer en productos de HPE](2026-12-14_desbordamiento-de-bufer-en-productos-de-hpe_incibe-cert/2026-12-14_desbordamiento-de-bufer-en-productos-de-hpe_incibe-cert.md) | Crítica | General |
 | 2026-12-14 | [\[Actualización 14/12/2026\] Boletín de seguridad de Microsoft de diciembre de 2026](2026-12-09_multiples-vulnerabilidades-en-productos-de-microsoft_incibe-cert/2026-12-09_multiples-vulnerabilidades-en-productos-de-microsoft_incibe-cert.md) | Crítica | General |
 | 2026-12-11 | [Resolución incorrecta de rutas equivalentes en Internet Information Services de Microsoft](2026-12-11_resolucion-incorrecta-de-rutas-equivalentes-en-internet-info_incibe-cert/2026-12-11_resolucion-incorrecta-de-rutas-equivalentes-en-internet-info_incibe-cert.md) | Crítica | General |

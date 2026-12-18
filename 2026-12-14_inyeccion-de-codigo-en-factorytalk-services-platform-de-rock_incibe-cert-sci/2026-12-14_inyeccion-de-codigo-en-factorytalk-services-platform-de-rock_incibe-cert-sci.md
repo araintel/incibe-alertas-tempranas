@@ -4,8 +4,8 @@ slug: "actualizacion-15-12-2026-inyeccion-de-codigo-en-factorytalk-services-plat
 tipo: aviso_sci
 estado: publish
 autor: "INCIBE-CERT"
-fecha_publicacion: "2026-12-14 00:00:00"
-fecha_publicacion_iso: "2026-12-14T00:00:00+00:00"
+fecha_publicacion: "2026-12-15 00:00:00"
+fecha_publicacion_iso: "2026-12-15T00:00:00+00:00"
 categoria_especifica: alerta_temprana
 categorias: ["Avisos SCI"]
 etiquetas: ["Actualización", "Código arbitrario", "Infraestructura crítica", "Inyección", "Microsoft", "RCE", "Sistemas de control industrial", "Vulnerabilidad"]
@@ -18,7 +18,7 @@ url_original: "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/inye
 ---
 
 
-**INCIBE-CERT publicó el 14 de diciembre de 2026 el aviso INCIBE-2026-1016 de importancia crítica (5 sobre 5).**
+**INCIBE-CERT publicó el 15 de diciembre de 2026 el aviso INCIBE-2026-1016 de importancia crítica (5 sobre 5).**
 
 ## Recursos afectados
 
