@@ -1,6 +1,6 @@
 # Índice de alertas tempranas
 
-786 avisos, del más reciente al más antiguo.
+788 avisos, del más reciente al más antiguo.
 
 
 ## 2026
@@ -9,6 +9,8 @@
 |---|---|---|---|
 | 2026-12-21 | [Uso de una semilla predecible en productos de ConnectWise](2026-12-21_uso-de-una-semilla-predecible-en-productos-de-connectwise_incibe-cert/2026-12-21_uso-de-una-semilla-predecible-en-productos-de-connectwise_incibe-cert.md) | Crítica | General |
 | 2026-12-21 | [Múltiples vulnerabilidades en productos de HPE](2026-12-21_multiples-vulnerabilidades-en-productos-de-hpe_incibe-cert/2026-12-21_multiples-vulnerabilidades-en-productos-de-hpe_incibe-cert.md) | Crítica | General |
+| 2026-12-21 | [Múltiples vulnerabilidades en productos de Bosch](2026-12-21_multiples-vulnerabilidades-en-productos-de-bosch_incibe-cert-sci/2026-12-21_multiples-vulnerabilidades-en-productos-de-bosch_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-12-21 | [Inyección de código en productos de Schneider Electric](2026-12-21_inyeccion-de-codigo-en-productos-de-schneider-electric_incibe-cert-sci/2026-12-21_inyeccion-de-codigo-en-productos-de-schneider-electric_incibe-cert-sci.md) | Crítica | SCI |
 | 2026-12-18 | [Omisión de autenticación en SMA 1000 de SonicWall](2026-12-18_omision-de-autenticacion-en-sma-1000-de-sonicwall_incibe-cert/2026-12-18_omision-de-autenticacion-en-sma-1000-de-sonicwall_incibe-cert.md) | Crítica | General |
 | 2026-12-18 | [Omisión de autenticación en Keycloak y Red Hat Single Sign-On](2026-12-18_omision-de-autenticacion-en-keycloak-y-red-hat-single-sign-o_incibe-cert/2026-12-18_omision-de-autenticacion-en-keycloak-y-red-hat-single-sign-o_incibe-cert.md) | Crítica | General |
 | 2026-12-18 | [Múltiples vulnerabilidades en TPDIN-SC48-20 de Tycon Systems](2026-12-18_multiples-vulnerabilidades-en-tpdin-sc48-20-de-tycon-systems_incibe-cert-sci/2026-12-18_multiples-vulnerabilidades-en-tpdin-sc48-20-de-tycon-systems_incibe-cert-sci.md) | Crítica | SCI |
