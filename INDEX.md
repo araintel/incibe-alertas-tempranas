@@ -1,12 +1,14 @@
 # Índice de alertas tempranas
 
-788 avisos, del más reciente al más antiguo.
+790 avisos, del más reciente al más antiguo.
 
 
 ## 2026
 
 | Fecha | Aviso | Importancia | Tipo |
 |---|---|---|---|
+| 2026-12-22 | [Múltiples vulnerabilidades en el paquete PHP de Synology](2026-12-22_multiples-vulnerabilidades-en-el-paquete-php-de-synology_incibe-cert/2026-12-22_multiples-vulnerabilidades-en-el-paquete-php-de-synology_incibe-cert.md) | Crítica | General |
+| 2026-12-22 | [Invalidación incorrecta de sesión en Nexus Repository 3 de Sonatype](2026-12-22_invalidacion-incorrecta-de-sesion-en-nexus-repository-3-de-s_incibe-cert/2026-12-22_invalidacion-incorrecta-de-sesion-en-nexus-repository-3-de-s_incibe-cert.md) | Crítica | General |
 | 2026-12-21 | [Uso de una semilla predecible en productos de ConnectWise](2026-12-21_uso-de-una-semilla-predecible-en-productos-de-connectwise_incibe-cert/2026-12-21_uso-de-una-semilla-predecible-en-productos-de-connectwise_incibe-cert.md) | Crítica | General |
 | 2026-12-21 | [Múltiples vulnerabilidades en productos de HPE](2026-12-21_multiples-vulnerabilidades-en-productos-de-hpe_incibe-cert/2026-12-21_multiples-vulnerabilidades-en-productos-de-hpe_incibe-cert.md) | Crítica | General |
 | 2026-12-21 | [Múltiples vulnerabilidades en productos de Bosch](2026-12-21_multiples-vulnerabilidades-en-productos-de-bosch_incibe-cert-sci/2026-12-21_multiples-vulnerabilidades-en-productos-de-bosch_incibe-cert-sci.md) | Crítica | SCI |
