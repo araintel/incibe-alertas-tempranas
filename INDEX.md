@@ -1,12 +1,14 @@
 # Índice de alertas tempranas
 
-790 avisos, del más reciente al más antiguo.
+792 avisos, del más reciente al más antiguo.
 
 
 ## 2026
 
 | Fecha | Aviso | Importancia | Tipo |
 |---|---|---|---|
+| 2026-12-23 | [Uso de credenciales débiles en supervisores boss de CAREL](2026-12-23_uso-de-credenciales-debiles-en-supervisores-boss-de-carel_incibe-cert-sci/2026-12-23_uso-de-credenciales-debiles-en-supervisores-boss-de-carel_incibe-cert-sci.md) | Crítica | SCI |
+| 2026-12-23 | [Múltiples vulnerabilidades en productos de Beckhoff](2026-12-23_multiples-vulnerabilidades-en-productos-de-beckhoff_incibe-cert-sci/2026-12-23_multiples-vulnerabilidades-en-productos-de-beckhoff_incibe-cert-sci.md) | Crítica | SCI |
 | 2026-12-22 | [Múltiples vulnerabilidades en el paquete PHP de Synology](2026-12-22_multiples-vulnerabilidades-en-el-paquete-php-de-synology_incibe-cert/2026-12-22_multiples-vulnerabilidades-en-el-paquete-php-de-synology_incibe-cert.md) | Crítica | General |
 | 2026-12-22 | [Invalidación incorrecta de sesión en Nexus Repository 3 de Sonatype](2026-12-22_invalidacion-incorrecta-de-sesion-en-nexus-repository-3-de-s_incibe-cert/2026-12-22_invalidacion-incorrecta-de-sesion-en-nexus-repository-3-de-s_incibe-cert.md) | Crítica | General |
 | 2026-12-21 | [Uso de una semilla predecible en productos de ConnectWise](2026-12-21_uso-de-una-semilla-predecible-en-productos-de-connectwise_incibe-cert/2026-12-21_uso-de-una-semilla-predecible-en-productos-de-connectwise_incibe-cert.md) | Crítica | General |
