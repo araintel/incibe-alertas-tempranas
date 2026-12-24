@@ -4,8 +4,8 @@ slug: "actualizacion-23-12-2026-multiples-vulnerabilidades-en-productos-de-broad
 tipo: aviso
 estado: publish
 autor: "INCIBE-CERT"
-fecha_publicacion: "2026-12-23 00:00:00"
-fecha_publicacion_iso: "2026-12-23T00:00:00+00:00"
+fecha_publicacion: "2026-12-18 00:00:00"
+fecha_publicacion_iso: "2026-12-18T00:00:00+00:00"
 categoria_especifica: alerta_temprana
 categorias: ["Avisos de seguridad"]
 etiquetas: ["Acceso no autorizado", "Actualización", "Cloud", "Código arbitrario", "Desbordamiento", "Divulgación de información", "Inyección", "Permisos", "Software", "SSRF", "Virtualización", "VMware", "Vulnerabilidad"]
@@ -18,7 +18,7 @@ url_original: "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiple
 ---
 
 
-**INCIBE-CERT publicó el 23 de diciembre de 2026 el aviso INCIBE-2026-1049 de importancia crítica (5 sobre 5).**
+**INCIBE-CERT publicó el 18 de diciembre de 2026 el aviso INCIBE-2026-1049 de importancia crítica (5 sobre 5).**
 
 ## Recursos afectados
 
