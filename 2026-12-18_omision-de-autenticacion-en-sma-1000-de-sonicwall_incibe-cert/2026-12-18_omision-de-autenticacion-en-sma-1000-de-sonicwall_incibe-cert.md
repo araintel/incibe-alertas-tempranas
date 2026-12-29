@@ -1,11 +1,11 @@
 ---
-titulo: "Omisión de autenticación en SMA 1000 de SonicWall"
-slug: "omision-de-autenticacion-en-sma-1000-de-sonicwall"
+titulo: "[Actualización 29/12/2026] Omisión de autenticación en SMA 1000 de SonicWall"
+slug: "actualizacion-29-12-2026-omision-de-autenticacion-en-sma-1000-de-sonicwall"
 tipo: aviso
 estado: publish
 autor: "INCIBE-CERT"
-fecha_publicacion: "2026-12-18 00:00:00"
-fecha_publicacion_iso: "2026-12-18T00:00:00+00:00"
+fecha_publicacion: "2026-12-29 00:00:00"
+fecha_publicacion_iso: "2026-12-29T00:00:00+00:00"
 categoria_especifica: alerta_temprana
 categorias: ["Avisos de seguridad"]
 etiquetas: ["Acceso no autorizado", "Actualización", "Autenticación", "Comunicaciones y redes", "Configuración", "Control de acceso", "Dispositivo", "Divulgación de información", "Indicadores", "Remoto", "VPN", "Vulnerabilidad"]
@@ -18,7 +18,7 @@ url_original: "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/omision-
 ---
 
 
-**INCIBE-CERT publicó el 18 de diciembre de 2026 el aviso INCIBE-2026-1047 de importancia crítica (5 sobre 5).**
+**INCIBE-CERT publicó el 29 de diciembre de 2026 el aviso INCIBE-2026-1047 de importancia crítica (5 sobre 5).**
 
 ## Recursos afectados
 
